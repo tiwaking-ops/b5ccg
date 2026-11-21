@@ -1,0 +1,3824 @@
+{
+  "verified": {
+    "char_adira_tyree": {
+      "title": "Adira Tyree",
+      "faction": "CENTAURI",
+      "stats": {
+        "intrigue": 3,
+        "cost": 5
+      },
+      "verified": true
+    },
+    "char_ashan": {
+      "title": "Ashan",
+      "faction": "MINBARI",
+      "stats": {
+        "cost": 4,
+        "diplomacy": 1,
+        "intrigue": 1
+      },
+      "verified": true
+    },
+    "char_bester": {
+      "title": "Bester",
+      "faction": "HUMAN",
+      "stats": {
+        "cost": 12,
+        "intrigue": 5,
+        "psi": 12
+      },
+      "verified": true
+    },
+    "char_carn_mollari": {
+      "title": "Carn Mollari",
+      "faction": "CENTAURI",
+      "stats": {
+        "cost": 4,
+        "diplomacy": 1,
+        "intrigue": 1
+      },
+      "verified": true
+    },
+    "char_catherine_sakai": {
+      "title": "Catherine Sakai",
+      "faction": "NEUTRAL",
+      "stats": {
+        "cost": 5,
+        "diplomacy": 1
+      },
+      "verified": true
+    },
+    "char_centauri_agent": {
+      "title": "Centauri Agent",
+      "faction": "CENTAURI",
+      "stats": {
+        "cost": 4,
+        "intrigue": 3
+      },
+      "verified": true
+    },
+    "char_centauri_aide": {
+      "title": "Centauri Aide",
+      "faction": "CENTAURI",
+      "stats": {
+        "cost": 3,
+        "diplomacy": 2
+      },
+      "verified": true
+    },
+    "char_centauri_captain": {
+      "title": "Centauri Captain",
+      "faction": "CENTAURI",
+      "stats": {
+        "cost": 3,
+        "leadership": 2
+      },
+      "verified": true
+    },
+    "char_centauri_telepath": {
+      "title": "Centauri Telepath",
+      "faction": "CENTAURI",
+      "stats": {
+        "cost": 7,
+        "intrigue": 1,
+        "psi": 5
+      },
+      "verified": true
+    },
+    "char_cynthia_torqueman": {
+      "title": "Cynthia Torqueman",
+      "faction": "NEUTRAL",
+      "stats": {
+        "cost": 5,
+        "diplomacy": 1
+      },
+      "verified": true
+    },
+    "char_dan_randall": {
+      "title": "Dan Randall",
+      "faction": "NEUTRAL",
+      "stats": {
+        "diplomacy": 1,
+        "cost": 7
+      }
+    },
+    "char_delenn": {
+      "title": "Delenn",
+      "faction": "MINBARI",
+      "stats": {
+        "diplomacy": 6,
+        "leadership": 3
+      }
+    },
+    "char_delenn_transformed": {
+      "title": "Delenn Transformed",
+      "faction": "MINBARI",
+      "stats": {
+        "diplomacy": 7,
+        "leadership": 4
+      }
+    },
+    "char_dhaliri": {
+      "title": "Dhaliri",
+      "faction": "MINBARI",
+      "stats": {
+        "diplomacy": 6,
+        "intrigue": 2
+      }
+    },
+    "char_disaffected_centauri": {
+      "title": "Disaffected Centauri",
+      "faction": "NEUTRAL",
+      "stats": {
+        "diplomacy": 2,
+        "cost": 6
+      }
+    },
+    "char_disaffected_human": {
+      "title": "Disaffected Human",
+      "faction": "NEUTRAL",
+      "stats": {
+        "diplomacy": 2,
+        "cost": 6
+      }
+    },
+    "char_disaffected_minbari": {
+      "title": "Disaffected Minbari",
+      "faction": "NEUTRAL",
+      "stats": {
+        "diplomacy": 2,
+        "cost": 6
+      }
+    },
+    "char_disaffected_narn": {
+      "title": "Disaffected Narn",
+      "faction": "NEUTRAL",
+      "stats": {
+        "diplomacy": 2,
+        "cost": 6
+      }
+    },
+    "char_draal": {
+      "title": "Draal",
+      "faction": "MINBARI",
+      "stats": {
+        "diplomacy": 3,
+        "cost": 6
+      }
+    },
+    "char_drigo": {
+      "title": "Drigo",
+      "faction": "CENTAURI",
+      "stats": {
+        "diplomacy": 2,
+        "intrigue": 4,
+        "cost": 8
+      }
+    },
+    "char_dunar": {
+      "title": "Du'Nar",
+      "faction": "NARN",
+      "stats": {
+        "diplomacy": 7,
+        "intrigue": 4,
+        "leadership": 4,
+        "cost": 11
+      }
+    },
+    "char_durog": {
+      "title": "Du'Rog",
+      "faction": "NARN",
+      "stats": {
+        "diplomacy": 4,
+        "intrigue": 3,
+        "cost": 8
+      }
+    },
+    "char_durlan": {
+      "title": "Durlan",
+      "faction": "MINBARI",
+      "stats": {
+        "diplomacy": 6,
+        "intrigue": 1,
+        "cost": 8
+      }
+    },
+    "char_elric": {
+      "title": "Elric",
+      "faction": "NEUTRAL",
+      "stats": {
+        "diplomacy": 4,
+        "cost": 7
+      }
+    },
+    "char_emperor_turhan": {
+      "title": "Emperor Turhan",
+      "faction": "CENTAURI",
+      "stats": {
+        "diplomacy": 9,
+        "intrigue": 3,
+        "cost": 11
+      }
+    },
+    "char_frederick_lantz": {
+      "title": "Frederick Lantz",
+      "faction": "HUMAN",
+      "stats": {
+        "diplomacy": 7,
+        "cost": 9
+      }
+    },
+    "char_gdrog": {
+      "title": "G'Drog",
+      "faction": "NARN",
+      "stats": {
+        "diplomacy": 2,
+        "leadership": 3,
+        "cost": 6
+      }
+    },
+    "char_gkar": {
+      "title": "G'Kar",
+      "faction": "NARN",
+      "stats": {
+        "diplomacy": 5,
+        "intrigue": 1,
+        "leadership": 3
+      }
+    },
+    "char_gsten": {
+      "title": "G'Sten",
+      "faction": "NARN",
+      "stats": {
+        "cost": 12,
+        "diplomacy": 8,
+        "leadership": 5
+      },
+      "verified": true
+    },
+    "char_general_franklin": {
+      "title": "General Franklin",
+      "faction": "HUMAN",
+      "stats": {
+        "diplomacy": 3,
+        "leadership": 3,
+        "cost": 8
+      }
+    },
+    "char_general_hague": {
+      "title": "General Hague",
+      "faction": "HUMAN",
+      "stats": {
+        "diplomacy": 3,
+        "intrigue": 3,
+        "leadership": 3,
+        "cost": 10
+      }
+    },
+    "char_hedronn": {
+      "title": "Hedronn",
+      "faction": "MINBARI",
+      "stats": {
+        "cost": 9,
+        "diplomacy": 6,
+        "intrigue": 3
+      },
+      "verified": true
+    },
+    "char_human_agent": {
+      "title": "Human Agent",
+      "faction": "HUMAN",
+      "stats": {
+        "cost": 3,
+        "intrigue": 2
+      },
+      "verified": true
+    },
+    "char_human_aide": {
+      "title": "Human Aide",
+      "faction": "HUMAN",
+      "stats": {
+        "cost": 4,
+        "diplomacy": 3
+      },
+      "verified": true
+    },
+    "char_human_captain": {
+      "title": "Human Captain",
+      "faction": "HUMAN",
+      "stats": {
+        "cost": 3,
+        "leadership": 2
+      },
+      "verified": true
+    },
+    "char_jadoc": {
+      "title": "Ja'Doc",
+      "faction": "NARN",
+      "stats": {
+        "cost": 6,
+        "diplomacy": 2,
+        "leadership": 4
+      },
+      "verified": true
+    },
+    "char_jason_ironheart": {
+      "title": "Jason Ironheart",
+      "faction": "NEUTRAL",
+      "stats": {
+        "cost": 10,
+        "psi": 10
+      },
+      "verified": true
+    },
+    "char_jeffrey_sinclair": {
+      "title": "Jeffrey Sinclair",
+      "faction": "HUMAN",
+      "stats": {
+        "diplomacy": 4,
+        "leadership": 3
+      }
+    },
+    "char_jhadur": {
+      "title": "Jha'Dur",
+      "faction": "NEUTRAL",
+      "stats": {
+        "leadership": 5,
+        "cost": 10
+      }
+    },
+    "char_john_sheridan": {
+      "title": "John Sheridan",
+      "faction": "HUMAN",
+      "stats": {
+        "diplomacy": 4,
+        "intrigue": 2,
+        "leadership": 4,
+        "cost": 10
+      }
+    },
+    "char_kalain": {
+      "title": "Kalain",
+      "faction": "MINBARI",
+      "stats": {
+        "diplomacy": 2,
+        "leadership": 4,
+        "cost": 9
+      }
+    },
+    "char_khamak": {
+      "title": "Kha'Mak",
+      "faction": "NARN",
+      "stats": {
+        "diplomacy": 8,
+        "cost": 11
+      }
+    },
+    "char_kodath": {
+      "title": "Ko'Dath",
+      "faction": "NARN",
+      "stats": {
+        "diplomacy": 1,
+        "cost": 2
+      }
+    },
+    "char_kosh_naranek": {
+      "title": "Kosh Naranek",
+      "faction": "NEUTRAL",
+      "stats": {
+        "cost": 1
+      }
+    },
+    "char_lady_ladira": {
+      "title": "Lady Ladira",
+      "faction": "CENTAURI",
+      "stats": {
+        "diplomacy": 3,
+        "intrigue": 1,
+        "cost": 6
+      }
+    },
+    "char_lady_morella": {
+      "title": "Lady Morella",
+      "faction": "CENTAURI",
+      "stats": {
+        "diplomacy": 5,
+        "intrigue": 2,
+        "cost": 8
+      }
+    },
+    "char_lennier": {
+      "title": "Lennier",
+      "faction": "MINBARI",
+      "stats": {
+        "intrigue": 3,
+        "cost": 4
+      }
+    },
+    "char_londo_mollari": {
+      "title": "Londo Mollari",
+      "faction": "CENTAURI",
+      "stats": {
+        "diplomacy": 4,
+        "intrigue": 4
+      }
+    },
+    "char_lord_kiro": {
+      "title": "Lord Kiro",
+      "faction": "CENTAURI",
+      "stats": {
+        "diplomacy": 5,
+        "intrigue": 3,
+        "cost": 10,
+        "leadership": 4
+      }
+    },
+    "char_lord_refa": {
+      "title": "Lord Refa",
+      "faction": "CENTAURI",
+      "stats": {
+        "diplomacy": 3,
+        "intrigue": 6,
+        "cost": 8
+      }
+    },
+    "char_lord_valo": {
+      "title": "Lord Valo",
+      "faction": "CENTAURI",
+      "stats": {
+        "diplomacy": 3,
+        "intrigue": 2,
+        "leadership": 3,
+        "cost": 9
+      }
+    },
+    "char_lovell": {
+      "title": "Lovell",
+      "faction": "MINBARI",
+      "stats": {
+        "intrigue": 2,
+        "cost": 5
+      }
+    },
+    "char_luis_santiago": {
+      "title": "Luis Santiago",
+      "faction": "HUMAN",
+      "stats": {
+        "diplomacy": 12,
+        "cost": 11
+      }
+    },
+    "char_lyndisty": {
+      "title": "Lyndisty",
+      "faction": "CENTAURI",
+      "stats": {
+        "intrigue": 2,
+        "cost": 5
+      }
+    },
+    "char_lyta_alexander": {
+      "title": "Lyta Alexander",
+      "faction": "NEUTRAL",
+      "stats": {
+        "intrigue": 1,
+        "psi": 5,
+        "cost": 8
+      }
+    },
+    "char_marcus_cole": {
+      "title": "Marcus Cole",
+      "faction": "NEUTRAL",
+      "stats": {
+        "intrigue": 5,
+        "leadership": 2,
+        "cost": 11
+      }
+    },
+    "char_mary_ann_cramer": {
+      "title": "Mary Ann Cramer",
+      "faction": "NEUTRAL",
+      "stats": {
+        "intrigue": 1,
+        "cost": 7
+      }
+    },
+    "char_miagi_hidoshi": {
+      "title": "Miagi Hidoshi",
+      "faction": "HUMAN",
+      "stats": {
+        "diplomacy": 6,
+        "cost": 8
+      }
+    },
+    "char_michael_garibaldi": {
+      "title": "Michael Garibaldi",
+      "faction": "HUMAN",
+      "stats": {
+        "intrigue": 3,
+        "cost": 8
+      }
+    },
+    "char_minbari_agent": {
+      "title": "Minbari Agent",
+      "faction": "MINBARI",
+      "stats": {
+        "intrigue": 2,
+        "cost": 3
+      }
+    },
+    "char_minbari_aide": {
+      "title": "Minbari Aide",
+      "faction": "MINBARI",
+      "stats": {
+        "diplomacy": 3,
+        "cost": 4
+      }
+    },
+    "char_minbari_captain": {
+      "title": "Minbari Captain",
+      "faction": "MINBARI",
+      "stats": {
+        "leadership": 2,
+        "cost": 3
+      }
+    },
+    "char_minbari_telepath": {
+      "title": "Minbari Telepath",
+      "faction": "MINBARI",
+      "stats": {
+        "psi": 6,
+        "cost": 8
+      }
+    },
+    "char_minister_malachi": {
+      "title": "Minister Malachi",
+      "faction": "CENTAURI",
+      "stats": {
+        "diplomacy": 7,
+        "intrigue": 2,
+        "cost": 10
+      }
+    },
+    "char_morden": {
+      "title": "Morden",
+      "faction": "NEUTRAL",
+      "stats": {
+        "diplomacy": 2,
+        "intrigue": 3,
+        "cost": 8
+      }
+    },
+    "char_mr_adams": {
+      "title": "Mr. Adams",
+      "faction": "NEUTRAL",
+      "stats": {
+        "cost": 6,
+        "intrigue": 1
+      }
+    },
+    "char_ngrath": {
+      "title": "N'Grath",
+      "faction": "NEUTRAL",
+      "stats": {
+        "intrigue": 5,
+        "cost": 1
+      }
+    },
+    "char_nafar": {
+      "title": "Na'Far",
+      "faction": "NARN",
+      "stats": {
+        "diplomacy": 5,
+        "intrigue": 2,
+        "cost": 8
+      }
+    },
+    "char_nakal": {
+      "title": "Na'Kal",
+      "faction": "NARN",
+      "stats": {
+        "diplomacy": 2,
+        "leadership": 4,
+        "cost": 8
+      }
+    },
+    "char_natoth": {
+      "title": "Na'Toth",
+      "faction": "NARN",
+      "stats": {
+        "diplomacy": 3,
+        "intrigue": 1,
+        "cost": 5
+      }
+    },
+    "char_narn_agent": {
+      "title": "Narn Agent",
+      "faction": "NARN",
+      "stats": {
+        "intrigue": 2,
+        "cost": 3
+      }
+    },
+    "char_narn_aide": {
+      "title": "Narn Aide",
+      "faction": "NARN",
+      "stats": {
+        "diplomacy": 2,
+        "cost": 3
+      }
+    },
+    "char_narn_captain": {
+      "title": "Narn Captain",
+      "faction": "NARN",
+      "stats": {
+        "leadership": 3,
+        "cost": 4
+      }
+    },
+    "char_neroon": {
+      "title": "Neroon",
+      "faction": "MINBARI",
+      "stats": {
+        "diplomacy": 2,
+        "intrigue": 1,
+        "cost": 4
+      }
+    },
+    "char_rathenn": {
+      "title": "Rathenn",
+      "faction": "MINBARI",
+      "stats": {
+        "diplomacy": 7,
+        "intrigue": 2,
+        "cost": 9
+      }
+    },
+    "char_rogue_soul_hunter": {
+      "title": "Rogue Soul Hunter",
+      "faction": "NEUTRAL",
+      "stats": {
+        "intrigue": 3,
+        "cost": 9
+      }
+    },
+    "char_sandra_hiroshi": {
+      "title": "Sandra Hiroshi",
+      "faction": "HUMAN",
+      "stats": {
+        "leadership": 3,
+        "cost": 5
+      }
+    },
+    "char_sarah": {
+      "title": "Sarah",
+      "faction": "HUMAN",
+      "stats": {
+        "intrigue": 5,
+        "cost": 7
+      }
+    },
+    "char_senator_voudreau": {
+      "title": "Senator Voudreau",
+      "faction": "HUMAN",
+      "stats": {
+        "diplomacy": 7,
+        "intrigue": 2,
+        "cost": 8
+      }
+    },
+    "char_shakat": {
+      "title": "Shakat",
+      "faction": "MINBARI",
+      "stats": {
+        "diplomacy": 6,
+        "intrigue": 3,
+        "leadership": 4,
+        "cost": 10
+      }
+    },
+    "char_shal_mayan": {
+      "title": "Shal Mayan",
+      "faction": "MINBARI",
+      "stats": {
+        "diplomacy": 1,
+        "cost": 5
+      }
+    },
+    "char_soul_hunter": {
+      "title": "Soul Hunter",
+      "faction": "NEUTRAL",
+      "stats": {
+        "diplomacy": 2,
+        "cost": 9
+      }
+    },
+    "char_stephen_franklin": {
+      "title": "Stephen Franklin",
+      "faction": "HUMAN",
+      "stats": {
+        "intrigue": 3,
+        "cost": 5
+      }
+    },
+    "char_susan_ivanova": {
+      "title": "Susan Ivanova",
+      "faction": "HUMAN",
+      "stats": {
+        "diplomacy": 1,
+        "leadership": 3,
+        "cost": 4
+      }
+    },
+    "char_talon": {
+      "title": "Ta'Lon",
+      "faction": "NARN",
+      "stats": {
+        "intrigue": 4,
+        "cost": 7
+      }
+    },
+    "char_talia_winters": {
+      "title": "Talia Winters",
+      "faction": "HUMAN",
+      "stats": {
+        "diplomacy": 1,
+        "psi": 5,
+        "cost": 6
+      }
+    },
+    "char_tupari": {
+      "title": "Tu'Pari",
+      "faction": "NARN",
+      "stats": {
+        "diplomacy": 3,
+        "intrigue": 6,
+        "cost": 9
+      }
+    },
+    "char_urza_jaddo": {
+      "title": "Urza Jaddo",
+      "faction": "CENTAURI",
+      "stats": {
+        "diplomacy": 6,
+        "intrigue": 1,
+        "leadership": 4,
+        "cost": 10
+      }
+    },
+    "char_vir_cotto": {
+      "title": "Vir Cotto",
+      "faction": "CENTAURI",
+      "stats": {
+        "diplomacy": 2,
+        "intrigue": 1,
+        "cost": 3
+      }
+    },
+    "char_warleader_shakiri": {
+      "title": "Warleader Shakiri",
+      "faction": "MINBARI",
+      "stats": {
+        "diplomacy": 6,
+        "intrigue": 1,
+        "leadership": 5,
+        "cost": 11
+      }
+    },
+    "char_warren_keffer": {
+      "title": "Warren Keffer",
+      "faction": "HUMAN",
+      "stats": {
+        "leadership": 2,
+        "cost": 5
+      }
+    },
+    "char_zack_allen": {
+      "title": "Zack Allan",
+      "faction": "HUMAN",
+      "stats": {
+        "diplomacy": 1,
+        "intrigue": 1,
+        "cost": 6
+      }
+    }
+  },
+  "stats": {
+    "char_adira_tyree": {
+      "intrigue": 3,
+      "cost": 5
+    },
+    "char_ashan": {
+      "cost": 4,
+      "diplomacy": 1,
+      "intrigue": 1
+    },
+    "char_bester": {
+      "cost": 12,
+      "intrigue": 5,
+      "psi": 12
+    },
+    "char_carn_mollari": {
+      "cost": 4,
+      "diplomacy": 1,
+      "intrigue": 1
+    },
+    "char_catherine_sakai": {
+      "cost": 5,
+      "diplomacy": 1
+    },
+    "char_centauri_agent": {
+      "cost": 4,
+      "intrigue": 3
+    },
+    "char_centauri_aide": {
+      "cost": 3,
+      "diplomacy": 2
+    },
+    "char_centauri_captain": {
+      "cost": 3,
+      "leadership": 2
+    },
+    "char_centauri_telepath": {
+      "cost": 7,
+      "intrigue": 1,
+      "psi": 5
+    },
+    "char_cynthia_torqueman": {
+      "cost": 5,
+      "diplomacy": 1
+    },
+    "char_dan_randall": {
+      "diplomacy": 1,
+      "cost": 7
+    },
+    "char_delenn": {
+      "diplomacy": 6,
+      "leadership": 3
+    },
+    "char_delenn_transformed": {
+      "diplomacy": 7,
+      "leadership": 4
+    },
+    "char_dhaliri": {
+      "diplomacy": 6,
+      "intrigue": 2
+    },
+    "char_disaffected_centauri": {
+      "diplomacy": 2,
+      "cost": 6
+    },
+    "char_disaffected_human": {
+      "diplomacy": 2,
+      "cost": 6
+    },
+    "char_disaffected_minbari": {
+      "diplomacy": 2,
+      "cost": 6
+    },
+    "char_disaffected_narn": {
+      "diplomacy": 2,
+      "cost": 6
+    },
+    "char_draal": {
+      "diplomacy": 3,
+      "cost": 6
+    },
+    "char_drigo": {
+      "diplomacy": 2,
+      "intrigue": 4,
+      "cost": 8
+    },
+    "char_dunar": {
+      "diplomacy": 7,
+      "intrigue": 4,
+      "leadership": 4,
+      "cost": 11
+    },
+    "char_durog": {
+      "diplomacy": 4,
+      "intrigue": 3,
+      "cost": 8
+    },
+    "char_durlan": {
+      "diplomacy": 6,
+      "intrigue": 1,
+      "cost": 8
+    },
+    "char_elric": {
+      "diplomacy": 4,
+      "cost": 7
+    },
+    "char_emperor_turhan": {
+      "diplomacy": 9,
+      "intrigue": 3,
+      "cost": 11
+    },
+    "char_frederick_lantz": {
+      "diplomacy": 7,
+      "cost": 9
+    },
+    "char_gdrog": {
+      "diplomacy": 2,
+      "leadership": 3,
+      "cost": 6
+    },
+    "char_gkar": {
+      "diplomacy": 5,
+      "intrigue": 1,
+      "leadership": 3
+    },
+    "char_gsten": {
+      "cost": 12,
+      "diplomacy": 8,
+      "leadership": 5
+    },
+    "char_general_franklin": {
+      "diplomacy": 3,
+      "leadership": 3,
+      "cost": 8
+    },
+    "char_general_hague": {
+      "diplomacy": 3,
+      "intrigue": 3,
+      "leadership": 3,
+      "cost": 10
+    },
+    "char_hedronn": {
+      "cost": 9,
+      "diplomacy": 6,
+      "intrigue": 3
+    },
+    "char_human_agent": {
+      "cost": 3,
+      "intrigue": 2
+    },
+    "char_human_aide": {
+      "cost": 4,
+      "diplomacy": 3
+    },
+    "char_human_captain": {
+      "cost": 3,
+      "leadership": 2
+    },
+    "char_jadoc": {
+      "cost": 6,
+      "diplomacy": 2,
+      "leadership": 4
+    },
+    "char_jason_ironheart": {
+      "cost": 10,
+      "psi": 10
+    },
+    "char_jeffrey_sinclair": {
+      "diplomacy": 4,
+      "leadership": 3
+    },
+    "char_jhadur": {
+      "leadership": 5,
+      "cost": 10
+    },
+    "char_john_sheridan": {
+      "diplomacy": 4,
+      "intrigue": 2,
+      "leadership": 4,
+      "cost": 10
+    },
+    "char_kalain": {
+      "diplomacy": 2,
+      "leadership": 4,
+      "cost": 9
+    },
+    "char_khamak": {
+      "diplomacy": 8,
+      "cost": 11
+    },
+    "char_kodath": {
+      "diplomacy": 0,
+      "cost": 2
+    },
+    "char_kosh_naranek": {
+      "cost": 1
+    },
+    "char_lady_ladira": {
+      "diplomacy": 3,
+      "intrigue": 1,
+      "cost": 6
+    },
+    "char_lady_morella": {
+      "diplomacy": 5,
+      "intrigue": 2,
+      "cost": 8
+    },
+    "char_lennier": {
+      "intrigue": 3,
+      "cost": 4
+    },
+    "char_londo_mollari": {
+      "diplomacy": 4,
+      "intrigue": 4
+    },
+    "char_lord_kiro": {
+      "diplomacy": 5,
+      "intrigue": 3,
+      "cost": 10,
+      "leadership": 4
+    },
+    "char_lord_refa": {
+      "diplomacy": 3,
+      "intrigue": 6,
+      "cost": 8
+    },
+    "char_lord_valo": {
+      "diplomacy": 3,
+      "intrigue": 2,
+      "leadership": 3,
+      "cost": 9
+    },
+    "char_lovell": {
+      "intrigue": 2,
+      "cost": 5
+    },
+    "char_luis_santiago": {
+      "diplomacy": 12,
+      "cost": 11
+    },
+    "char_lyndisty": {
+      "intrigue": 2,
+      "cost": 5
+    },
+    "char_lyta_alexander": {
+      "intrigue": 1,
+      "psi": 5,
+      "cost": 8
+    },
+    "char_marcus_cole": {
+      "intrigue": 5,
+      "leadership": 2,
+      "cost": 11
+    },
+    "char_mary_ann_cramer": {
+      "intrigue": 1,
+      "cost": 7
+    },
+    "char_miagi_hidoshi": {
+      "diplomacy": 6,
+      "cost": 8
+    },
+    "char_michael_garibaldi": {
+      "intrigue": 3,
+      "cost": 8
+    },
+    "char_minbari_agent": {
+      "intrigue": 2,
+      "cost": 3
+    },
+    "char_minbari_aide": {
+      "diplomacy": 3,
+      "cost": 4
+    },
+    "char_minbari_captain": {
+      "leadership": 2,
+      "cost": 3
+    },
+    "char_minbari_telepath": {
+      "psi": 6,
+      "cost": 8
+    },
+    "char_minister_malachi": {
+      "diplomacy": 7,
+      "intrigue": 2,
+      "cost": 10
+    },
+    "char_morden": {
+      "diplomacy": 2,
+      "intrigue": 3,
+      "cost": 8
+    },
+    "char_mr_adams": {
+      "cost": 6,
+      "intrigue": 1
+    },
+    "char_ngrath": {
+      "intrigue": 5,
+      "cost": 1
+    },
+    "char_nafar": {
+      "diplomacy": 5,
+      "intrigue": 2,
+      "cost": 8
+    },
+    "char_nakal": {
+      "diplomacy": 2,
+      "leadership": 4,
+      "cost": 8
+    },
+    "char_natoth": {
+      "diplomacy": 3,
+      "intrigue": 1,
+      "leadership": 3,
+      "cost": 5
+    },
+    "char_narn_agent": {
+      "intrigue": 2,
+      "cost": 3
+    },
+    "char_narn_aide": {
+      "diplomacy": 2,
+      "cost": 3
+    },
+    "char_narn_captain": {
+      "leadership": 3,
+      "cost": 4
+    },
+    "char_neroon": {
+      "diplomacy": 2,
+      "intrigue": 1,
+      "leadership": 4,
+      "cost": 8
+    },
+    "char_rathenn": {
+      "diplomacy": 7,
+      "intrigue": 2,
+      "cost": 9
+    },
+    "char_rogue_soul_hunter": {
+      "intrigue": 3,
+      "cost": 9
+    },
+    "char_sandra_hiroshi": {
+      "leadership": 3,
+      "cost": 5
+    },
+    "char_sarah": {
+      "intrigue": 5,
+      "cost": 7
+    },
+    "char_senator_voudreau": {
+      "diplomacy": 7,
+      "intrigue": 2,
+      "cost": 8
+    },
+    "char_shakat": {
+      "diplomacy": 6,
+      "intrigue": 3,
+      "leadership": 4,
+      "cost": 10
+    },
+    "char_shal_mayan": {
+      "diplomacy": 1,
+      "cost": 5
+    },
+    "char_soul_hunter": {
+      "diplomacy": 2,
+      "cost": 9
+    },
+    "char_stephen_franklin": {
+      "intrigue": 3,
+      "cost": 5
+    },
+    "char_susan_ivanova": {
+      "diplomacy": 1,
+      "leadership": 3,
+      "cost": 4
+    },
+    "char_talon": {
+      "intrigue": 4,
+      "cost": 7
+    },
+    "char_talia_winters": {
+      "diplomacy": 1,
+      "psi": 5,
+      "cost": 6
+    },
+    "char_tupari": {
+      "diplomacy": 3,
+      "intrigue": 6,
+      "cost": 9
+    },
+    "char_urza_jaddo": {
+      "diplomacy": 6,
+      "intrigue": 1,
+      "leadership": 4,
+      "cost": 10
+    },
+    "char_vir_cotto": {
+      "diplomacy": 2,
+      "intrigue": 1,
+      "cost": 3
+    },
+    "char_warleader_shakiri": {
+      "diplomacy": 6,
+      "intrigue": 1,
+      "leadership": 5,
+      "cost": 11
+    },
+    "char_warren_keffer": {
+      "leadership": 2,
+      "cost": 5
+    },
+    "char_zack_allen": {
+      "diplomacy": 1,
+      "intrigue": 1,
+      "cost": 6
+    }
+  },
+  "text": {
+    "char_cynthia_torqueman": "Media character.\nRotate Cynthia Torqueman to support or oppose any number of conflicts at the same time. You\ndecide whether she supports or opposes each conflict",
+    "char_lady_ladira": "Seeress",
+    "char_lady_morella": "Seeress",
+    "char_narn_captain": "Multiple",
+    "char_senator_voudreau": "Earth Alliance Senator.",
+    "char_soul_hunter": "Soul Hunter. Cannot be sponsored by the Minbari faction. Rotate to cause the top character in another player's discard pile to become a supporting character for you for the rest of the turn. At the end of the turn, return him to the same discard pile. If the character is Limited, no other copy of that character may be in play"
+  },
+  "changes": [
+    {
+      "time": "2026-10-30T22:39:18.239Z",
+      "cardId": "char_adira_tyree",
+      "cardTitle": "Adira Tyree",
+      "stat": "intrigue",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T22:39:58.634Z",
+      "cardId": "char_carn_mollari",
+      "cardTitle": "Carn Mollari",
+      "stat": "flavorText",
+      "from": "",
+      "to": "Carn Mollari is the nephew of Londo Mollari. wanted to join the Centauri military, but Londo had him...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": "Mollari is the nephew of Londo Mollari. wanted to join the Centauri military, but Londo had him assigned to the agricultural colony on\nRagesh III.\"\n\nUnresolved-word notes :\n\n1. Both name instances are 5-8-pixel letterforms\n in the print. The letter after \"Ca\" is a two-arch blob compatible with both \"Cam\" and\n \"Carn\" at every scale and render\n tried . UNRESOLVED,\n candidates \"Cam\" \"Carn\"; deciding evidence `char_carn_mollari-word12x.png`,\n `char_carn_mollari-word12e.png`, `char_carn_mollari-word2-12x.png`.\n2. The title line, printed in larger type, legibly reads \"Carn Mollari\" \u00e2\u20ac\u201d recorded as printed,\n and NOT applied to the body instances .\n3. The flavour surname on line 1 also sits at the threshold ; recorded\n best-effort as \"Mollari.\" with this flag rather than silently, deciding evidence\n `char_carn_mollari-tail14x.png`"
+      }
+    },
+    {
+      "time": "2026-10-30T22:40:39.876Z",
+      "cardId": "char_centauri_captain",
+      "cardTitle": "Centauri Captain",
+      "stat": "flavorText",
+      "from": "",
+      "to": "Centauri war cruiser captains are typically well-seasoned, thanks to the many Centauri\ncampaigns ove...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": "Centauri war cruiser captains are typically well-seasoned, thanks to the many Centauri\ncampaigns over the years Some are quick on the trigger, while others may back down if their\nbluff is called.\"\n\nPunctuation notes :\n\n1. No terminal punctuation resolves after \"years\" at 7x, 8x or corner8x \u00e2\u20ac\u201d while the comma after\n \"seasoned\" , the comma after \"trigger\" and the period after \"called\" all DO resolve in the same scan. The absence\n is real at print level; \"years\" is transcribed without a trailing period, with a candidate\n period below resolution noted here rather than inserted.\n2. \"bluff\" \u00e2\u20ac\u201d the word prints with the narrow ascender between \"b\" and \"ff"
+      }
+    },
+    {
+      "time": "2026-10-30T22:41:24.965Z",
+      "cardId": "char_cynthia_torqueman",
+      "cardTitle": "Cynthia Torqueman",
+      "stat": "text",
+      "from": "ISN reporter. While in Inner Circle, once per round you may force one opponent to reveal the top car...",
+      "to": "Media character.\nRotate Cynthia Torqueman to support or oppose any number of conflicts at the same t...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "ISN reporter. While in Inner Circle, once per round you may force one opponent to reveal the top card of their draw pile.",
+        "proposal": "",
+        "printed": "Media character.\"\n\"Rotate Cynthia Torqueman to support or oppose any number of conflicts at the same time. You\ndecide whether she supports or opposes each conflict"
+      }
+    },
+    {
+      "time": "2026-10-30T22:41:39.872Z",
+      "cardId": "char_cynthia_torqueman",
+      "cardTitle": "Cynthia Torqueman",
+      "stat": "flavorText",
+      "from": "",
+      "to": "From its highly publicized debut three years ago, recent polls indicate a growing\ndissatisfaction wi...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": "From its highly publicized debut three years ago, recent polls indicate a growing\ndissatisfaction with the time, money, and effort consumed by this space-borne community.\"\n\u00e2\u20ac\u201dCynthia Torqueman, \"36 Hours on Babylon 5"
+      }
+    },
+    {
+      "time": "2026-10-30T22:41:44.004Z",
+      "cardId": "char_dan_randall",
+      "cardTitle": "Dan Randall",
+      "stat": "diplomacy",
+      "to": 0,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:41:48.241Z",
+      "cardId": "char_dan_randall",
+      "cardTitle": "Dan Randall",
+      "stat": "diplomacy",
+      "from": 0,
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:41:50.144Z",
+      "cardId": "char_dan_randall",
+      "cardTitle": "Dan Randall",
+      "stat": "cost",
+      "to": 7,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 7
+      }
+    },
+    {
+      "time": "2026-10-30T22:42:08.777Z",
+      "cardId": "char_delenn",
+      "cardTitle": "Delenn",
+      "stat": "diplomacy",
+      "to": 6,
+      "source": "authoritative",
+      "sourceValues": {
+        "authoritative": 6,
+        "deployed": 6,
+        "proposal": 6
+      }
+    },
+    {
+      "time": "2026-10-30T22:42:09.936Z",
+      "cardId": "char_delenn",
+      "cardTitle": "Delenn",
+      "stat": "leadership",
+      "to": 3,
+      "source": "authoritative",
+      "sourceValues": {
+        "authoritative": 3,
+        "deployed": 3,
+        "proposal": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:42:27.972Z",
+      "cardId": "char_delenn_transformed",
+      "cardTitle": "Delenn Transformed",
+      "stat": "diplomacy",
+      "to": 7,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T22:42:29.540Z",
+      "cardId": "char_delenn_transformed",
+      "cardTitle": "Delenn Transformed",
+      "stat": "leadership",
+      "to": 4,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T22:42:53.164Z",
+      "cardId": "char_delenn_transformed",
+      "cardTitle": "Delenn Transformed",
+      "stat": "flavorText",
+      "from": "",
+      "to": "\"My heart has not changed.\"\n\u00e2\u20ac\u201dDelenn",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": "My heart has not changed.\"\n\u00e2\u20ac\u201dDelenn"
+      }
+    },
+    {
+      "time": "2026-10-30T22:43:02.022Z",
+      "cardId": "char_dhaliri",
+      "cardTitle": "Dhaliri",
+      "stat": "diplomacy",
+      "to": 6,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:43:03.999Z",
+      "cardId": "char_dhaliri",
+      "cardTitle": "Dhaliri",
+      "stat": "intrigue",
+      "to": 2,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:43:20.047Z",
+      "cardId": "char_disaffected_centauri",
+      "cardTitle": "Disaffected Centauri",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:43:22.078Z",
+      "cardId": "char_disaffected_centauri",
+      "cardTitle": "Disaffected Centauri",
+      "stat": "cost",
+      "to": 0,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T22:43:24.985Z",
+      "cardId": "char_disaffected_centauri",
+      "cardTitle": "Disaffected Centauri",
+      "stat": "cost",
+      "from": 0,
+      "to": 6,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T22:43:35.596Z",
+      "cardId": "char_disaffected_human",
+      "cardTitle": "Disaffected Human",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:43:38.346Z",
+      "cardId": "char_disaffected_human",
+      "cardTitle": "Disaffected Human",
+      "stat": "cost",
+      "to": 6,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T22:43:51.060Z",
+      "cardId": "char_disaffected_minbari",
+      "cardTitle": "Disaffected Minbari",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:43:53.793Z",
+      "cardId": "char_disaffected_minbari",
+      "cardTitle": "Disaffected Minbari",
+      "stat": "cost",
+      "to": 6,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T22:44:15.849Z",
+      "cardId": "char_disaffected_narn",
+      "cardTitle": "Disaffected Narn",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:44:17.884Z",
+      "cardId": "char_disaffected_narn",
+      "cardTitle": "Disaffected Narn",
+      "stat": "cost",
+      "to": 6,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T22:44:25.495Z",
+      "cardId": "char_draal",
+      "cardTitle": "Draal",
+      "stat": "diplomacy",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T22:44:29.438Z",
+      "cardId": "char_draal",
+      "cardTitle": "Draal",
+      "stat": "cost",
+      "to": 6,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T22:44:33.088Z",
+      "cardId": "char_drigo",
+      "cardTitle": "Drigo",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:44:41.108Z",
+      "cardId": "char_drigo",
+      "cardTitle": "Drigo",
+      "stat": "intrigue",
+      "to": 4,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:44:45.814Z",
+      "cardId": "char_dunar",
+      "cardTitle": "Du'Nar",
+      "stat": "diplomacy",
+      "to": 7,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:44:46.270Z",
+      "cardId": "char_dunar",
+      "cardTitle": "Du'Nar",
+      "stat": "intrigue",
+      "to": 4,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T22:44:49.174Z",
+      "cardId": "char_dunar",
+      "cardTitle": "Du'Nar",
+      "stat": "leadership",
+      "to": 4,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:44:54.966Z",
+      "cardId": "char_dunar",
+      "cardTitle": "Du'Nar",
+      "stat": "cost",
+      "to": 11,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 11
+      }
+    },
+    {
+      "time": "2026-10-30T22:45:01.246Z",
+      "cardId": "char_durog",
+      "cardTitle": "Du'Rog",
+      "stat": "diplomacy",
+      "to": 4,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 1
+      }
+    },
+    {
+      "time": "2026-10-30T22:45:10.350Z",
+      "cardId": "char_durog",
+      "cardTitle": "Du'Rog",
+      "stat": "intrigue",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:45:14.366Z",
+      "cardId": "char_durlan",
+      "cardTitle": "Durlan",
+      "stat": "diplomacy",
+      "to": 6,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:45:18.000Z",
+      "cardId": "char_durlan",
+      "cardTitle": "Durlan",
+      "stat": "intrigue",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:45:28.244Z",
+      "cardId": "char_elric",
+      "cardTitle": "Elric",
+      "stat": "diplomacy",
+      "to": 4,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T22:45:46.541Z",
+      "cardId": "char_durog",
+      "cardTitle": "Du'Rog",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T22:45:48.845Z",
+      "cardId": "char_durlan",
+      "cardTitle": "Durlan",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T22:45:55.288Z",
+      "cardId": "char_drigo",
+      "cardTitle": "Drigo",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T22:46:22.436Z",
+      "cardId": "char_elric",
+      "cardTitle": "Elric",
+      "stat": "cost",
+      "to": 0,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 7
+      }
+    },
+    {
+      "time": "2026-10-30T22:46:25.076Z",
+      "cardId": "char_elric",
+      "cardTitle": "Elric",
+      "stat": "cost",
+      "from": 0,
+      "to": 7,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 7
+      }
+    },
+    {
+      "time": "2026-10-30T22:46:34.310Z",
+      "cardId": "char_emperor_turhan",
+      "cardTitle": "Emperor Turhan",
+      "stat": "diplomacy",
+      "to": 9,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T22:46:36.647Z",
+      "cardId": "char_emperor_turhan",
+      "cardTitle": "Emperor Turhan",
+      "stat": "intrigue",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:46:40.542Z",
+      "cardId": "char_emperor_turhan",
+      "cardTitle": "Emperor Turhan",
+      "stat": "cost",
+      "to": 11,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 11
+      }
+    },
+    {
+      "time": "2026-10-30T22:46:51.244Z",
+      "cardId": "char_frederick_lantz",
+      "cardTitle": "Frederick Lantz",
+      "stat": "diplomacy",
+      "to": 7,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T22:46:54.645Z",
+      "cardId": "char_frederick_lantz",
+      "cardTitle": "Frederick Lantz",
+      "stat": "cost",
+      "to": 9,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 9
+      }
+    },
+    {
+      "time": "2026-10-30T22:46:59.150Z",
+      "cardId": "char_gdrog",
+      "cardTitle": "G'Drog",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 1
+      }
+    },
+    {
+      "time": "2026-10-30T22:47:04.469Z",
+      "cardId": "char_gdrog",
+      "cardTitle": "G'Drog",
+      "stat": "leadership",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:47:07.984Z",
+      "cardId": "char_gdrog",
+      "cardTitle": "G'Drog",
+      "stat": "cost",
+      "to": 6,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T22:47:12.478Z",
+      "cardId": "char_gkar",
+      "cardTitle": "G'Kar",
+      "stat": "diplomacy",
+      "to": 5,
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": 4,
+        "deployed": 4,
+        "proposal": 4
+      }
+    },
+    {
+      "time": "2026-10-30T22:47:13.598Z",
+      "cardId": "char_gkar",
+      "cardTitle": "G'Kar",
+      "stat": "intrigue",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": 5,
+        "deployed": 5,
+        "proposal": 5
+      }
+    },
+    {
+      "time": "2026-10-30T22:47:20.209Z",
+      "cardId": "char_gkar",
+      "cardTitle": "G'Kar",
+      "stat": "leadership",
+      "to": 3,
+      "source": "authoritative",
+      "sourceValues": {
+        "authoritative": 3,
+        "deployed": 3,
+        "proposal": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:47:39.326Z",
+      "cardId": "char_general_franklin",
+      "cardTitle": "General Franklin",
+      "stat": "diplomacy",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:47:40.918Z",
+      "cardId": "char_general_franklin",
+      "cardTitle": "General Franklin",
+      "stat": "leadership",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T22:47:44.499Z",
+      "cardId": "char_general_franklin",
+      "cardTitle": "General Franklin",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T22:47:48.806Z",
+      "cardId": "char_general_hague",
+      "cardTitle": "General Hague",
+      "stat": "diplomacy",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:47:49.214Z",
+      "cardId": "char_general_hague",
+      "cardTitle": "General Hague",
+      "stat": "intrigue",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:47:52.334Z",
+      "cardId": "char_general_hague",
+      "cardTitle": "General Hague",
+      "stat": "leadership",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T22:47:55.747Z",
+      "cardId": "char_general_hague",
+      "cardTitle": "General Hague",
+      "stat": "cost",
+      "to": 10,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 10
+      }
+    },
+    {
+      "time": "2026-10-30T22:48:56.013Z",
+      "cardId": "char_jeffrey_sinclair",
+      "cardTitle": "Jeffrey Sinclair",
+      "stat": "diplomacy",
+      "to": 4,
+      "source": "authoritative",
+      "sourceValues": {
+        "authoritative": 4,
+        "deployed": 4,
+        "proposal": 4
+      }
+    },
+    {
+      "time": "2026-10-30T22:48:59.516Z",
+      "cardId": "char_jeffrey_sinclair",
+      "cardTitle": "Jeffrey Sinclair",
+      "stat": "leadership",
+      "to": 3,
+      "source": "authoritative",
+      "sourceValues": {
+        "authoritative": 3,
+        "deployed": 3,
+        "proposal": 0
+      }
+    },
+    {
+      "time": "2026-10-30T22:49:04.039Z",
+      "cardId": "char_jhadur",
+      "cardTitle": "Jha'Dur",
+      "stat": "leadership",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:49:19.235Z",
+      "cardId": "char_jhadur",
+      "cardTitle": "Jha'Dur",
+      "stat": "leadership",
+      "from": 1,
+      "to": 5,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:50:21.867Z",
+      "cardId": "char_jhadur",
+      "cardTitle": "Jha'Dur",
+      "stat": "flavorText",
+      "from": "",
+      "to": "Jha'Dur is an infamous Dilgar war criminal known as \"Deathwalker\".\nDuring the Dilgar invasion, she c...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": ""
+      }
+    },
+    {
+      "time": "2026-10-30T22:50:35.642Z",
+      "cardId": "char_jhadur",
+      "cardTitle": "Jha'Dur",
+      "stat": "cost",
+      "to": 10,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 10
+      }
+    },
+    {
+      "time": "2026-10-30T22:50:40.430Z",
+      "cardId": "char_john_sheridan",
+      "cardTitle": "John Sheridan",
+      "stat": "diplomacy",
+      "to": 4,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T22:50:40.838Z",
+      "cardId": "char_john_sheridan",
+      "cardTitle": "John Sheridan",
+      "stat": "intrigue",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:50:42.790Z",
+      "cardId": "char_john_sheridan",
+      "cardTitle": "John Sheridan",
+      "stat": "leadership",
+      "to": 4,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T22:50:50.760Z",
+      "cardId": "char_john_sheridan",
+      "cardTitle": "John Sheridan",
+      "stat": "cost",
+      "to": 10,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 10
+      }
+    },
+    {
+      "time": "2026-10-30T22:52:18.513Z",
+      "cardId": "char_john_sheridan",
+      "cardTitle": "John Sheridan",
+      "stat": "flavorText",
+      "from": "",
+      "to": "Captain John Sheridan is the son of a retired Earth diplomat.\nHe is noted for being the only EarthFo...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": ""
+      }
+    },
+    {
+      "time": "2026-10-30T22:52:33.822Z",
+      "cardId": "char_kalain",
+      "cardTitle": "Kalain",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:52:35.750Z",
+      "cardId": "char_kalain",
+      "cardTitle": "Kalain",
+      "stat": "leadership",
+      "to": 4,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T22:52:45.354Z",
+      "cardId": "char_kalain",
+      "cardTitle": "Kalain",
+      "stat": "cost",
+      "to": 9,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 9
+      }
+    },
+    {
+      "time": "2026-10-30T22:52:49.225Z",
+      "cardId": "char_kalain",
+      "cardTitle": "Kalain",
+      "stat": "flavorText",
+      "from": "",
+      "to": "\"We do not harm our own kind, Kalain. We never have.\" \"Perhaps it is time to start. The Grey Council...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": "We do not harm our own kind, Kalain. We never have.\" \"Perhaps it is time to start. The Grey Council has betrayed us. What does a little blood matter now?\" \u00e2\u20ac\u201d Kalain, replying to Hedronn"
+      }
+    },
+    {
+      "time": "2026-10-30T22:52:53.391Z",
+      "cardId": "char_khamak",
+      "cardTitle": "Kha'Mak",
+      "stat": "diplomacy",
+      "to": 0,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:52:58.318Z",
+      "cardId": "char_khamak",
+      "cardTitle": "Kha'Mak",
+      "stat": "diplomacy",
+      "from": 0,
+      "to": 8,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:53:03.623Z",
+      "cardId": "char_khamak",
+      "cardTitle": "Kha'Mak",
+      "stat": "cost",
+      "to": 11,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 11
+      }
+    },
+    {
+      "time": "2026-10-30T22:53:09.043Z",
+      "cardId": "char_kodath",
+      "cardTitle": "Ko'Dath",
+      "stat": "diplomacy",
+      "to": 0,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 1
+      }
+    },
+    {
+      "time": "2026-10-30T22:53:12.591Z",
+      "cardId": "char_kodath",
+      "cardTitle": "Ko'Dath",
+      "stat": "cost",
+      "to": 2,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:53:29.241Z",
+      "cardId": "char_kosh_naranek",
+      "cardTitle": "Kosh Naranek",
+      "stat": "cost",
+      "to": 1,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 1
+      }
+    },
+    {
+      "time": "2026-10-30T22:53:33.437Z",
+      "cardId": "char_lady_ladira",
+      "cardTitle": "Lady Ladira",
+      "stat": "diplomacy",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:53:35.279Z",
+      "cardId": "char_lady_ladira",
+      "cardTitle": "Lady Ladira",
+      "stat": "intrigue",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:53:52.153Z",
+      "cardId": "char_lady_ladira",
+      "cardTitle": "Lady Ladira",
+      "stat": "cost",
+      "to": 6,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T22:54:09.315Z",
+      "cardId": "char_lady_ladira",
+      "cardTitle": "Lady Ladira",
+      "stat": "text",
+      "from": "Once per round, you may look at the top card of any player's draw pile.",
+      "to": "Seeress",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "Once per round, you may look at the top card of any player's draw pile.",
+        "proposal": "",
+        "printed": "Lady Ladira is a seer and prophetess. When she arrives on Babylon 5, she is struck by a compelling vision \u00e2\u20ac\u201d the station's future destruction. She warns that this future may be avoided, but cannot say how"
+      }
+    },
+    {
+      "time": "2026-10-30T22:54:35.396Z",
+      "cardId": "char_lady_ladira",
+      "cardTitle": "Lady Ladira",
+      "stat": "flavorText",
+      "from": "",
+      "to": "Lady Ladira is a seer and prophetess. When she arrives on Babylon 5, she is struck by a compelling v...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": ""
+      }
+    },
+    {
+      "time": "2026-10-30T22:54:39.598Z",
+      "cardId": "char_lady_morella",
+      "cardTitle": "Lady Morella",
+      "stat": "diplomacy",
+      "to": 5,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T22:54:40.046Z",
+      "cardId": "char_lady_morella",
+      "cardTitle": "Lady Morella",
+      "stat": "intrigue",
+      "to": 2,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T22:54:44.461Z",
+      "cardId": "char_lady_morella",
+      "cardTitle": "Lady Morella",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T22:54:49.019Z",
+      "cardId": "char_lady_morella",
+      "cardTitle": "Lady Morella",
+      "stat": "text",
+      "from": "While Lady Morella is in your Inner Circle, once per game you may return one of your discarded chara...",
+      "to": "Seeress",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "While Lady Morella is in your Inner Circle, once per game you may return one of your discarded character cards to your hand.",
+        "proposal": "",
+        "printed": "Lady Morella is the wife of Emperor Turhan. She is also a prophetess, able to see into the future. Londo may request her assistance to confirm if the visions of her destiny are true, and if he can do anything to avoid those events"
+      }
+    },
+    {
+      "time": "2026-10-30T22:54:52.719Z",
+      "cardId": "char_lady_morella",
+      "cardTitle": "Lady Morella",
+      "stat": "flavorText",
+      "from": "",
+      "to": "Lady Morella is the wife of Emperor Turhan. She is also a prophetess, able to see into the future. L...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": ""
+      }
+    },
+    {
+      "time": "2026-10-30T22:54:57.094Z",
+      "cardId": "char_lennier",
+      "cardTitle": "Lennier",
+      "stat": "intrigue",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T22:55:02.168Z",
+      "cardId": "char_lennier",
+      "cardTitle": "Lennier",
+      "stat": "cost",
+      "to": 4,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T22:55:09.941Z",
+      "cardId": "char_londo_mollari",
+      "cardTitle": "Londo Mollari",
+      "stat": "diplomacy",
+      "to": 4,
+      "source": "authoritative",
+      "sourceValues": {
+        "authoritative": 4,
+        "deployed": 4,
+        "proposal": 4
+      }
+    },
+    {
+      "time": "2026-10-30T22:55:18.247Z",
+      "cardId": "char_londo_mollari",
+      "cardTitle": "Londo Mollari",
+      "stat": "intrigue",
+      "to": 4,
+      "source": "authoritative",
+      "sourceValues": {
+        "authoritative": 4,
+        "deployed": 4,
+        "proposal": 4
+      }
+    },
+    {
+      "time": "2026-10-30T22:55:21.466Z",
+      "cardId": "char_londo_mollari",
+      "cardTitle": "Londo Mollari",
+      "stat": "flavorText",
+      "from": "",
+      "to": "\"I want it all back, the way it was.\" \u00e2\u20ac\u201d Londo Mollari",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": "I want it all back, the way it was.\" \u00e2\u20ac\u201d Londo Mollari"
+      }
+    },
+    {
+      "time": "2026-10-30T23:16:38.622Z",
+      "cardId": "char_lord_kiro",
+      "cardTitle": "Lord Kiro",
+      "stat": "diplomacy",
+      "to": 5,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:16:38.982Z",
+      "cardId": "char_lord_kiro",
+      "cardTitle": "Lord Kiro",
+      "stat": "intrigue",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:16:42.099Z",
+      "cardId": "char_lord_kiro",
+      "cardTitle": "Lord Kiro",
+      "stat": "cost",
+      "to": 4,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 10
+      }
+    },
+    {
+      "time": "2026-10-30T23:16:46.302Z",
+      "cardId": "char_lord_kiro",
+      "cardTitle": "Lord Kiro",
+      "stat": "leadership",
+      "to": 4,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:16:56.752Z",
+      "cardId": "char_lord_kiro",
+      "cardTitle": "Lord Kiro",
+      "stat": "cost",
+      "from": 4,
+      "to": 10,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 10
+      }
+    },
+    {
+      "time": "2026-10-30T23:17:02.878Z",
+      "cardId": "char_lord_refa",
+      "cardTitle": "Lord Refa",
+      "stat": "diplomacy",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:17:06.226Z",
+      "cardId": "char_lord_refa",
+      "cardTitle": "Lord Refa",
+      "stat": "intrigue",
+      "to": 6,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:17:10.611Z",
+      "cardId": "char_lord_refa",
+      "cardTitle": "Lord Refa",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T23:17:15.438Z",
+      "cardId": "char_lord_valo",
+      "cardTitle": "Lord Valo",
+      "stat": "diplomacy",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:17:15.838Z",
+      "cardId": "char_lord_valo",
+      "cardTitle": "Lord Valo",
+      "stat": "intrigue",
+      "to": 2,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:17:16.798Z",
+      "cardId": "char_lord_valo",
+      "cardTitle": "Lord Valo",
+      "stat": "leadership",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 1
+      }
+    },
+    {
+      "time": "2026-10-30T23:17:22.756Z",
+      "cardId": "char_lord_valo",
+      "cardTitle": "Lord Valo",
+      "stat": "cost",
+      "to": 9,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 9
+      }
+    },
+    {
+      "time": "2026-10-30T23:17:39.254Z",
+      "cardId": "char_lovell",
+      "cardTitle": "Lovell",
+      "stat": "intrigue",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 1
+      }
+    },
+    {
+      "time": "2026-10-30T23:17:49.493Z",
+      "cardId": "char_lovell",
+      "cardTitle": "Lovell",
+      "stat": "cost",
+      "to": 5,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:17:56.102Z",
+      "cardId": "char_luis_santiago",
+      "cardTitle": "Luis Santiago",
+      "stat": "diplomacy",
+      "to": 12,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:17:59.793Z",
+      "cardId": "char_luis_santiago",
+      "cardTitle": "Luis Santiago",
+      "stat": "cost",
+      "to": 11,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 11
+      }
+    },
+    {
+      "time": "2026-10-30T23:18:05.526Z",
+      "cardId": "char_lyndisty",
+      "cardTitle": "Lyndisty",
+      "stat": "intrigue",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:18:09.837Z",
+      "cardId": "char_lyndisty",
+      "cardTitle": "Lyndisty",
+      "stat": "cost",
+      "to": 5,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:18:18.990Z",
+      "cardId": "char_lyta_alexander",
+      "cardTitle": "Lyta Alexander",
+      "stat": "intrigue",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:18:19.806Z",
+      "cardId": "char_lyta_alexander",
+      "cardTitle": "Lyta Alexander",
+      "stat": "psi",
+      "to": 5,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:18:25.284Z",
+      "cardId": "char_lyta_alexander",
+      "cardTitle": "Lyta Alexander",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T23:18:35.358Z",
+      "cardId": "char_marcus_cole",
+      "cardTitle": "Marcus Cole",
+      "stat": "intrigue",
+      "to": 5,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:18:37.670Z",
+      "cardId": "char_marcus_cole",
+      "cardTitle": "Marcus Cole",
+      "stat": "leadership",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:18:41.040Z",
+      "cardId": "char_marcus_cole",
+      "cardTitle": "Marcus Cole",
+      "stat": "cost",
+      "to": 11,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 11
+      }
+    },
+    {
+      "time": "2026-10-30T23:18:47.790Z",
+      "cardId": "char_mary_ann_cramer",
+      "cardTitle": "Mary Ann Cramer",
+      "stat": "intrigue",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:18:52.099Z",
+      "cardId": "char_mary_ann_cramer",
+      "cardTitle": "Mary Ann Cramer",
+      "stat": "cost",
+      "to": 7,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 7
+      }
+    },
+    {
+      "time": "2026-10-30T23:19:02.310Z",
+      "cardId": "char_miagi_hidoshi",
+      "cardTitle": "Miagi Hidoshi",
+      "stat": "diplomacy",
+      "to": 6,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:19:09.053Z",
+      "cardId": "char_miagi_hidoshi",
+      "cardTitle": "Miagi Hidoshi",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T23:19:14.702Z",
+      "cardId": "char_michael_garibaldi",
+      "cardTitle": "Michael Garibaldi",
+      "stat": "intrigue",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:19:18.952Z",
+      "cardId": "char_michael_garibaldi",
+      "cardTitle": "Michael Garibaldi",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T23:19:23.574Z",
+      "cardId": "char_minbari_agent",
+      "cardTitle": "Minbari Agent",
+      "stat": "intrigue",
+      "to": 2,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:19:27.173Z",
+      "cardId": "char_minbari_agent",
+      "cardTitle": "Minbari Agent",
+      "stat": "cost",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:19:33.462Z",
+      "cardId": "char_minbari_aide",
+      "cardTitle": "Minbari Aide",
+      "stat": "diplomacy",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:19:43.017Z",
+      "cardId": "char_minbari_aide",
+      "cardTitle": "Minbari Aide",
+      "stat": "cost",
+      "to": 4,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:20:22.546Z",
+      "cardId": "char_minbari_aide",
+      "cardTitle": "Minbari Aide",
+      "stat": "flavorText",
+      "from": "",
+      "to": "Lennier is Delenn's assigned attache, but other Minbari may arrive with specific instructions for th...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": ""
+      }
+    },
+    {
+      "time": "2026-10-30T23:20:27.830Z",
+      "cardId": "char_minbari_captain",
+      "cardTitle": "Minbari Captain",
+      "stat": "leadership",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:20:33.600Z",
+      "cardId": "char_minbari_captain",
+      "cardTitle": "Minbari Captain",
+      "stat": "cost",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:21:12.889Z",
+      "cardId": "char_minbari_captain",
+      "cardTitle": "Minbari Captain",
+      "stat": "flavorText",
+      "from": "",
+      "to": "All three castes have their own cruisers, but the warrior caste is responsible for defending Minbari...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": ""
+      }
+    },
+    {
+      "time": "2026-10-30T23:21:18.990Z",
+      "cardId": "char_minbari_telepath",
+      "cardTitle": "Minbari Telepath",
+      "stat": "psi",
+      "to": 6,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:21:23.365Z",
+      "cardId": "char_minbari_telepath",
+      "cardTitle": "Minbari Telepath",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T23:21:28.670Z",
+      "cardId": "char_minister_malachi",
+      "cardTitle": "Minister Malachi",
+      "stat": "diplomacy",
+      "to": 7,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:21:30.398Z",
+      "cardId": "char_minister_malachi",
+      "cardTitle": "Minister Malachi",
+      "stat": "intrigue",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:21:36.082Z",
+      "cardId": "char_minister_malachi",
+      "cardTitle": "Minister Malachi",
+      "stat": "cost",
+      "to": 10,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 10
+      }
+    },
+    {
+      "time": "2026-10-30T23:21:44.030Z",
+      "cardId": "char_morden",
+      "cardTitle": "Morden",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:21:44.790Z",
+      "cardId": "char_morden",
+      "cardTitle": "Morden",
+      "stat": "intrigue",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:21:51.124Z",
+      "cardId": "char_morden",
+      "cardTitle": "Morden",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T23:21:59.635Z",
+      "cardId": "char_mr_adams",
+      "cardTitle": "Mr. Adams",
+      "stat": "cost",
+      "to": 6,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T23:22:03.554Z",
+      "cardId": "char_mr_adams",
+      "cardTitle": "Mr. Adams",
+      "stat": "intrigue",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:22:14.742Z",
+      "cardId": "char_ngrath",
+      "cardTitle": "N'Grath",
+      "stat": "intrigue",
+      "to": 5,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:22:19.221Z",
+      "cardId": "char_ngrath",
+      "cardTitle": "N'Grath",
+      "stat": "cost",
+      "to": 1,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 1
+      }
+    },
+    {
+      "time": "2026-10-30T23:22:30.310Z",
+      "cardId": "char_nafar",
+      "cardTitle": "Na'Far",
+      "stat": "diplomacy",
+      "to": 5,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:22:30.726Z",
+      "cardId": "char_nafar",
+      "cardTitle": "Na'Far",
+      "stat": "intrigue",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:22:35.586Z",
+      "cardId": "char_nafar",
+      "cardTitle": "Na'Far",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T23:22:39.662Z",
+      "cardId": "char_nakal",
+      "cardTitle": "Na'Kal",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:22:41.054Z",
+      "cardId": "char_nakal",
+      "cardTitle": "Na'Kal",
+      "stat": "leadership",
+      "to": 4,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:22:44.810Z",
+      "cardId": "char_nakal",
+      "cardTitle": "Na'Kal",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T23:22:48.806Z",
+      "cardId": "char_natoth",
+      "cardTitle": "Na'Toth",
+      "stat": "diplomacy",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:22:49.262Z",
+      "cardId": "char_natoth",
+      "cardTitle": "Na'Toth",
+      "stat": "intrigue",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:23:00.406Z",
+      "cardId": "char_natoth",
+      "cardTitle": "Na'Toth",
+      "stat": "cost",
+      "to": 5,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:23:05.137Z",
+      "cardId": "char_narn_agent",
+      "cardTitle": "Narn Agent",
+      "stat": "intrigue",
+      "to": 0,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:23:08.870Z",
+      "cardId": "char_narn_agent",
+      "cardTitle": "Narn Agent",
+      "stat": "intrigue",
+      "from": 0,
+      "to": 2,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:23:14.745Z",
+      "cardId": "char_narn_agent",
+      "cardTitle": "Narn Agent",
+      "stat": "cost",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:23:47.420Z",
+      "cardId": "char_narn_agent",
+      "cardTitle": "Narn Agent",
+      "stat": "flavorText",
+      "from": "",
+      "to": "The Narn can hardly be called a subtle people, but even the Nam Regime has its intrigues.\nRivalries ...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": ""
+      }
+    },
+    {
+      "time": "2026-10-30T23:23:52.514Z",
+      "cardId": "char_narn_aide",
+      "cardTitle": "Narn Aide",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 1
+      }
+    },
+    {
+      "time": "2026-10-30T23:23:54.681Z",
+      "cardId": "char_narn_aide",
+      "cardTitle": "Narn Aide",
+      "stat": "cost",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:24:21.785Z",
+      "cardId": "char_narn_aide",
+      "cardTitle": "Narn Aide",
+      "stat": "flavorText",
+      "from": "",
+      "to": "With Narn more than 12 light-years away from Babylon 5, Ambassador G'Kar must rely on diplomatic cou...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": ""
+      }
+    },
+    {
+      "time": "2026-10-30T23:24:29.270Z",
+      "cardId": "char_narn_captain",
+      "cardTitle": "Narn Captain",
+      "stat": "leadership",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:24:37.843Z",
+      "cardId": "char_narn_captain",
+      "cardTitle": "Narn Captain",
+      "stat": "cost",
+      "to": 4,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:24:41.307Z",
+      "cardId": "char_narn_captain",
+      "cardTitle": "Narn Captain",
+      "stat": "text",
+      "from": "Generic Narn captain. +1 Military to one Narn fleet while in Inner Circle.",
+      "to": "",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "Generic Narn captain. +1 Military to one Narn fleet while in Inner Circle.",
+        "proposal": "",
+        "printed": "Having survived a century of Centauri occupation, the Narn military have become fierce and aggressive warriors. Expect a Narn captain to be extremely loyal to his people, and to be willing to sacrifice himself and his ship to protect Narn civilians"
+      }
+    },
+    {
+      "time": "2026-10-30T23:24:43.416Z",
+      "cardId": "char_narn_captain",
+      "cardTitle": "Narn Captain",
+      "stat": "flavorText",
+      "from": "",
+      "to": "Having survived a century of Centauri occupation, the Narn military have become fierce and aggressiv...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": "None separate from rules text block"
+      }
+    },
+    {
+      "time": "2026-10-30T23:25:00.571Z",
+      "cardId": "char_narn_captain",
+      "cardTitle": "Narn Captain",
+      "stat": "text",
+      "from": "Generic Narn captain. +1 Military to one Narn fleet while in Inner Circle.",
+      "to": "Multiple",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "Generic Narn captain. +1 Military to one Narn fleet while in Inner Circle.",
+        "proposal": "",
+        "printed": "Having survived a century of Centauri occupation, the Narn military have become fierce and aggressive warriors. Expect a Narn captain to be extremely loyal to his people, and to be willing to sacrifice himself and his ship to protect Narn civilians"
+      }
+    },
+    {
+      "time": "2026-10-30T23:25:07.358Z",
+      "cardId": "char_neroon",
+      "cardTitle": "Neroon",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:25:07.790Z",
+      "cardId": "char_neroon",
+      "cardTitle": "Neroon",
+      "stat": "intrigue",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:25:13.146Z",
+      "cardId": "char_neroon",
+      "cardTitle": "Neroon",
+      "stat": "cost",
+      "to": 4,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T23:25:18.070Z",
+      "cardId": "char_rathenn",
+      "cardTitle": "Rathenn",
+      "stat": "diplomacy",
+      "to": 7,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:25:18.846Z",
+      "cardId": "char_rathenn",
+      "cardTitle": "Rathenn",
+      "stat": "intrigue",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:25:30.624Z",
+      "cardId": "char_rathenn",
+      "cardTitle": "Rathenn",
+      "stat": "cost",
+      "to": 9,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 9
+      }
+    },
+    {
+      "time": "2026-10-30T23:25:35.366Z",
+      "cardId": "char_rogue_soul_hunter",
+      "cardTitle": "Rogue Soul Hunter",
+      "stat": "intrigue",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:25:39.313Z",
+      "cardId": "char_rogue_soul_hunter",
+      "cardTitle": "Rogue Soul Hunter",
+      "stat": "cost",
+      "to": 9,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 9
+      }
+    },
+    {
+      "time": "2026-10-30T23:25:43.966Z",
+      "cardId": "char_sandra_hiroshi",
+      "cardTitle": "Sandra Hiroshi",
+      "stat": "leadership",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 1
+      }
+    },
+    {
+      "time": "2026-10-30T23:25:51.998Z",
+      "cardId": "char_sandra_hiroshi",
+      "cardTitle": "Sandra Hiroshi",
+      "stat": "cost",
+      "to": 5,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:26:01.262Z",
+      "cardId": "char_sarah",
+      "cardTitle": "Sarah",
+      "stat": "intrigue",
+      "to": 5,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:26:06.453Z",
+      "cardId": "char_sarah",
+      "cardTitle": "Sarah",
+      "stat": "cost",
+      "to": 7,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 7
+      }
+    },
+    {
+      "time": "2026-10-30T23:26:12.046Z",
+      "cardId": "char_senator_voudreau",
+      "cardTitle": "Senator Voudreau",
+      "stat": "diplomacy",
+      "to": 7,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:26:12.582Z",
+      "cardId": "char_senator_voudreau",
+      "cardTitle": "Senator Voudreau",
+      "stat": "intrigue",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:26:22.920Z",
+      "cardId": "char_senator_voudreau",
+      "cardTitle": "Senator Voudreau",
+      "stat": "cost",
+      "to": 8,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 8
+      }
+    },
+    {
+      "time": "2026-10-30T23:26:29.231Z",
+      "cardId": "char_senator_voudreau",
+      "cardTitle": "Senator Voudreau",
+      "stat": "text",
+      "from": "While Senator Voudreau is in your Inner Circle, Diplomacy conflicts you initiate cannot be cancelled...",
+      "to": "Earth Alliance Senator.",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "While Senator Voudreau is in your Inner Circle, Diplomacy conflicts you initiate cannot be cancelled by Event cards.",
+        "proposal": "",
+        "printed": "Earth Alliance Senator. Elise Voudreau is an Earth Alliance Senator. She has a particular interest in activities on Babylon 5 that may be linked to the rebellion on Mars colony. She believes that \"Practicality is more important than principles"
+      }
+    },
+    {
+      "time": "2026-10-30T23:26:32.078Z",
+      "cardId": "char_senator_voudreau",
+      "cardTitle": "Senator Voudreau",
+      "stat": "flavorText",
+      "from": "",
+      "to": "Elise Voudreau is an Earth Alliance Senator. She has a particular interest in activities on Babylon ...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": "None separate from rules text block"
+      }
+    },
+    {
+      "time": "2026-10-30T23:26:36.926Z",
+      "cardId": "char_shakat",
+      "cardTitle": "Shakat",
+      "stat": "diplomacy",
+      "to": 6,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 1
+      }
+    },
+    {
+      "time": "2026-10-30T23:26:37.334Z",
+      "cardId": "char_shakat",
+      "cardTitle": "Shakat",
+      "stat": "intrigue",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:26:38.934Z",
+      "cardId": "char_shakat",
+      "cardTitle": "Shakat",
+      "stat": "leadership",
+      "to": 4,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:26:52.855Z",
+      "cardId": "char_shakat",
+      "cardTitle": "Shakat",
+      "stat": "cost",
+      "to": 10,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 10
+      }
+    },
+    {
+      "time": "2026-10-30T23:26:59.398Z",
+      "cardId": "char_shal_mayan",
+      "cardTitle": "Shal Mayan",
+      "stat": "diplomacy",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:27:05.446Z",
+      "cardId": "char_shal_mayan",
+      "cardTitle": "Shal Mayan",
+      "stat": "cost",
+      "to": 5,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:27:17.566Z",
+      "cardId": "char_soul_hunter",
+      "cardTitle": "Soul Hunter",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:27:29.061Z",
+      "cardId": "char_soul_hunter",
+      "cardTitle": "Soul Hunter",
+      "stat": "cost",
+      "to": 9,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 9
+      }
+    },
+    {
+      "time": "2026-10-30T23:27:39.171Z",
+      "cardId": "char_soul_hunter",
+      "cardTitle": "Soul Hunter",
+      "stat": "text",
+      "from": "May be recruited by any faction. While in Inner Circle, Aftermath cards cost your opponents 1 extra ...",
+      "to": "Soul Hunter. Cannot be sponsored by the Minbari faction. Rotate to cause the top character in anothe...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "May be recruited by any faction. While in Inner Circle, Aftermath cards cost your opponents 1 extra Influence.",
+        "proposal": "",
+        "printed": "**Soul Hunter.** Cannot be sponsored by the Minbari faction. Rotate to cause the top character in another player's discard pile to become a supporting character for you for the rest of the turn. At the end of the turn, return him to the same discard pile. If the character is Limited, no other copy of that character may be in play"
+      }
+    },
+    {
+      "time": "2026-10-30T23:27:43.314Z",
+      "cardId": "char_stephen_franklin",
+      "cardTitle": "Stephen Franklin",
+      "stat": "intrigue",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:27:49.466Z",
+      "cardId": "char_stephen_franklin",
+      "cardTitle": "Stephen Franklin",
+      "stat": "cost",
+      "to": 5,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:27:55.637Z",
+      "cardId": "char_susan_ivanova",
+      "cardTitle": "Susan Ivanova",
+      "stat": "diplomacy",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:27:57.259Z",
+      "cardId": "char_susan_ivanova",
+      "cardTitle": "Susan Ivanova",
+      "stat": "leadership",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 0
+      }
+    },
+    {
+      "time": "2026-10-30T23:28:02.424Z",
+      "cardId": "char_susan_ivanova",
+      "cardTitle": "Susan Ivanova",
+      "stat": "cost",
+      "to": 4,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:28:08.032Z",
+      "cardId": "char_talon",
+      "cardTitle": "Ta'Lon",
+      "stat": "intrigue",
+      "to": 4,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:28:13.402Z",
+      "cardId": "char_talon",
+      "cardTitle": "Ta'Lon",
+      "stat": "cost",
+      "to": 7,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 7
+      }
+    },
+    {
+      "time": "2026-10-30T23:28:22.795Z",
+      "cardId": "char_talia_winters",
+      "cardTitle": "Talia Winters",
+      "stat": "diplomacy",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:28:25.574Z",
+      "cardId": "char_talia_winters",
+      "cardTitle": "Talia Winters",
+      "stat": "psi",
+      "to": 5,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 4
+      }
+    },
+    {
+      "time": "2026-10-30T23:28:31.647Z",
+      "cardId": "char_talia_winters",
+      "cardTitle": "Talia Winters",
+      "stat": "cost",
+      "to": 6,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T23:28:52.934Z",
+      "cardId": "char_tupari",
+      "cardTitle": "Tu'Pari",
+      "stat": "diplomacy",
+      "to": 3,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 1
+      }
+    },
+    {
+      "time": "2026-10-30T23:28:54.358Z",
+      "cardId": "char_tupari",
+      "cardTitle": "Tu'Pari",
+      "stat": "intrigue",
+      "to": 6,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 6
+      }
+    },
+    {
+      "time": "2026-10-30T23:29:03.929Z",
+      "cardId": "char_tupari",
+      "cardTitle": "Tu'Pari",
+      "stat": "cost",
+      "to": 9,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 9
+      }
+    },
+    {
+      "time": "2026-10-30T23:29:09.950Z",
+      "cardId": "char_urza_jaddo",
+      "cardTitle": "Urza Jaddo",
+      "stat": "diplomacy",
+      "to": 6,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:29:10.366Z",
+      "cardId": "char_urza_jaddo",
+      "cardTitle": "Urza Jaddo",
+      "stat": "intrigue",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:29:11.686Z",
+      "cardId": "char_urza_jaddo",
+      "cardTitle": "Urza Jaddo",
+      "stat": "leadership",
+      "to": 4,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:29:19.576Z",
+      "cardId": "char_urza_jaddo",
+      "cardTitle": "Urza Jaddo",
+      "stat": "cost",
+      "to": 10,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 10
+      }
+    },
+    {
+      "time": "2026-10-30T23:29:25.297Z",
+      "cardId": "char_urza_jaddo",
+      "cardTitle": "Urza Jaddo",
+      "stat": "flavorText",
+      "from": "",
+      "to": "\"How fitting you should die with a song on your lips.\"\n\u00e2\u20ac\u201c Urza Jaddo, in a surprise greeting to Londo...",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": "How fitting you should die with a song on your lips.\"\n\u00e2\u20ac\u201c Urza Jaddo, in a surprise greeting to Londo Mollari"
+      }
+    },
+    {
+      "time": "2026-10-30T23:29:30.237Z",
+      "cardId": "char_vir_cotto",
+      "cardTitle": "Vir Cotto",
+      "stat": "diplomacy",
+      "to": 2,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:29:32.586Z",
+      "cardId": "char_vir_cotto",
+      "cardTitle": "Vir Cotto",
+      "stat": "intrigue",
+      "to": 1,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 1
+      }
+    },
+    {
+      "time": "2026-10-30T23:29:41.578Z",
+      "cardId": "char_vir_cotto",
+      "cardTitle": "Vir Cotto",
+      "stat": "cost",
+      "to": 3,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:30:23.684Z",
+      "cardId": "char_vir_cotto",
+      "cardTitle": "Vir Cotto",
+      "stat": "flavorText",
+      "from": "",
+      "to": "\"Some favors come at too high a price.\"\n\u00e2\u20ac\u201c Vir Cotto",
+      "source": "manual",
+      "sourceValues": {
+        "authoritative": "",
+        "deployed": "",
+        "proposal": "",
+        "printed": "Some favors come at too high a price.\"\n\u00e2\u20ac\u201c Vir Cotto"
+      }
+    },
+    {
+      "time": "2026-10-30T23:30:28.118Z",
+      "cardId": "char_warleader_shakiri",
+      "cardTitle": "Warleader Shakiri",
+      "stat": "diplomacy",
+      "to": 6,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:30:28.550Z",
+      "cardId": "char_warleader_shakiri",
+      "cardTitle": "Warleader Shakiri",
+      "stat": "intrigue",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:30:29.366Z",
+      "cardId": "char_warleader_shakiri",
+      "cardTitle": "Warleader Shakiri",
+      "stat": "leadership",
+      "to": 5,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 7
+      }
+    },
+    {
+      "time": "2026-10-30T23:30:35.697Z",
+      "cardId": "char_warleader_shakiri",
+      "cardTitle": "Warleader Shakiri",
+      "stat": "cost",
+      "to": 11,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 11
+      }
+    },
+    {
+      "time": "2026-10-30T23:30:39.982Z",
+      "cardId": "char_warren_keffer",
+      "cardTitle": "Warren Keffer",
+      "stat": "leadership",
+      "to": 2,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:30:43.058Z",
+      "cardId": "char_warren_keffer",
+      "cardTitle": "Warren Keffer",
+      "stat": "cost",
+      "to": 5,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 5
+      }
+    },
+    {
+      "time": "2026-10-30T23:30:50.286Z",
+      "cardId": "char_zack_allen",
+      "cardTitle": "Zack Allan",
+      "stat": "diplomacy",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 2
+      }
+    },
+    {
+      "time": "2026-10-30T23:30:51.382Z",
+      "cardId": "char_zack_allen",
+      "cardTitle": "Zack Allan",
+      "stat": "intrigue",
+      "to": 1,
+      "source": "manual",
+      "sourceValues": {
+        "deployed": 3
+      }
+    },
+    {
+      "time": "2026-10-30T23:30:55.097Z",
+      "cardId": "char_zack_allen",
+      "cardTitle": "Zack Allan",
+      "stat": "cost",
+      "to": 6,
+      "source": "deployed",
+      "sourceValues": {
+        "deployed": 6
+      }
+    }
+  ]
+}

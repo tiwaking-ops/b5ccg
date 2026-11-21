@@ -1,0 +1,6 @@
+Title: Narn Agent
+Cost: 2
+Type: Narn Character
+Keywords: Multiple.
+Text: The Narn can hardly be called a subtle people, but even the Narn Regime has its intrigues. Rivalries within Narn culture can easily turn deadly, and the tradition of Shon Kar requires lethal vengeance. Narns are fiercely loyal and not easily turned.
+Position/Mark: 3

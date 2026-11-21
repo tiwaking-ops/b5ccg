@@ -37,6 +37,12 @@
        lives here because the freeze contract spans both tools and the
        sandbox is shared; the copy of new-claim.ps1 under test is the
        real tool, invoked inside the sandbox layout)
+    17 new-claim.ps1 refuses a -Scope that omits a scope named in the
+       target row's own Scope cell (B5-0292), and names the row cell
+    18 new-claim.ps1 refuses a -Scope naming a scope outside the row
+       cell (B5-0292)
+    19 a claim naming EXACTLY the row's full scope set still succeeds
+    20 a single-scope row claimed with that one scope still succeeds
 
   Exits 0 when every case holds, 1 otherwise, listing the failures.
 #>
@@ -319,6 +325,101 @@ $freezeClaimWritten = Test-Path -LiteralPath (Join-Path $sb '.agent/CLAIMS/B5-04
 $ok = $ok -and ($c2 -eq 0) -and $freezeClaimWritten
 if (-not $ok) { $failures += ("case 16b: the freeze row itself was not claimable (exit={0}, claimWritten={1})" -f $c2, $freezeClaimWritten) }
 $results += [pscustomobject]@{ N=16; Verdict=$(if($ok){'PASS'}else{'FAIL'}) }
+
+# --- case 17: new-claim refuses a -Scope that omits a scope in the row cell --
+#     (the B5-0292 bypass) --------------------------------------------------
+# The overlap guard tests -Scope against OTHER claims only; a caller could name
+# just the free subset and claim a row whose full scope is partly held. Here the
+# subject row B5-0300 is 'resources,docs', a live claim by another agent holds
+# 'docs', and the caller names only 'resources'. Before B5-0292 this returned
+# CREATED; it must now be refused and name the row cell and the missing scope.
+Reset-Sandbox $false
+Set-SandboxLedger @(
+  '| ID | Status | Task | Scope | Claim | Report |',
+  '|---|---|---|---|---|---|',
+  '| B5-0202 | OPEN | parent row | tooling | - | - |',
+  '| B5-0202c | OPEN | sibling row | tooling | - | - |',
+  '| B5-0404 | OPEN | freeze window: WP-xx cross-scope rename, no other claim may be created | tooling | - | - |',
+  '| B5-0300 | OPEN | subject row | resources,docs | - | - |'
+)
+# a live claim by another agent holds 'docs' on its own OPEN row
+[System.IO.File]::WriteAllText((Join-Path $sb '.agent/CLAIMS/B5-0202.json'), '{"task":"B5-0202","agent_id":"other-agent-99","started_utc":"2026-10-19T18:00:00Z","ttl_min":30,"scope":["docs"],"javac":"25.0.4.1"}', (New-Object System.Text.UTF8Encoding($false)))
+Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'new-claim.ps1') -Destination (Join-Path $sb '.agent/tools/new-claim.ps1') -Force
+$sbNewClaim = Join-Path $sb '.agent/tools/new-claim.ps1'
+$old = $ErrorActionPreference
+$ErrorActionPreference = 'Continue'
+try {
+  $out = & powershell -NoProfile -ExecutionPolicy Bypass -File $sbNewClaim -TaskId B5-0300 -AgentId 'claimant-17' -Scope resources -Javac 25.0.4.1 2>&1
+  $c17 = $LASTEXITCODE
+} finally { $ErrorActionPreference = $old }
+$flat17 = (($out | ForEach-Object { [string]$_ }) -join ' ') -replace '\s+', ' '
+$w17 = Test-Path -LiteralPath (Join-Path $sb '.agent/CLAIMS/B5-0300.json')
+$ok = ($c17 -ne 0) -and (-not $w17) -and ($flat17 -match 'B5-0292') -and ($flat17 -match 'docs') -and ($flat17 -match 'resources,docs')
+if (-not $ok) { $failures += ("case 17: new-claim did NOT refuse a -Scope omitting a row-cell scope (exit={0}, claimWritten={1})" -f $c17, $w17) }
+$results += [pscustomobject]@{ N=17; Verdict=$(if($ok){'PASS'}else{'FAIL'}) }
+
+# --- case 18: a -Scope naming a scope OUTSIDE the row cell is refused -------
+# Same sandbox; B5-0300's cell is 'resources,docs' but the caller names 'model',
+# which the row does not own. A claim must not hold a scope no row grants.
+Reset-Sandbox $false
+Set-SandboxLedger @(
+  '| ID | Status | Task | Scope | Claim | Report |',
+  '|---|---|---|---|---|---|',
+  '| B5-0202 | OPEN | parent row | tooling | - | - |',
+  '| B5-0202c | OPEN | sibling row | tooling | - | - |',
+  '| B5-0404 | OPEN | freeze window: WP-xx cross-scope rename, no other claim may be created | tooling | - | - |',
+  '| B5-0300 | OPEN | subject row | resources,docs | - | - |'
+)
+$old = $ErrorActionPreference
+$ErrorActionPreference = 'Continue'
+try {
+  $out = & powershell -NoProfile -ExecutionPolicy Bypass -File $sbNewClaim -TaskId B5-0300 -AgentId 'claimant-18' -Scope model -Javac 25.0.4.1 2>&1
+  $c18 = $LASTEXITCODE
+} finally { $ErrorActionPreference = $old }
+$flat18 = (($out | ForEach-Object { [string]$_ }) -join ' ') -replace '\s+', ' '
+$w18 = Test-Path -LiteralPath (Join-Path $sb '.agent/CLAIMS/B5-0300.json')
+$ok = ($c18 -ne 0) -and (-not $w18) -and ($flat18 -match 'B5-0292') -and ($flat18 -match 'model')
+if (-not $ok) { $failures += ("case 18: new-claim did NOT refuse a -Scope outside the row cell (exit={0}, claimWritten={1})" -f $c18, $w18) }
+$results += [pscustomobject]@{ N=18; Verdict=$(if($ok){'PASS'}else{'FAIL'}) }
+
+# --- case 19: a claim naming EXACTLY the row's full scope set still succeeds -
+# The guard must not be "refuse everything". B5-0300 is 'resources,docs' and the
+# caller names both: CREATED, and the claim file exists with the right scope.
+Reset-Sandbox $false
+Set-SandboxLedger @(
+  '| ID | Status | Task | Scope | Claim | Report |',
+  '|---|---|---|---|---|---|',
+  '| B5-0202 | OPEN | parent row | tooling | - | - |',
+  '| B5-0202c | OPEN | sibling row | tooling | - | - |',
+  '| B5-0404 | OPEN | freeze window: WP-xx cross-scope rename, no other claim may be created | tooling | - | - |',
+  '| B5-0300 | OPEN | subject row | resources,docs | - | - |'
+)
+$old = $ErrorActionPreference
+$ErrorActionPreference = 'Continue'
+try {
+  $out = & powershell -NoProfile -ExecutionPolicy Bypass -Command "& '$sbNewClaim' -TaskId B5-0300 -AgentId 'claimant-19' -Scope 'resources','docs' -Javac 25.0.4.1" 2>&1
+  $c19 = $LASTEXITCODE
+} finally { $ErrorActionPreference = $old }
+$w19 = Test-Path -LiteralPath (Join-Path $sb '.agent/CLAIMS/B5-0300.json')
+$scopes19 = @()
+if ($w19) { try { $scopes19 = @((Get-Content -LiteralPath (Join-Path $sb '.agent/CLAIMS/B5-0300.json') -Raw | ConvertFrom-Json).scope) } catch { $scopes19 = @() } }
+$ok = ($c19 -eq 0) -and $w19 -and (($scopes19 -join ',') -eq 'resources,docs')
+if (-not $ok) { $failures += ("case 19: new-claim refused a claim naming exactly the row's full scope (exit={0}, claimWritten={1}, scopes={2})" -f $c19, $w19, ($scopes19 -join ',')) }
+$results += [pscustomobject]@{ N=19; Verdict=$(if($ok){'PASS'}else{'FAIL'}) }
+
+# --- case 20: a single-scope row claimed with that one scope still succeeds --
+# B5-0202 is 'tooling'; -Scope tooling must still claim (the common case).
+Reset-Sandbox $false
+$old = $ErrorActionPreference
+$ErrorActionPreference = 'Continue'
+try {
+  $out = & powershell -NoProfile -ExecutionPolicy Bypass -File $sbNewClaim -TaskId B5-0202 -AgentId 'claimant-20' -Scope tooling -Javac 25.0.4.1 2>&1
+  $c20 = $LASTEXITCODE
+} finally { $ErrorActionPreference = $old }
+$w20 = Test-Path -LiteralPath (Join-Path $sb '.agent/CLAIMS/B5-0202.json')
+$ok = ($c20 -eq 0) -and $w20
+if (-not $ok) { $failures += ("case 20: new-claim refused a single-scope row claimed with its one scope (exit={0}, claimWritten={1})" -f $c20, $w20) }
+$results += [pscustomobject]@{ N=20; Verdict=$(if($ok){'PASS'}else{'FAIL'}) }
 
 Write-Output '=== flip-ledger acceptance (sandboxed) ==='
 foreach ($x in $results) { Write-Output ("  [{0}] case {1}" -f $x.Verdict, $x.N) }

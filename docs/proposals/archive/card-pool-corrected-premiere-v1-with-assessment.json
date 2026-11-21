@@ -1,0 +1,50 @@
+[
+    {
+        "assessment_metadata": {
+            "status": "INCORRECT",
+            "assessor_llm": "opencode (GLM-4.5 Flash)",
+            "assessor_date": "2026-10-30",
+            "warning": "This file contains incorrect character statistics. Do not use as reference.",
+            "correct_information_location": "b5ccg/resources/cards/premiere.json",
+            "verification_method": "Physical card scanning by human operator",
+            "notes": "Contains multiple character stat discrepancies including Jeffrey Sinclair (incorrectly shows L=0 instead of L=3)"
+        },
+        "id":  "char_jeffrey_sinclair",
+        "title":  "Jeffrey Sinclair",
+        "type":  "CHARACTER",
+        "subtype":  "CHARACTER_HUMAN",
+        "rarity":  "FIXED",
+        "faction":  "HUMAN",
+        "set":  "PREMIERE",
+        "imageKey":  "jeffrey_sinclair",
+        "text":  "Rotate Jeffrey Sinclair to prevent the Minbari tension toward the Humans from increasing for the rest of the turn.",
+        "diplomacy":  4,
+        "intrigue":  3,
+        "psi":  0,
+        "leadership":  0,
+        "isAmbassador":  true,
+        "traits":  [
+                       "Starting Human Ambassador"
+                   ]
+    },
+    {
+        "id":  "char_gkar",
+        "title":  "G\u0027Kar",
+        "type":  "CHARACTER",
+        "subtype":  "CHARACTER_NARN",
+        "rarity":  "FIXED",
+        "faction":  "NARN",
+        "set":  "PREMIERE",
+        "imageKey":  "gkar",
+        "text":  "Starting Narn Ambassador. Member of the Kha\u0027Ri. G\u0027Kar gains +2 Intrigue while he is the target of an Intrigue conflict.",
+        "diplomacy":  4,
+        "intrigue":  5,
+        "psi":  0,
+        "leadership":  3,
+        "isAmbassador":  true,
+        "traits":  [
+                       "Kha\u0027Ri",
+                       "Ambassador"
+                   ]
+    }
+]

@@ -1,0 +1,334 @@
+{
+    "measured_utc":  "2026-10-31T21:29:35Z",
+    "tool":  ".agent/tools/measure-process-tax.ps1",
+    "tree":  "WORKING TREE",
+    "branch":  "task/opencode-laguna-s-2-1-01-B5-0106",
+    "definitions":  {
+                        "kpi_a":  "per-task documents (reports scoped to a single ledger row + pattern files) over ALL ledger rows - the owner ruling of 2026-10-22",
+                        "kpi_a_numerator":  "row-scoped reports + pattern files; the project-wide corpus and the fleet-wide audits are excluded",
+                        "kpi_a_denominator":  "ALL ledger rows, because the acceptance says \"process documents per ledger row\"",
+                        "kpi_a_all_docs":  "context only: every process document over all ledger rows",
+                        "kpi_a_over_done":  "context only: every process document over DONE rows",
+                        "kpi_b_bytes":  "bytes of .agent/00_BOOT.md (the cost of one boot read)",
+                        "kpi_b_lines":  "lines of .agent/00_BOOT.md",
+                        "kpi_b_tokens_est":  "boot bytes / 4 - an ESTIMATE; the tokeniser is unknown",
+                        "kpi_c":  "commits per day on the working branch, counted over the days that have at least one GREEN gate capture; the coverage is reported with it",
+                        "gate_green_rule":  "a capture is RED if it reports a failed class, a failed tooling probe, or an ERROR line; GREEN if it reports Verification passed and no red signal; UNKNOWN otherwise",
+                        "deliberate_red":  "a capture whose file name carries -RED is deliberate red-then-green evidence, not a failure; it is counted separately from a red capture with no -RED in its name",
+                        "process_document":  "a Markdown file under .agent/REPORTS/, .agent/PATTERNS/, docs/ or investigations/"
+                    },
+    "counts":  {
+                   "reports":  399,
+                   "patterns":  24,
+                   "docs":  31,
+                   "investigations":  0,
+                   "process_documents":  454,
+                   "narrow_documents":  335,
+                   "done_rows":  148,
+                   "ledger_rows":  156,
+                   "row_scoped_reports":  311,
+                   "per_task_documents":  335,
+                   "root_md":  20,
+                   "pattern_namespaces":  19,
+                   "ledger_bytes":  150193
+               },
+    "baseline":  {
+                     "source":  "the OLD project (pre-fork Babylon5CCGGameDesign), per the owner ruling of 2026-10-22",
+                     "docs_per_task":  5.1,
+                     "boot_bytes":  21700,
+                     "changes_per_day":  null
+                 },
+    "targets":  {
+                    "docs_per_row":  1.2,
+                    "boot_bytes":  4096
+                },
+    "kpi_a":  2.147,
+    "kpi_a_narrow":  335,
+    "kpi_a_all_docs":  2.91,
+    "kpi_a_over_done":  3.068,
+    "kpi_a_verdict":  "NOT MET",
+    "kpi_b_verdict":  "MET",
+    "kpi_b_cut_percent":  80,
+    "kpi_b_design_figure_bytes":  4096,
+    "kpi_b_design_tolerance":  0.1,
+    "kpi_b_bytes":  4295,
+    "kpi_b_lines":  74,
+    "kpi_b_tokens_est":  1073.8,
+    "commits_per_day":  [
+                            {
+                                "date":  "2026-10-16",
+                                "commits":  8
+                            },
+                            {
+                                "date":  "2026-10-17",
+                                "commits":  10
+                            },
+                            {
+                                "date":  "2026-10-18",
+                                "commits":  2
+                            },
+                            {
+                                "date":  "2026-10-19",
+                                "commits":  7
+                            },
+                            {
+                                "date":  "2026-10-21",
+                                "commits":  7
+                            },
+                            {
+                                "date":  "2026-10-22",
+                                "commits":  16
+                            },
+                            {
+                                "date":  "2026-10-23",
+                                "commits":  1
+                            },
+                            {
+                                "date":  "2026-10-26",
+                                "commits":  1
+                            },
+                            {
+                                "date":  "2026-10-31",
+                                "commits":  2
+                            }
+                        ],
+    "days_with_gate_capture":  5,
+    "days_with_green_capture":  4,
+    "kpi_c_gate_green_commits_per_day":  7.75,
+    "gate_captures":  [
+                          {
+                              "file":  "GATE-B5-0026.txt",
+                              "date":  "2026-10-22",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0027.txt",
+                              "date":  "2026-10-21",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0028-RED.txt",
+                              "date":  "2026-10-22",
+                              "verdict":  "RED",
+                              "deliberate_red":  true
+                          },
+                          {
+                              "file":  "GATE-B5-0028.txt",
+                              "date":  "2026-10-22",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0029.txt",
+                              "date":  "2026-10-21",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0030.txt",
+                              "date":  "2026-10-21",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0032.txt",
+                              "date":  "2026-10-21",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0033-RED.txt",
+                              "date":  "2026-10-21",
+                              "verdict":  "RED",
+                              "deliberate_red":  true
+                          },
+                          {
+                              "file":  "GATE-B5-0033.txt",
+                              "date":  "2026-10-21",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0034-RED-REPRO.txt",
+                              "date":  "2026-10-22",
+                              "verdict":  "RED",
+                              "deliberate_red":  true
+                          },
+                          {
+                              "file":  "GATE-B5-0034-RED.txt",
+                              "date":  "2026-10-22",
+                              "verdict":  "RED",
+                              "deliberate_red":  true
+                          },
+                          {
+                              "file":  "GATE-B5-0034-VERIFY.txt",
+                              "date":  "2026-10-22",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0034.txt",
+                              "date":  "2026-10-22",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0036-0037.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0038.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0039.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0041.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0042.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0043.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0044-RED.txt",
+                              "date":  "2026-10-21",
+                              "verdict":  "RED",
+                              "deliberate_red":  true
+                          },
+                          {
+                              "file":  "GATE-B5-0044.txt",
+                              "date":  "2026-10-21",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0045.txt",
+                              "date":  "2026-10-21",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0046.txt",
+                              "date":  "2026-10-21",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0048-PRECHANGE.txt",
+                              "date":  "2026-10-26",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0048.txt",
+                              "date":  "2026-10-26",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0052.txt",
+                              "date":  "2026-10-22",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0102-2026-10-26.txt",
+                              "date":  "2026-10-27",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0103-2026-10-26.txt",
+                              "date":  "2026-10-27",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0103-FINAL-2026-10-26.txt",
+                              "date":  "2026-10-27",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0161.txt",
+                              "date":  "2026-10-30",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-B5-0175.txt",
+                              "date":  "2026-10-31",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-big-pickle-2026-10-19.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "GREEN",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-FINAL-VERIFY-2026-10-26.txt",
+                              "date":  "2026-10-26",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-FINAL.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-TRIAGE.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-TRIAGE2.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-TRIAGE3.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-TRIAGE4.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          },
+                          {
+                              "file":  "GATE-TRIAGE5.txt",
+                              "date":  "2026-10-19",
+                              "verdict":  "RED",
+                              "deliberate_red":  false
+                          }
+                      ]
+}

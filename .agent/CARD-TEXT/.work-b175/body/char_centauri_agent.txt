@@ -1,0 +1,16 @@
+TITLE: Centauri Agent
+TYPE_LINE: Centauri Character
+BADGES: top-left-ramp,two-glyph,03 ; bottom-right,orange,4
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Multiple.
+
+FLAVOUR_TEXT:
+For hundreds of years, the Centauri government
+has been steeped in plots and intrigues.
+The old ways have returned,
+with powerful officials scheming against one another.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

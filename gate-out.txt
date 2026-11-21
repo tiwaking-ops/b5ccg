@@ -1,0 +1,73 @@
+=== B5 CCG Build ===
+Source: /c/temp/projects/b5ccg/b5ccg/src
+Output: /c/temp/projects/b5ccg/b5ccg/out
+Compiling 243 source files…
+Copying resources…
+
+✓ Build successful. Run with: ./run.sh
+
+=== Verification (RUN_TESTS=1) ===
+Running 38 gate classes (run-all-and-collect; a failure no longer hides later classes).
+Source count: 243  |  Compiled class count: 670
+
+CODE   TIME     RESULT     CLASS
+----------------------------------------------------------------------------
+0      13034ms  PASS       b5ccg.engine.HeadlessConformanceTest
+0      6428ms   PASS       b5ccg.engine.HeadlessSmokeTest
+0      6036ms   PASS       b5ccg.engine.B52481HumanPassRoundProbe
+0      3752ms   PASS       b5ccg.engine.HeadlessDoubleRunProbe
+0      187736ms PASS       b5ccg.engine.HeadlessHumanSeatProbe
+0      565ms    PASS       b5ccg.engine.HeadlessAIDifficultyContractTest
+0      1271ms   PASS       b5ccg.ai.HeadlessAIScoreFloorTest
+0      910ms    PASS       b5ccg.engine.HeadlessConflictResolutionProbe
+0      875ms    PASS       b5ccg.engine.HeadlessDrawRoundProbe
+0      744ms    PASS       b5ccg.engine.HeadlessJoinTimingProbe
+0      756ms    PASS       b5ccg.engine.HeadlessHumanConflictAttackWindowTest
+0      1060ms   PASS       b5ccg.engine.HeadlessLeadFleetScenarioProbe
+0      776ms    PASS       b5ccg.engine.HeadlessParticipationGatesProbe
+0      332ms    PASS       b5ccg.engine.HeadlessStationVictoryTest
+0      961ms    PASS       b5ccg.engine.HeadlessWarConflictProbe
+0      16685ms  PASS       b5ccg.engine.HeadlessRaceStateProbe
+0      925ms    PASS       b5ccg.engine.HeadlessBonusFloorProbe
+0      740ms    PASS       b5ccg.engine.HeadlessTieBreakProbe
+0      1042ms   PASS       b5ccg.engine.HeadlessCardIdNamespaceProbe
+0      1020ms   PASS       b5ccg.engine.CardSetManifestChecker
+0      1271ms   PASS       b5ccg.engine.CardSetManifestCrossCheck
+0      4665ms   PASS       b5ccg.engine.HeadlessCanonicalParityProbe
+0      4518ms   PASS       b5ccg.engine.HeadlessSortedOutputProbe
+0      2662ms   PASS       b5ccg.engine.HeadlessUnimplementedTextTripwire
+0      1853ms   PASS       b5ccg.engine.HeadlessInvariantCheckerSelfTest
+0      1343ms   PASS       b5ccg.engine.HeadlessVictoryRulesGoldenMaster
+0      1826ms   PASS       b5ccg.engine.HeadlessMarkCostRulesProbe
+0      1608ms   PASS       b5ccg.engine.HeadlessEffectSchemaProbe
+0      3145ms   PASS       b5ccg.engine.HeadlessGroupEffectProbe
+0      1030ms   PASS       b5ccg.engine.HeadlessPrintingDiffTriageProbe
+0      1724ms   PASS       b5ccg.model.EffectCensusChecker
+0      1689ms   PASS       b5ccg.engine.HeadlessRulebookPinProbe
+0      2078ms   PASS       b5ccg.model.HeadlessAftermathDetachProbe
+0      3436ms   PASS       b5ccg.ui.GameBoardAgendaBandTest
+0      3074ms   PASS       b5ccg.ui.TrackerColumnFitTest
+0      6768ms   PASS       b5ccg.ui.MainWindowToolbarLayoutTest
+0      3589ms   PASS       b5ccg.ui.MainWindowLeadFleetControlTest
+0      4326ms   PASS       b5ccg.ui.MainWindowAgendaLifecycleControlTest
+----------------------------------------------------------------------------
+Summary: 38 passed, 0 failed (of 38 gate classes run)
+Total gate time: 296253ms
+Per-class logs: out_gate/
+✓ Verification passed (all 38 gate classes).
+
+=== Tooling probes (B5-0044) ===
+1      30142ms  FAIL       test-param-guard
+0      16780ms  PASS       test-flip-ledger
+0      2855ms   PASS       test-effect-schema
+0      28593ms  PASS       test-process-tax-measurement
+Tooling probes: 3 passed, 1 failed
+
+FAILING TOOLING PROBES:
+  - test-param-guard
+----- tail of test-param-guard (out_gate/test-param-guard.log) -----
+FAIL: 1 problem(s)
+  - lint-ledger: valid invocation exited 1, expected 0. Text: === LEDGER LINT FAILED: 1 defect(s) === - ids out of order: B5-0058 then B5-0052 (table index 49)
+----- end test-param-guard -----
+
+ERROR: 1 tooling probe(s) failed. Exit non-zero.

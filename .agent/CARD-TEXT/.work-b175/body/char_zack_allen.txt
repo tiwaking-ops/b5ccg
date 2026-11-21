@@ -1,0 +1,9 @@
+Title: Zack Allan
+Cost: 1 / 1
+Type: Human Character
+Keywords: (none)
+Text: Zack Allan gains +1 Intrigue for each Inner Circle character you control who is Human.
+Background: Sgt. Zack Allan is second-in-command in Security to Michael Garibaldi.
+He arrived on the station in late 2258.
+Zack is interested in joining the Night Watch to earn an easy additional 50 credits per week.
+Position/Mark: 6

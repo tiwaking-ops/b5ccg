@@ -1,0 +1,24 @@
+# PROPOSAL_MARKERS_BASELINE - files under docs/proposals/ that predate the
+# marker rule (AGENTS.md section 3) and are therefore exempt from
+# .agent/tools/check-proposal-markers.ps1.
+#
+# This list may only SHRINK. Adding a line re-opens the hole the tool closes.
+# Delete a line when the file is retired or given markers; never add one to
+# silence a new violation. Regenerate the surrounding list with:
+#   grep -c . .agent/PROPOSAL_MARKERS_BASELINE.txt
+#
+# Captured 2026-11-06 (B5-0233). 29 files.
+# Reduced 2026-11-06 (B5-0236) to the 11 files below: 14 retired to
+# docs/proposals/archive/ and 4 given markers. Each remaining line has a
+# written reason in .agent/REPORTS/2026-11-06-opencode-hy4-preview-free-06-B5-0236.md.
+docs/proposals/b5-0035-kind-question-v1.md
+docs/proposals/card-pool-corrected-premiere-v1.json
+docs/proposals/claude-b5ccg-governance-and-ledger-fixes-v1.md
+docs/proposals/claude-b5ccg-next-task-specs-v1.md
+docs/proposals/claude-b5ccggamedesign-system-improvements-v1.md
+docs/proposals/proposal-b5-card-scanning-system-v1.md
+docs/proposals/proposal-b5-card-scanning-system-v2.md
+docs/proposals/proposal-claude-b5ccg-post-b5-0034-v1-3.md
+docs/proposals/reply-claude-b5ccg-post-b5-0034-recommendations-v2-2.md
+docs/proposals/reply-claude-b5ccg-post-b5-0034-recommendations-v3.md
+docs/proposals/reply-claude-b5ccg-post-b5-0034-recommendations-v4.md

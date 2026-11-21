@@ -1,0 +1,20 @@
+TITLE: Adira Tyree
+TYPE_LINE: Centauri Character
+BADGES: cost-orb,top-left,orange,3
+COST: 3
+DRAIN-REDUCE: none visible
+ABILITY_ORBS / STATS: none printed
+INFLUENCE: bottom-right,orange,5 (digit 5; region identity of this orb not labeled on card - UNRESOLVED whether the bottom-right orb is influence)
+TRAITS: none printed
+RULES_TEXT:
+Every time Adira attacks or is attacked
+and is not neutralized,
+she gains +1 Intrigue.
+
+FLAVOUR_TEXT:
+Adira Tyree is a dancer and Centauri slave.
+She may attempt to steal important political secrets
+to win her freedom from her G'Quan master, T'Kar.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all digits legible (cost 3 top-left, bottom-right orb 5).

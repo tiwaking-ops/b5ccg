@@ -1,0 +1,15 @@
+TITLE: Centauri Aide
+TYPE_LINE: Centauri Character
+BADGES: top-left-ramp,two-glyph,02 ; bottom-right,orange,3
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Multiple.
+
+FLAVOUR_TEXT:
+Centauri diplomats frequently find their aides assigned
+to keep an eye on the diplomats' activities
+rather than assigned to help perform diplomatic duties.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

@@ -1,0 +1,8 @@
+PASS case1 clean run exits 0 (exit 0, expected 0)
+PASS case2 missing check exits 1 (exit 1, expected 1)
+PASS case3 same-run conflict exits 1 (exit 1, expected 1)
+PASS case4 cross-run difference is a notice, exit 0 (exit 0, expected 0)
+PASS case4b strict mode exits 1 (exit 1, expected 1)
+PASS case5 one run seen two ways, disagreement exits 1 (exit 1, expected 1)
+PASS case6 no evidence exits 2 (exit 2, expected 2)
+SELFTEST failures: 0

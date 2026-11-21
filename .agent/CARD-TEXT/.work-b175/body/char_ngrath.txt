@@ -1,0 +1,9 @@
+Title: N'Grath
+Cost: 5
+Type: Neutral Character
+Keywords: Mercenary.
+Text: N'Grath will support or oppose one conflict, as dictated by whoever offers him the most influence during the turn.
+N'Grath cannot become an Inner Circle character.
+Background: N'Grath is an insecct creature associated with Downbelow organized crime. Known as a "fixer," N'Grath can provide bodyguards, hit men, forged papers -- anything for the right price.
+To Security, N'Grath claims he engages only in legitimate business practices.
+Position/Mark: 1

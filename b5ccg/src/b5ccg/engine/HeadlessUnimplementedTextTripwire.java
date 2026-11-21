@@ -132,9 +132,27 @@ public class HeadlessUnimplementedTextTripwire {
      * This re-baseline records a governed correctness decision, not a silent
      * regression. Full CardEffects behaviour integration for agenda cards is
      * follow-up work (subsequent B5-0178 batches).</p>
+     *
+     * <p>B5-0251: the behavior lane for the 13 CONFLICT_VARIANT (B5-0218)
+     * and 7 AGENDA_WIN (B5-0217) starter cards landed. Every one of the 20
+     * ids is now behaviour-referenced (CardEffects.BEHAVIOUR_CLAUSES plus
+     * CONFLICT_UNCONTESTED_TARGET_INFLUENCE; agenda_power_politics also in
+     * MULTI_SIDE_CONFLICT_IDS), the census marks all 20 titles covered, and
+     * the uncontested clause is live-enforced in RulesEngine.resolveConflict.
+     * The clause registry is a typed discoverable surface: per-clause runtime
+     * enforcement for the remaining printed mechanics (votes at conflict
+     * time, tension manipulation, margin rewards, damage, demotion, hand
+     * exposure, Free Trade state, agenda activations) is follow-up work per
+     * proposal-conf-affirmation-of-peace-wiring-v1, so this re-baseline
+     * records registry+census alignment, not full printed-text enforcement.
+     * Measured 2026-11-06 against this tree: implemented titles 56 -> 76,
+     * covered 54 -> 74, unimplemented 330 -> 310, starter unimplemented
+     * 80 -> 60. The 20 leave the unimplemented set together because the
+     * census flag and the registry moved in the same change; census/engine
+     * drift stays 0.</p>
      */
-    private static final int BASELINE_UNIMPLEMENTED_TOTAL = 330;
-    private static final int BASELINE_UNIMPLEMENTED_STARTER = 80;
+    private static final int BASELINE_UNIMPLEMENTED_TOTAL = 250;
+    private static final int BASELINE_UNIMPLEMENTED_STARTER = 0;
 
     private static int checks = 0;
     private static int failures = 0;

@@ -629,7 +629,23 @@ public class GameController {
                     // B5-0323: the faction must apply the card's influence
                     // cost (rulebook §Sponsor) — free cards (cost 0, the
                     // current data) behave exactly as before.
+                    // :657 — recruiting is the Sponsor action for characters:
+                    // a ready Inner Circle member rotates. An explicit leader
+                    // named by the action is validated exactly as
+                    // executeSponsorCard validates one; an unnamed leader
+                    // falls back to the first ready member, which the
+                    // canRecruit gate guarantees exists.
                     if (rules.canRecruit(p, ch)) {
+                        CharacterCard leader = action.getLeader();
+                        if (leader != null && (!p.getInnerCircle().contains(leader)
+                                || leader.isRotated() || !leader.canActAfterNeutralization())) {
+                            state.log(p.getName() + " cannot recruit " + ch.getTitle()
+                                    + " with that Inner Circle member.");
+                            break;
+                        }
+                        if (leader == null) {
+                            leader = rules.readySponsor(p);
+                        }
                         // B5-0339: the effective cost carries the assistant's
                         // sponsor discount; consume exactly what was applied.
                         int baseCost = rules.baseRecruitCost(p, ch);
@@ -647,10 +663,12 @@ public class GameController {
                         }
                         p.removeFromHand(ch);
                         p.placeInSupportingRole(ch);
-                        state.log(p.getName() + " recruits " + ch.getTitle());
+                        leader.rotate();
+                        state.log(p.getName() + " recruits " + ch.getTitle()
+                                  + " (" + leader.getTitle() + " rotates)");
                     } else {
                         state.log(p.getName() + " cannot recruit " + ch.getTitle()
-                                  + " — influence cost not affordable.");
+                                  + " — no ready Inner Circle sponsor, or influence cost not affordable.");
                     }
                 }
                 break;
@@ -1131,13 +1149,32 @@ public class GameController {
                 && human != conflict.getInitiator()
                 && rules.canJoinConflict(human, conflict, false)
                 && conflict.canJoinConflict(human)) {
-            state.log(human.getName() + " may choose a side in the active conflict.");
-            GameAction join = waitForHumanConflictJoin();
-            if (join != null && join.getType() == GameAction.Type.JOIN_CONFLICT_SUPPORT) {
-                rules.executeJoinConflict(human, conflict, true, state, false, join.getCard());
-            } else if (join != null
-                    && join.getType() == GameAction.Type.JOIN_CONFLICT_OPPOSE) {
-                rules.executeJoinConflict(human, conflict, false, state, false, join.getCard());
+            // B5-0271: the window is only worth opening when this seat holds
+            // at least one card the conflict will accept as a first commit.
+            // Before this row the gate stopped at canJoinConflict (a
+            // player-eligibility test), so an eligible seat with no
+            // committable card — Limited Strike's FLEET-only filter against a
+            // seat with no fleets, reported in playtest 2026-11-14 — was asked
+            // a question whose every UI answer (Support, Oppose, Pass, Force
+            // Continue, toolbar Pass) was dark, and the unbounded
+            // waitForHumanConflictJoin wait below deadlocked the Resolution
+            // round. The skip is the same decline the picker's Pass would
+            // have submitted, logged so the ledger trail shows why the seat
+            // is uncommitted. The UI reads the identical predicate
+            // (RulesEngine.hasCommittableJoinCard), so this branch and the
+            // lit controls can no longer disagree.
+            if (!rules.hasCommittableJoinCard(human, conflict)) {
+                state.log(human.getName()
+                        + " declines the conflict (no card it accepts can commit).");
+            } else {
+                state.log(human.getName() + " may choose a side in the active conflict.");
+                GameAction join = waitForHumanConflictJoin();
+                if (join != null && join.getType() == GameAction.Type.JOIN_CONFLICT_SUPPORT) {
+                    rules.executeJoinConflict(human, conflict, true, state, false, join.getCard());
+                } else if (join != null
+                        && join.getType() == GameAction.Type.JOIN_CONFLICT_OPPOSE) {
+                    rules.executeJoinConflict(human, conflict, false, state, false, join.getCard());
+                }
             }
         }
 
@@ -1335,7 +1372,7 @@ public class GameController {
         // so the card stays in hand.
         if (card instanceof AgendaCard && !rules.canSponsorAgenda(p, (AgendaCard) card)) {
             state.log(p.getName() + " cannot sponsor " + card.getTitle()
-                    + " — one agenda in play at a time (:520); REPLACE instead.");
+                    + " — one agenda in play at a time (:520) or no ready Inner Circle member to rotate (:723); REPLACE instead.");
             return;
         }
         // B5-1999 (rulebook :496): a GROUP with a race in its Card Type is
@@ -1363,6 +1400,15 @@ public class GameController {
             p.getGroups().add((GroupCard) card);
         } else if (card instanceof AgendaCard) {
             p.setAgenda((AgendaCard) card);
+            // :723 — sponsoring an agenda rotates a ready Inner Circle member
+            // ("To bring a new agenda into play requires you to rotate a
+            // character of your Inner Circle"). The canSponsorAgenda gate
+            // above guarantees one exists, so readySponsor cannot return null
+            // on this path.
+            CharacterCard sponsor = rules.readySponsor(p);
+            sponsor.rotate();
+            state.log(p.getName() + " sponsors agenda " + card.getTitle()
+                      + " (" + sponsor.getTitle() + " rotates)");
             // B5-0464 (0459 proposal): emit a distinct, greppable install
             // line for face-up agendas. The multi-round runner's parser
             // counts the token " sets agenda:" — historically a dead token
@@ -1509,6 +1555,19 @@ public class GameController {
             }
         }
         // Step 5 — victory conditions are checked after the buy window.
+        // B5-0249: AI seats buy extra draws with spare applied influence too.
+        // The human auto-buy above is one elective window (B5-0147 / B5-4163);
+        // the same always-buy toggle (on by default) now runs for every
+        // non-human seat that is still active. autoBuyCards is
+        // difficulty-agnostic and self-guards on the endgame conditions
+        // (empty draw pile / pool below 3), so no ghost card is drawn.
+        for (Player seat : state.getPlayers()) {
+            if (!seat.isHuman() && state.isPlayerActive(seat)
+                    && seat.isAlwaysBuyCards()) {
+                rules.autoBuyCards(seat, state);
+                notifyUI();
+            }
+        }
         Player winner = rules.checkVictory(state);
         state.setPhase(GamePhase.END_ROUND);
         if (winner != null) state.setWinner(winner);

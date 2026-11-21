@@ -12,8 +12,9 @@ import java.util.List;
 /**
  * WP-10 / B5-0028 (A3): the stat-modifier family.
  *
- * <p>Two primitives: {@code STAT_MODIFY}, {@code SET_STAT}. The single most
- * common operation in the card pool.</p>
+ * <p>Three primitives: {@code STAT_MODIFY}, {@code SET_STAT} and
+ * {@code STAT_MODIFY_BY_MARK_COUNT}. The single most common operation in
+ * the card pool.</p>
  *
  * <p>The {@code stat} parameter is a closed set: a {@code StatKey} name, or
  * {@code ALL} for "all stats" (rulebook :506-:518, the enhancement rules).
@@ -86,10 +87,41 @@ public final class StatPrimitives {
         }
     };
 
+    /**
+     * The mark-count form: changes a stat by a base amount, plus a further
+     * amount for every mark of a type the target carries.
+     *
+     * <p>Decisive Tactics: "Target character gains +2 Leadership for this
+     * turn. Target character gains an additional +1 Leadership for each
+     * Destiny Mark he has." The base bonus and the per-mark bonus are kept
+     * in one operation so a card cannot be expressed as only one of the two
+     * halves.</p>
+     *
+     * <p>Parameters: {@code stat} (a closed set from {@link #STATS}),
+     * {@code amount} (the base delta, an integer), {@code markType} (the
+     * mark counted on the target) and {@code perMarkAmount} (the delta per
+     * mark of that type).</p>
+     */
+    public static final EffectPrimitive STAT_MODIFY_BY_MARK_COUNT = new SimplePrimitive(
+            "STAT_MODIFY_BY_MARK_COUNT", FAMILY,
+            EffectKind.ONE_SHOT, EffectKind.ONGOING, EffectKind.REPLACEMENT,
+            EffectKind.TRIGGERED) {
+        @Override
+        protected String body(EffectOperation op, String location) throws EffectLoadException {
+            String stat = requiredEnum(op, "stat", location, STATS);
+            String amount = requiredIntAsString(op, "amount", location);
+            String markType = requiredEnum(op, "markType", location,
+                    new String[] { "DESTINY", "DOOM", "SHADOW", "VORLON", "STRIFE" });
+            String perMarkAmount = requiredIntAsString(op, "perMarkAmount", location);
+            return "stat=" + stat + ", amount=" + amount + ", markType=" + markType
+                    + ", perMarkAmount=" + perMarkAmount;
+        }
+    };
+
     private StatPrimitives() { }
 
     /** Every primitive in this family. */
     public static List<EffectPrimitive> all() {
-        return Collections.unmodifiableList(Arrays.asList(STAT_MODIFY, SET_STAT));
+        return Collections.unmodifiableList(Arrays.asList(STAT_MODIFY, SET_STAT, STAT_MODIFY_BY_MARK_COUNT));
     }
 }

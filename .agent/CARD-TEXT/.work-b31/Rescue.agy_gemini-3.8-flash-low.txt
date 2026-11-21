@@ -1,0 +1,13 @@
+TITLE: Rescue
+TYPE LINE: Military Participant Aftermath
+PRINTED NUMBERS: NONE
+PRINTED TRAITS: NONE
+RULES TEXT: The leader of a neutralized participant fleet is
+returned to an undamaged, but still rotated,
+condition. He gains a Doom Mark.
+(Discard this aftermath after play.)
+FLAVOUR TEXT: When all seems lost, help may come from the most unexpected places.
+Even those who may seem like enemies
+will assist if it's in their own interest to do so.
+QUALIFIERS: NONE
+ILLEGIBLE REGIONS: NONE

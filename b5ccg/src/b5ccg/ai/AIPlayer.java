@@ -207,6 +207,19 @@ public class AIPlayer {
             legal = pruneUnprofitableBuilds(legal, p);
         }
 
+        // B5-0249: never-pass floor, scoped to chooseAction (the action
+        // loop; see DECISIONS B5-0249). A seat with fewer than 10 influence
+        // points and at least one legal non-PASS action must act — playtest:
+        // G'Kar (EASY) PASSed both round-1 actions at influence 4 instead of
+        // building influence / sponsoring. PASS stays in the offer list
+        // (buildLegalActions and the B5-0248 probe contract depend on it),
+        // but the chooser's local copy drops it while the floor binds. The
+        // declaration step is a separate visit (rulebook III :366-:378):
+        // chooseDeclaration's decline-to-declare PASS is out of scope.
+        if (p.getInfluence() < 10 && hasNonPass(legal)) {
+            legal = stripPass(legal);
+        }
+
         switch (difficulty) {
             case EASY:   return easyChoose(legal, p);
             case MEDIUM: return mediumChoose(legal, state, p);
@@ -380,16 +393,38 @@ public class AIPlayer {
                 // below (playContingency). Skip here — the generic playCard
                 // path is not valid for contingencies.
             } else if (c instanceof AgendaCard) {
-                // B5-0364: agenda cards are only offered through the generic
-                // playCard path when the slot is empty (sponsor). When an
-                // agenda is already in play, canSponsorAgenda would refuse
-                // the action at execution time; the agenda lifecycle actions
-                // (discard/replace/reveal) cover those cases instead.
-                if (p.getAgenda() == null) {
+                // B5-0364/:723: agenda cards are only offered through the generic
+                // playCard path when the one-major slot is empty AND a ready Inner
+                // Circle member exists to rotate — canSponsorAgenda is both halves,
+                // so the offer and the execution gate (:1336) cannot disagree.
+                // When an agenda is already in play, or no member can rotate, the
+                // agenda lifecycle actions (discard/replace/reveal) cover those
+                // cases instead.
+                if (rules.canSponsorAgenda(p, (AgendaCard) c)) {
+                    actions.add(GameAction.playCard(c));
+                }
+            } else if (c instanceof GroupCard) {
+                // B5-1999: a group with a race in its Card Type is restricted to
+                // that race (:496 "only the player controlling the race ... may
+                // bring a restricted card into play"). canSponsorGroup is the
+                // same gate the execution handler consults (:1368), so a group
+                // offered here always executes; an off-race or unaffordable
+                // group is refused at offer time instead of no-oping the round.
+                if (rules.canSponsorGroup(p, (GroupCard) c)) {
                     actions.add(GameAction.playCard(c));
                 }
             } else {
-                actions.add(GameAction.playCard(c));
+                // B5-0249: the generic play path charges the card's listed cost
+                // (B5-1038), so a card the seat cannot afford is not playable.
+                // canPlayCard is the gate the human dispatcher and the probe
+                // harnesses consult; offering an unaffordable play here let the
+                // never-pass floor choose a no-op forever (HeadlessSmokeTest
+                // livelock: Delta, influence 4, offered Narn Homeworld it could
+                // not pay for, round 1 never completed). The offer and the
+                // execution gate must not disagree.
+                if (rules.canPlayCard(p, c)) {
+                    actions.add(GameAction.playCard(c));
+                }
             }
         }
 
@@ -536,10 +571,9 @@ public class AIPlayer {
         }
 
         // ── Contingencies (B5-0365; B5-0345 Tier-2 #4) ─────────────────────
-        // DISCARD_AGENDA: non-Major agendas only (engine refuses Majors).
-        if (rules.canDiscardAgenda(p)) {
-            actions.add(GameAction.discardAgenda(p.getAgenda()));
-        }
+        // DISCARD_AGENDA is deliberately NEVER offered (B5-0248): the AI keeps
+        // the agenda it sponsors and changes agendas only via REPLACE_AGENDA.
+        // The human Discard Agenda action stays an engine-side surface (:719/:723).
         // REVEAL_AGENDA: face-down sponsor-cost-hidden agenda activation
         // (rulebook :520).
         if (rules.canRevealAgenda(p)) {
@@ -1000,24 +1034,66 @@ public class AIPlayer {
         return kept;
     }
 
+    // ── B5-0249 never-pass helpers ─────────────────────────────────────────────
+    // The floor drops PASS from the chooser's LOCAL list only (chooseAction),
+    // never from the offer builder, so these helpers operate on lists that
+    // still carry PASS when the floor does not bind.
+
+    /** True when the list contains at least one non-PASS action. */
+    private static boolean hasNonPass(List<GameAction> legal) {
+        for (GameAction a : legal) {
+            if (a.getType() != GameAction.Type.PASS) return true;
+        }
+        return false;
+    }
+
+    /** True when the list contains at least one PASS action. */
+    private static boolean offersPass(List<GameAction> legal) {
+        for (GameAction a : legal) {
+            if (a.getType() == GameAction.Type.PASS) return true;
+        }
+        return false;
+    }
+
+    /** A new list holding every non-PASS action of the input, in order. */
+    private static List<GameAction> stripPass(List<GameAction> legal) {
+        List<GameAction> kept = new ArrayList<GameAction>();
+        for (GameAction a : legal) {
+            if (a.getType() != GameAction.Type.PASS) kept.add(a);
+        }
+        return kept;
+    }
+
     // ── EASY ──────────────────────────────────────────────────────────────────
 
     private GameAction easyChoose(List<GameAction> legal, Player p) {
-        if (legal.size() > 1 && rng.nextInt(10) < 2) return GameAction.pass();
+        // B5-0249: the 20% pass-bias roll must be gated on PASS actually being
+        // in the list. The floor (chooseAction) can strip PASS while leaving
+        // legal.size() > 1 (two rivals, two conflicts) — the old size guard
+        // alone would then resurrect PASS from a list that no longer offers it.
+        // A single-PASS-only list behaves the same either way (PASS wins the
+        // size-1 pick), so the size guard is fully subsumed by offersPass.
+        if (rng.nextInt(10) < 2 && offersPass(legal)) return GameAction.pass();
         return legal.get(rng.nextInt(legal.size()));
     }
 
     // ── MEDIUM ────────────────────────────────────────────────────────────────
 
     private GameAction mediumChoose(List<GameAction> legal, GameState state, Player p) {
-        GameAction best     = GameAction.pass();
-        int        bestScore = -1;
+        // B5-0249: sentinel hardening. The old sentinel (best = pass(),
+        // bestScore = -1) let a list whose every action scores below -1 —
+        // e.g. the MILITARY conflict at -15 on the never-pass fixture —
+        // "win" with the untouched pass() sentinel, resurrecting PASS after
+        // the floor stripped it. bestScore now starts below every legal
+        // score, and pass() is returned only when nothing was chosen at all.
+        GameAction best     = null;
+        int        bestScore = Integer.MIN_VALUE;
 
         for (GameAction a : legal) {
             int score = scoreActionMedium(a, state, p);
             if (score > bestScore) { bestScore = score; best = a; }
         }
-        return best;
+        return best == null ? GameAction.pass() : best;
     }
 
     private int scoreActionMedium(GameAction a, GameState state, Player p) {
@@ -1130,11 +1206,6 @@ public class AIPlayer {
                 // while the assistant stays rotated — worth a small positional bump.
                 return 2;
             }
-            case DISCARD_AGENDA:
-                // B5-0364: agenda discard is rarely voluntary (Majors cannot
-                // be discarded engine-side), so score it low — used only when
-                // the current agenda is clearly worse than a replacement in hand.
-                return 1;
             case REPLACE_AGENDA: {
                 // B5-0364: agenda replacement — score by the gap between the
                 // new agenda's proximity and zero (the current agenda's implicit
@@ -1425,9 +1496,6 @@ public class AIPlayer {
                 if (kind == GameAction.RotateEffectKind.USE_SPONSOR_DISCOUNT) return 0.5;
                 return 1.0;   // USE_ABILITY_BOOST
             }
-            case DISCARD_AGENDA:
-                // B5-0364: agenda discard is rarely voluntary, scored low.
-                return 0.5;
             case REPLACE_AGENDA: {
                 // B5-0364: replacement value = proximity to new agenda's win
                 // condition minus the IC rotation cost (1.0). Negative when the

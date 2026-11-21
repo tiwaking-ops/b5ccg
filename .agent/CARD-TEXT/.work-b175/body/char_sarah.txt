@@ -1,0 +1,8 @@
+Title: Sarah
+Cost: 5
+Type: Human Character
+Keywords: (none)
+Text: Sarah cannot attack.
+The cost for the Human player to sponsor Sarah is reduced by an amount equal to Human unrest.
+Background: Sarah is an undercover operative for General Hague. She acts as a liaison with Captain Sheridan, delivering orders to help investigate the possible plot within EarthGov.
+Position/Mark: 7

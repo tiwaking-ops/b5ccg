@@ -1,0 +1,10 @@
+{
+    "task":  "B5-0279",
+    "agent_id":  "opencode-solar-mini4-11",
+    "started_utc":  "2026-11-16T08:40:36Z",
+    "ttl_min":  30,
+    "scope":  [
+                  "engine"
+              ],
+    "javac":  "25.0.4.1"
+}

@@ -1,0 +1,18 @@
+TITLE: Carn Mollari
+TYPE_LINE: Centauri Character
+BADGES: top-left-ramp-upper,two-glyph,01 ; top-left-ramp-lower,two-glyph,01 ; bottom-right,orange,4
+IDENTITY-UNRESOLVED: ramps/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+House Mollari.
+When this character is discarded from
+play you may draw up to 3 cards or
+take a different Centauri card from your
+discard pile to your hand.
+
+FLAVOUR_TEXT:
+Nephew to Londo, Carn is the proud owner of a
+stunning red shirt.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

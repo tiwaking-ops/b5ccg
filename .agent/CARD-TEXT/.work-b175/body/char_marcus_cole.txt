@@ -1,0 +1,22 @@
+TITLE: Marcus Cole
+TYPE_LINE: Neutral Character
+BADGES: top-left-ramp-upper,two-glyph,05 ; top-left-ramp-lower,two-glyph,02 ; bottom-right,orange,11
+IDENTITY-UNRESOLVED: ramps/orb not labelled; digits recorded as printed.
+TRAITS: Ranger (printed bold line above rules - recorded here and in RULES_TEXT)
+RULES_TEXT:
+Ranger.
+The Human and Minbari players may sponsor
+Marcus Cole as if he had a 7 cost.
+While you control Marcus Cole,
+the cost for you to sponsor
+any Ranger group is reduced by 2.
+
+FLAVOUR_TEXT:
+Marcus Cole ran the Arisa Mining Company
+until a Shadow attack destroyed
+the colony and killed his brother William.
+Marcus joined the Rangers to honor
+his pledge to William to continue the fight.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible. Note: red starburst sigil left of flavour line 1, noted.

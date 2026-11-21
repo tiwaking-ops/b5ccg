@@ -1,0 +1,6 @@
+Title: Warren Keffer
+Cost: 1 / 3
+Type: Human Character
+Keywords: EarthForce.
+Text: Warren Keffer gains +2 Leadership while leading a fleet.
+Position/Mark: 5

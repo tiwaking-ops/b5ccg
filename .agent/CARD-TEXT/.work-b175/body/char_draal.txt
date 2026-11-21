@@ -1,0 +1,19 @@
+TITLE: Draal
+TYPE_LINE: Minbari Character
+BADGES: top-left-ramp,two-glyph,03 ; bottom-right,orange,6
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Religious Caste.
+When attacking or being attacked, Draal
+applies his damage before his opponent.
+
+FLAVOUR_TEXT:
+Draal is Delenn's mentor and closest friend.
+After living his entire life on Minbar, he comes to Babylon 5
+to say goodbye. When the Great Machine malfunctions
+beneath Epsilon III, he finds new purpose
+by placing himself within its matrix.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

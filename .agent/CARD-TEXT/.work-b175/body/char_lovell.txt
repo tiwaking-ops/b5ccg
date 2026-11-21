@@ -1,0 +1,21 @@
+TITLE: Lovell
+TYPE_LINE: Minbari Character
+BADGES: top-left-ramp,two-glyph,02 ; bottom-right,orange,5
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Religious Caste.
+Rotate Lovell to attack a Human
+character using Lovell's Intrigue.
+Discard Lovell when he makes this attack.
+
+FLAVOUR_TEXT:
+Lovell is a member of the Third Fane of Chudomo.
+Lovell hates Sheridan for his actions during the war.
+
+Lovell may attempt to frame Sheridan,
+and would be willing to sacrifice
+his own life to bring down the "Starkiller."
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible. Note: red starburst sigil left of flavour block, noted.

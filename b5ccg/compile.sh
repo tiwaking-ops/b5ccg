@@ -176,8 +176,14 @@ b5ccg.engine.HeadlessSmokeTest
 b5ccg.engine.B52481HumanPassRoundProbe
 b5ccg.engine.HeadlessDoubleRunProbe
 b5ccg.engine.HeadlessHumanSeatProbe
+b5ccg.engine.HeadlessSponsorRotationProbe
+b5ccg.engine.HeadlessMarginRewardProbe
+b5ccg.engine.HeadlessTargetRaceInfluenceLossProbe
 b5ccg.engine.HeadlessAIDifficultyContractTest
 b5ccg.ai.HeadlessAIScoreFloorTest
+b5ccg.ai.HeadlessAIDiscardAgendaProbe
+b5ccg.ai.HeadlessAINeverPassProbe
+b5ccg.ai.HeadlessAIDrawBuyProbe
 b5ccg.engine.HeadlessConflictResolutionProbe
 b5ccg.engine.HeadlessDrawRoundProbe
 b5ccg.engine.HeadlessJoinTimingProbe
@@ -199,11 +205,27 @@ b5ccg.engine.HeadlessInvariantCheckerSelfTest
 b5ccg.engine.HeadlessVictoryRulesGoldenMaster
 b5ccg.engine.HeadlessMarkCostRulesProbe
 b5ccg.engine.HeadlessEffectSchemaProbe
+b5ccg.engine.B50191NonStarterConflictBatchProbe
 b5ccg.engine.HeadlessGroupEffectProbe
 b5ccg.engine.HeadlessEnhancementEffectProbe
 b5ccg.engine.HeadlessPrintingDiffTriageProbe
+b5ccg.engine.HeadlessB50206TextReconcileProbe
 b5ccg.engine.B50201FleetBatchProbe
 b5ccg.engine.B50217AgendaWinProbe
+b5ccg.engine.B50218ConflictVariantBatchProbe
+b5ccg.engine.B50219CostModifierBatchProbe
+b5ccg.engine.B50220DeckHandBatchProbe
+b5ccg.engine.B50221OneShotBatchProbe
+b5ccg.engine.B50295OneShotProbe
+b5ccg.engine.B50296TriggeredProbe
+b5ccg.engine.B50297StatModifierProbe
+b5ccg.engine.B50222RestrictionBatchProbe
+b5ccg.engine.B50223StatModifierBatchProbe
+b5ccg.engine.B50224TriggeredBatchProbe
+b5ccg.engine.B50268OwnerWiringProbe
+b5ccg.engine.B50270EnforcementProbe
+b5ccg.engine.B50270EnforcementReport
+b5ccg.engine.HeadlessDoneRowBehaviorCheckProbe
 b5ccg.model.EffectCensusChecker
 b5ccg.engine.HeadlessRulebookPinProbe
 b5ccg.model.HeadlessAftermathDetachProbe
@@ -213,6 +235,9 @@ b5ccg.ui.MainWindowToolbarLayoutTest
 b5ccg.ui.MainWindowLeadFleetControlTest
 b5ccg.ui.MainWindowAgendaLifecycleControlTest
 b5ccg.ui.MainWindowConflictInitiateControlTest
+b5ccg.engine.B50271JoinWindowNoCardProbe
+b5ccg.engine.B50272FleetMilitaryAuditProbe
+b5ccg.engine.B50275FleetClassCensusProbe
 GATE_EOF
 )
 
@@ -409,8 +434,8 @@ GATE_EOF
   # file is absent or when the declared count is not TOOL_PROBE_EXPECTED. Add or
   # retire a probe in ONE edit that updates TOOL_PROBES and TOOL_PROBE_EXPECTED
   # together.
-  TOOL_PROBES="../.agent/tools/test-param-guard.ps1 ../.agent/tools/test-build-lock.ps1 ../.agent/tools/test-flip-ledger.ps1 ../.agent/tools/test-effect-schema.ps1 ../.agent/tools/test-process-tax-measurement.ps1 ../.agent/tools/test-boot-files.ps1 ../.agent/tools/test-find-card-scan-nopool.ps1 ../.agent/tools/test-report-required.ps1 ../.agent/tools/test-proposal-markers.ps1 ../.agent/tools/test-proposal-partition.ps1 ../.agent/tools/test-encoding-guard.ps1 ../.agent/tools/test-citation-ratchet.ps1 ../.agent/tools/test-probe-completeness.ps1"
-  TOOL_PROBE_EXPECTED=13
+  TOOL_PROBES="../.agent/tools/test-param-guard.ps1 ../.agent/tools/test-build-lock.ps1 ../.agent/tools/test-flip-ledger.ps1 ../.agent/tools/test-effect-schema.ps1 ../.agent/tools/test-process-tax-measurement.ps1 ../.agent/tools/test-boot-files.ps1 ../.agent/tools/test-find-card-scan-nopool.ps1 ../.agent/tools/test-report-required.ps1 ../.agent/tools/test-proposal-markers.ps1 ../.agent/tools/test-proposal-partition.ps1 ../.agent/tools/test-encoding-guard.ps1 ../.agent/tools/test-decisions-entry-eol.ps1 ../.agent/tools/test-citation-ratchet.ps1 ../.agent/tools/test-probe-completeness.ps1 ../.agent/tools/test-data-alignment.ps1 ../.agent/tools/test-ledger-charset.ps1"
+  TOOL_PROBE_EXPECTED=16
   if command -v powershell > /dev/null 2>&1; then
     echo ""
     echo "=== Tooling probes (B5-0044) ==="

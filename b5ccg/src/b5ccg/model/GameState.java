@@ -100,11 +100,14 @@ public class GameState {
 
     public void advanceTurn() {
         currentPlayerIndex = (currentPlayerIndex + 1) % players.size();
+        // B5-0270: "for the rest of the turn" - the applied-influence counter
+        // behind Miagi Hidoshi's scaling resets when the turn passes.
+        for (Player p : players) p.resetInfluenceAppliedThisTurn();
     }
 
     // ── Round ─────────────────────────────────────────────────────────────────
     public int       getRoundNumber() { return roundNumber; }
-    public void      advanceRound()   { roundNumber++; currentPlayerIndex = 0; conflictsInitiatedThisTurn.clear(); stationSourceFired = false; clearAttachedAftermaths(); for (Player p : players) p.sweepBonusExpiries(roundNumber); }
+    public void      advanceRound()   { roundNumber++; currentPlayerIndex = 0; conflictsInitiatedThisTurn.clear(); stationSourceFired = false; clearAttachedAftermaths(); for (Player p : players) { p.sweepBonusExpiries(roundNumber); p.resetInfluenceAppliedThisTurn(); } }
 
     // ── Phase ─────────────────────────────────────────────────────────────────
     public GamePhase getPhase()          { return phase; }

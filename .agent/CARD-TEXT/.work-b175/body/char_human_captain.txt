@@ -1,0 +1,17 @@
+TITLE: Human Captain
+TYPE_LINE: Human Character
+BADGES: top-left-ramp,two-glyph,02 ; bottom-right,orange,3
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Multiple.
+
+FLAVOUR_TEXT:
+Many Earth Alliance officers were killed during the Earth-Minbari War.
+Many of those who survived were deeply affected.
+EarthForce has promoted many officers
+to command rank since the war,
+but not all of them are highly experienced.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

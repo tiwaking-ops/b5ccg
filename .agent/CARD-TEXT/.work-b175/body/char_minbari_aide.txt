@@ -1,0 +1,6 @@
+Title: Minbari Aide
+Cost: 3
+Type: Minbari Character
+Keywords: Religious Caste. Multiple.
+Text: Lennier is Delenn's assigned attache, but other Minbari may arrive with specific instructions for the ambassador. In keeping with Minbari tradition, Delenn is told only what she needs to know.
+Position/Mark: 4

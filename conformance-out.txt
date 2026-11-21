@@ -1,0 +1,61 @@
+﻿cmd : /usr/bin/bash: line 1: export: `Pene/AppData/Local/Temp/opencode/jdk21/jdk-21.0.5+11/bin:/mingw64/bin:/usr/bin:/c/Users/Tiwa': 
+not a valid identifier
+At line:1 char:1
++ cmd /c 'cd /d "C:\temp\projects\b5ccg\b5ccg" && "C:\Program Files\Git ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (/usr/bin/bash: ...alid identifier:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+/usr/bin/bash: line 1: export: `Pene/bin:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/AdoptOpenJDK/jdk-8.0.292.10-hotspot/bin:/c/Windows/system32:/c/Windows:/c/Windows/System32/Wbem
+:/c/Windows/System32/WindowsPowerShell/v1.0:/c/Windows/System32/OpenSSH:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `(x86)/NVIDIA': not a valid identifier
+/usr/bin/bash: line 1: export: `Corporation/PhysX/Common:/c/ProgramData/chocolatey/bin:/cmd:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/Docker/Docker/resources/bin:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/nodejs:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/Go/bin:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/GitHub': not a valid identifier
+/usr/bin/bash: line 1: export: `CLI:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/WSL:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/OpenCode:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/.cargo/bin:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Roaming/claude-code-router/bin:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/.pi/agent/bin:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/Programs/muse:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/.kimi-code/bin:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/Programs/OpenAI/Codex/bin:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/AdoptOpenJDK/jdk-8.0.292.10-hotspot/bin:/c/Windows/system32:/c/Windows:/c/Windows/System32/Wbem
+:/c/Windows/System32/WindowsPowerShell/v1.0:/c/Windows/System32/OpenSSH:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `(x86)/NVIDIA': not a valid identifier
+/usr/bin/bash: line 1: export: `Corporation/PhysX/Common:/c/ProgramData/chocolatey/bin:/cmd:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/Docker/Docker/resources/bin:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/nodejs:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/Go/bin:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/GitHub': not a valid identifier
+/usr/bin/bash: line 1: export: `CLI:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/AdoptOpenJDK/jdk-8.0.292.10-hotspot/bin:/c/Windows/system32:/c/Windows:/c/Windows/System32/Wbem
+:/c/Windows/System32/WindowsPowerShell/v1.0:/c/Windows/System32/OpenSSH:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `(x86)/NVIDIA': not a valid identifier
+/usr/bin/bash: line 1: export: `Corporation/PhysX/Common:/c/ProgramData/chocolatey/bin:/cmd:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/Docker/Docker/resources/bin:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/nodejs:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/Go/bin:/c/Program': not a valid identifier
+/usr/bin/bash: line 1: export: `Files/GitHub': not a valid identifier
+/usr/bin/bash: line 1: export: `CLI:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/.mimocode/bin:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/.local/bin:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Roaming/npm:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/.mimocode/bin:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/hermes/bin:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/Programs/Python/Python312/Scripts:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/Programs/Python/Python312/Scripts:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/Programs/Python/Python312/Scripts:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/Kiro-Cli:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/Kiro-Cli:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/agy/bin:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/Programs/Python/Python312:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/Python/bin:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/devin/cli/bin:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/Kiro-Cli:/c/Users/Tiwa': not a valid identifier
+/usr/bin/bash: line 1: export: `Pene/AppData/Local/Programs/Ollama': not a valid identifier
+/usr/bin/bash: line 1: java: command not found

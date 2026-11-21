@@ -1,0 +1,17 @@
+TITLE: Human Aide
+TYPE_LINE: Human Character
+BADGES: top-left-ramp,two-glyph,03 ; bottom-right,orange,4
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Multiple.
+
+FLAVOUR_TEXT:
+Human diplomatic aides represent the interests of the Earth Alliance.
+They may be assigned a variety of tasks.
+Babylon 5's commander does not have
+a civilian diplomatic aide, although he may
+enlist aides from EarthDome for specific issues.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

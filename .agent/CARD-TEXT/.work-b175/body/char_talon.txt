@@ -1,0 +1,8 @@
+Title: Ta'Lon
+Cost: 4
+Type: Narn Character
+Keywords: (none)
+Text: Rotate Ta Lon while one of your characters is the target of an Intrigue conflict. That character gains +4 Intrigue.
+Background: A Narn fighter pilot, Ta Lon was captured by a Streb ship but freed with the help of fellow captive John Sheridan.
+Assigned as a bodyguard to councillor Na Far, he chose to stay on Babylon 5 to assist G'Kar and work for the cause of freedom.
+Position/Mark: 7

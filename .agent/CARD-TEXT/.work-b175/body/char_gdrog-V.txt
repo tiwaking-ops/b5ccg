@@ -1,0 +1,17 @@
+TITLE: G'Drog
+TYPE_LINE: Narn Character
+BADGES: top-left-ramp,two-glyph,03 ; bottom-right,orange,5
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Any fleet led by this Character gets
++2 Military if an Enigma Location (or
+Sigma 957) is in play.
+
+FLAVOUR_TEXT:
+Captain G'Drog of the outer sector
+fighter unit has seen more than his fair
+share of strangeness.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible. Note: this (V) printing has ONE top-left ramp (base G'Drog has two) - distinct printing confirmed.

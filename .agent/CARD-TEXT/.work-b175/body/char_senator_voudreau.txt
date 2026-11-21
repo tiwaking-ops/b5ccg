@@ -1,0 +1,6 @@
+Title: Senator Voudreau
+Cost: 7 / 2
+Type: Human Character
+Keywords: Earth Alliance Senator.
+Text: Elise Voudreau is an Earth Alliance Senator. She has a particular interest in activities on Babylon 5 that may be linked to the rebellion on Mars colony. She believes that "Practicality is more important than principles."
+Position/Mark: 8

@@ -1,0 +1,16 @@
+TITLE: Public Apology
+TYPE LINE: Lost Military Aftermath
+PRINTED NUMBERS: Diplomacy reduced by 2; loses 1 influence; unrest grows by 1; gains 1 influence
+PRINTED TRAITS: NONE
+RULES TEXT: If the initiator of the conflict neutralized another
+player's fleet in an attack, his ambassador's printed
+Diplomacy is reduced by 2, he loses 1 influence
+and his unrest grows by 1. The player
+whose fleet was attacked gains 1 influence.
+(Discard this aftermath after play.)
+FLAVOUR TEXT: "I apologize. I am sorry....and I'm sorry I waited
+as long as I did before I blew them all straight to Hell.
+"As with everything else, it's the thought that counts."
+— John Sheridan
+QUALIFIERS: NONE
+ILLEGIBLE REGIONS: NONE

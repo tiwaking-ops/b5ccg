@@ -12,9 +12,10 @@ import java.util.List;
 /**
  * WP-10 / B5-0028 (A3): the damage family.
  *
- * <p>Two primitives: {@code DAMAGE} and {@code HEAL}. The rulebook's damage
- * rules live with the character cards ({@code RB:IV/character-cards}) and
- * blanking ({@code RB:VI/bonuses-and-blanking}).</p>
+ * <p>Three primitives: {@code DAMAGE}, {@code HEAL} and {@code DAMAGE_ORDER}.
+ * The rulebook's damage rules live with the character cards
+ * ({@code RB:IV/character-cards}) and blanking
+ * ({@code RB:VI/bonuses-and-blanking}).</p>
  *
  * <p>Damage and heal are separate primitives rather than one signed
  * {@code AMOUNT}, because "loser loses 1 Influence" style signed amounts
@@ -52,10 +53,32 @@ public final class DamagePrimitives {
         }
     };
 
+    /**
+     * Deals damage in a stated order; the printed card does not change the
+     * amount, it changes who resolves damage first.
+     *
+     * <p>Draal prints "When attacking or being attacked, Draal applies his
+     * damage before his opponent." This is an ordering rule, not a damage
+     * amount rule.</p>
+     *
+     * <p>Parameters: {@code when} (ATTACKING_OR_ATTACKED) and
+     * {@code order} (BEFORE_OPPONENT).</p>
+     */
+    public static final EffectPrimitive DAMAGE_ORDER = new SimplePrimitive(
+            "DAMAGE_ORDER", FAMILY,
+            EffectKind.ONGOING, EffectKind.TRIGGERED) {
+        @Override
+        protected String body(EffectOperation op, String location) throws EffectLoadException {
+            String when = requiredEnum(op, "when", location, new String[] { "ATTACKING_OR_ATTACKED" });
+            String order = requiredEnum(op, "order", location, new String[] { "BEFORE_OPPONENT" });
+            return "when=" + when + ", order=" + order;
+        }
+    };
+
     private DamagePrimitives() { }
 
     /** Every primitive in this family. */
     public static List<EffectPrimitive> all() {
-        return Collections.unmodifiableList(Arrays.asList(DAMAGE, HEAL));
+        return Collections.unmodifiableList(Arrays.asList(DAMAGE, HEAL, DAMAGE_ORDER));
     }
 }

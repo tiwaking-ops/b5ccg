@@ -1,0 +1,39 @@
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8
+  PASS  the v0 effect document loads without error
+=== B5-0189 Batch 2: Remaining Starter Conflict Cards ===
+v0 document has 25 distinct card IDs
+  PASS  v0 contains entry for conf_affirmation_of_power
+  PASS  v0 contains entry for conf_border_raid
+  PASS  v0 contains entry for conf_euphrates_treaty
+  PASS  v0 contains entry for conf_gunboat_diplomacy
+  PASS  v0 contains entry for conf_limited_strike
+  PASS  v0 contains entry for conf_sleeper_personality
+  PASS  v0 contains entry for conf_stop_hostilities
+  PASS  v0 contains entry for conf_supplement_security
+  PASS  v0 contains entry for conf_telepathic_scan
+  PASS  v0 contains entry for conf_test_their_mettle
+  PASS  v0 contains entry for conf_trade_pact
+  PASS  conf_affirmation_of_power has at least one effect entry
+  PASS  conf_affirmation_of_power has loser penalty operation
+  PASS  conf_border_raid has at least one effect entry
+  PASS  conf_border_raid has loser penalty operation
+  PASS  conf_euphrates_treaty has at least one effect entry
+  PASS  conf_euphrates_treaty has loser penalty operation
+  PASS  conf_gunboat_diplomacy has at least one effect entry
+  PASS  conf_gunboat_diplomacy has loser penalty operation
+  PASS  conf_limited_strike has at least one effect entry
+  PASS  conf_limited_strike has loser penalty operation
+  PASS  conf_sleeper_personality has at least one effect entry
+  PASS  conf_sleeper_personality has loser penalty operation
+  PASS  conf_stop_hostilities has at least one effect entry
+  PASS  conf_stop_hostilities has loser penalty operation
+  PASS  conf_supplement_security has at least one effect entry
+  PASS  conf_supplement_security has loser penalty operation
+  PASS  conf_telepathic_scan has at least one effect entry
+  PASS  conf_telepathic_scan has loser penalty operation
+  PASS  conf_test_their_mettle has at least one effect entry
+  PASS  conf_test_their_mettle has loser penalty operation
+  PASS  conf_trade_pact has at least one effect entry
+  PASS  conf_trade_pact has loser penalty operation
+  PASS  all batch entries have provenance with rule IDs
+RESULT: PASS (35 checks, 0 failures)

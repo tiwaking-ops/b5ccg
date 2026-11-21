@@ -4,8 +4,8 @@ document:
   status: "Approved by owner (2026-11-07); not yet promoted"
 _proposal: true
 _status: "approved"
-_authority: "authoritative-character-data.json"
-_authority_note: "Character Stats (PREMIERE), HUMAN-SCANNED, per AUTHORITY_INDEX.md B5-0086/B5-0090/B5-0079. The effect census is derived and the card pool is a deployed projection; neither is authoritative. Printed card text has no designated authority (AUTHORITY_INDEX.md now says so), so scan-data.json is working evidence, not authority."
+_authority: "authoritative-premiere-card-data.json"
+_authority_note: "Premiere pool SoT (text and stats) is authoritative-premiere-card-data.json, designated by owner decision on 2026-11-13 (B5-0262), superseding authoritative-character-data.json (scan provenance retained there as evidence) and the B5-0232 'no designated authority' position on card text. The effect census is derived and the card pool is a deployed projection; neither is authoritative over content. This proposal's authority reference was repointed 2026-11-13."
 owner_approval:
   approved_by: "Tiwa Pene (owner)"
   approved_date: "2026-11-07"
@@ -62,7 +62,7 @@ an engine registry reference and a matching census `covered: true` flag, with no
 | Behaviour-free (`VANILLA` + `TRAIT_ONLY`) | 44 |
 | Behaviour-bearing, already covered | 22 |
 | Behaviour-bearing, currently uncovered (Appendix B) | 80 |
-| Missing from `scan-data.json` (Appendix A) | 91 |
+| Missing from `scan-data.json` (Appendix A) | 35 |
 | Behaviour-free not applicable | 0 |
 
 Overlap: 44 cards appear in both Appendix A and Appendix B (live re-census 2026-11-05); sequence transcription before
@@ -109,11 +109,11 @@ precedes implementation for those. `B5-0215` and `B5-0216` are retired with no u
 | B5-0207 | aftermath (part 2) + loc | 8 | `aftermath_retribution` `aftermath_rise_to_power` `aftermath_rivalry` `aftermath_secondary_experience` `aftermath_united_front` `aftermath_war_hero` `loc_quadrant_14` `loc_ragesh_iii` |
 | B5-0208 | agenda + enh | 8 | `agenda_finish_the_war` `agenda_knowledge_is_power` `agenda_peace_in_our_time` `agenda_servants_of_order` `enh_energy_mines` `enh_fleet_support_base` `enh_prophecy` `enh_psi_bodyguard` |
 | B5-0209 | conf | 9 | `conf_affirmation_of_power` `conf_border_raid` `conf_gunboat_diplomacy` `conf_sabotage` `conf_sleeper_personality` `conf_stop_hostilities` `conf_telepathic_scan` `conf_test_their_mettle` `conf_trade_pact` |
-| B5-0210 | char (part 1, scan verification) | 12 | `char_adira_tyree` `char_centauri_agent` `char_centauri_aide` `char_centauri_captain` `char_delenn` `char_frederick_lantz` `char_general_hague` `char_gkar` `char_human_agent` `char_human_aide` `char_human_captain` `char_jadoc` |
-| B5-0211 | char (part 2, scan verification) | 11 | `char_jeffrey_sinclair` `char_khamak` `char_londo_mollari` `char_minbari_agent` `char_minbari_aide` `char_minbari_captain` `char_narn_agent` `char_narn_aide` `char_narn_captain` `char_natoth` `char_shal_mayan` |
-| B5-0212 | event | 14 | `event_balance` `event_contact_with_vorlons` `event_declaration_of_war` `event_destiny_fulfilled` `event_early_warning` `event_for_the_good_of_all` `event_hidden_knowledge` `event_medical_assistance` `event_short_term_goals` `event_support_babylon5` `event_the_price_of_power` `event_victory_in_my_grasp` `event_you_are_not_ready` `event_you_know_my_reputation` |
-| B5-0213 | fleet (part 1) | 10 | `fleet_colonial_centauri` `fleet_colonial_human` `fleet_colonial_minbari` `fleet_colonial_narn` `fleet_deep_space_centauri` `fleet_deep_space_human` `fleet_deep_space_narn` `fleet_first_battle_centauri` `fleet_first_battle_human` `fleet_first_battle_minbari` |
-| B5-0214 | fleet (part 2) | 9 | `fleet_first_battle_narn` `fleet_picket_centauri` `fleet_picket_human` `fleet_picket_minbari` `fleet_picket_narn` `fleet_second_battle_centauri` `fleet_second_battle_human` `fleet_second_battle_minbari` `fleet_second_battle_narn` |
+| B5-0210 | char (part 1, scan verification) | 0 | retired: all 12 char scan-data records added under B5-0210 |
+| B5-0211 | char (part 2, scan verification) | 0 | retired: all 11 char scan-data records added under B5-0211 |
+| B5-0212 | event | 0 | retired: all 14 event scan-data records added under B5-0212 |
+| B5-0213 | fleet (part 1) | 0 | retired: all 10 fleet scan-data records added under B5-0213 |
+| B5-0214 | fleet (part 2) | 0 | retired: all 9 fleet scan-data records added under B5-0214 |
 | B5-0215 | group | 0 | retired: no group-family starter card is missing |
 | B5-0216 | loc | 0 | retired: the 2 live-missing loc cards moved to B5-0207 |
 
@@ -165,7 +165,7 @@ Before promotion the entry must still agree with the partition in §4.1 and with
 position recorded in the front matter.
 
 
-## Appendix A - starter cards missing from `scan-data.json` (91)
+## Appendix A - starter cards missing from `scan-data.json` (35)
 
 ### A.aftermath
 
@@ -201,29 +201,6 @@ position recorded in the front matter.
 
 | Card id |
 |---|
-| `char_adira_tyree` |
-| `char_centauri_agent` |
-| `char_centauri_aide` |
-| `char_centauri_captain` |
-| `char_delenn` |
-| `char_frederick_lantz` |
-| `char_general_hague` |
-| `char_gkar` |
-| `char_human_agent` |
-| `char_human_aide` |
-| `char_human_captain` |
-| `char_jadoc` |
-| `char_jeffrey_sinclair` |
-| `char_khamak` |
-| `char_londo_mollari` |
-| `char_minbari_agent` |
-| `char_minbari_aide` |
-| `char_minbari_captain` |
-| `char_narn_agent` |
-| `char_narn_aide` |
-| `char_narn_captain` |
-| `char_natoth` |
-| `char_shal_mayan` |
 
 ### A.conf
 
@@ -252,44 +229,11 @@ position recorded in the front matter.
 
 | Card id |
 |---|
-| `event_balance` |
-| `event_contact_with_vorlons` |
-| `event_declaration_of_war` |
-| `event_destiny_fulfilled` |
-| `event_early_warning` |
-| `event_for_the_good_of_all` |
-| `event_hidden_knowledge` |
-| `event_medical_assistance` |
-| `event_short_term_goals` |
-| `event_support_babylon5` |
-| `event_the_price_of_power` |
-| `event_victory_in_my_grasp` |
-| `event_you_are_not_ready` |
-| `event_you_know_my_reputation` |
 
 ### A.fleet
 
 | Card id |
 |---|
-| `fleet_colonial_centauri` |
-| `fleet_colonial_human` |
-| `fleet_colonial_minbari` |
-| `fleet_colonial_narn` |
-| `fleet_deep_space_centauri` |
-| `fleet_deep_space_human` |
-| `fleet_deep_space_narn` |
-| `fleet_first_battle_centauri` |
-| `fleet_first_battle_human` |
-| `fleet_first_battle_minbari` |
-| `fleet_first_battle_narn` |
-| `fleet_picket_centauri` |
-| `fleet_picket_human` |
-| `fleet_picket_minbari` |
-| `fleet_picket_narn` |
-| `fleet_second_battle_centauri` |
-| `fleet_second_battle_human` |
-| `fleet_second_battle_minbari` |
-| `fleet_second_battle_narn` |
 
 ### A.loc
 
@@ -298,127 +242,39 @@ position recorded in the front matter.
 | `loc_quadrant_14` |
 | `loc_ragesh_iii` |
 
-## Appendix B - starter behaviour-bearing cards currently uncovered (80)
+## Appendix B - starter behaviour-bearing cards currently uncovered (0)
 
 ### B.aftermath
 
-| Card id | Title | Census class |
 |---|---|---|
-| `aftermath_hunted` | Hunted | ONE_SHOT |
-| `aftermath_personal_involvement` | Personal Involvement | DECK_HAND |
-| `aftermath_personal_sacrifice` | Personal Sacrifice | ONE_SHOT |
-| `aftermath_renowned_victory` | Renowned Victory | ONE_SHOT |
-| `aftermath_repairing_the_past` | Repairing the Past | ONE_SHOT |
-| `aftermath_rivalry` | Rivalry | ONE_SHOT |
-| `aftermath_secondary_experience` | Secondary Experience | ONE_SHOT |
 
 ### B.agenda
 
-| Card id | Title | Census class |
 |---|---|---|
-| `agenda_alliance_of_races` | Alliance of Races | AGENDA_WIN |
-| `agenda_finish_the_war` | Finish the War | AGENDA_WIN |
-| `agenda_knowledge_is_power` | Knowledge is Power | AGENDA_WIN |
-| `agenda_never_again` | Never Again | AGENDA_WIN |
-| `agenda_peace_in_our_time` | Peace In Our Time | AGENDA_WIN |
-| `agenda_power_politics` | Power Politics | AGENDA_WIN |
-| `agenda_revenge` | Revenge | AGENDA_WIN |
 
 ### B.char
 
-| Card id | Title | Census class |
 |---|---|---|
-| `char_carn_mollari` | Carn Mollari | TRIGGERED |
-| `char_centauri_captain` | Centauri Captain | STAT_MODIFIER |
-| `char_draal` | Draal | TRIGGERED |
-| `char_frederick_lantz` | Frederick Lantz | TRIGGERED |
-| `char_general_hague` | General Hague | RESTRICTION |
-| `char_hedronn` | Hedronn | COST_MODIFIER |
-| `char_human_captain` | Human Captain | STAT_MODIFIER |
-| `char_kalain` | Kalain | STAT_MODIFIER |
-| `char_khamak` | Kha'Mak | TRIGGERED |
-| `char_lady_morella` | Lady Morella | TRIGGERED |
-| `char_lennier` | Lennier | TRIGGERED |
-| `char_lyta_alexander` | Lyta Alexander | STAT_MODIFIER |
-| `char_michael_garibaldi` | Michael Garibaldi | TRIGGERED |
-| `char_minbari_captain` | Minbari Captain | STAT_MODIFIER |
-| `char_minbari_telepath` | Minbari Telepath | STAT_MODIFIER |
-| `char_nakal` | Na'Kal | STAT_MODIFIER |
-| `char_narn_captain` | Narn Captain | STAT_MODIFIER |
-| `char_natoth` | Na'Toth | STAT_MODIFIER |
-| `char_ngrath` | N'Grath | TRIGGERED |
-| `char_shal_mayan` | Shal Mayan | STAT_MODIFIER |
-| `char_stephen_franklin` | Stephen Franklin | TRIGGERED |
-| `char_susan_ivanova` | Susan Ivanova | STAT_MODIFIER |
-| `char_talon` | Ta'Lon | RESTRICTION |
-| `char_vir_cotto` | Vir Cotto | RESTRICTION |
 
 ### B.conf
 
-| Card id | Title | Census class |
 |---|---|---|
-| `conf_affirmation_of_power` | Affirmation of Power | CONFLICT_VARIANT |
-| `conf_border_raid` | Border Raid | CONFLICT_VARIANT |
-| `conf_euphrates_treaty` | Euphrates Treaty | CONFLICT_VARIANT |
-| `conf_gunboat_diplomacy` | Gunboat Diplomacy | CONFLICT_VARIANT |
-| `conf_kidnapping` | Kidnapping | CONFLICT_VARIANT |
-| `conf_limited_strike` | Limited Strike | CONFLICT_VARIANT |
-| `conf_sabotage` | Sabotage | CONFLICT_VARIANT |
-| `conf_sleeper_personality` | Sleeper Personality | CONFLICT_VARIANT |
-| `conf_stop_hostilities` | Stop Hostilities | CONFLICT_VARIANT |
-| `conf_supplement_security` | Supplement Security | CONFLICT_VARIANT |
-| `conf_telepathic_scan` | Telepathic Scan | CONFLICT_VARIANT |
-| `conf_test_their_mettle` | Test Their Mettle | CONFLICT_VARIANT |
-| `conf_trade_pact` | Trade Pact | CONFLICT_VARIANT |
 
 ### B.enh
 
-| Card id | Title | Census class |
 |---|---|---|
-| `enh_book_of_gquan` | Book of G'Quan | STAT_MODIFIER |
-| `enh_crystal_cities` | Crystal Cities | TRIGGERED |
-| `enh_fleet_support_base` | Fleet Support Base | STAT_MODIFIER |
-| `enh_prophecy` | Prophecy | DECK_HAND |
-| `enh_psi_bodyguard` | Psi Bodyguard | STAT_MODIFIER |
-| `enh_upgraded_defenses` | Upgraded Defenses | STAT_MODIFIER |
 
 ### B.event
 
-| Card id | Title | Census class |
 |---|---|---|
-| `event_decisive_tactics` | Decisive Tactics | ONE_SHOT |
-| `event_declaration_of_war` | Declaration of War | ONE_SHOT |
-| `event_early_warning` | Early Warning | DECK_HAND |
-| `event_for_the_good_of_all` | For the Good of All | ONE_SHOT |
-| `event_hidden_knowledge` | Hidden Knowledge | DECK_HAND |
-| `event_level_the_playing_field` | Level the Playing Field | ONE_SHOT |
-| `event_medical_assistance` | Medical Assistance | ONE_SHOT |
-| `event_popular_support` | Popular Support | ONE_SHOT |
-| `event_short_term_goals` | Short Term Goals | ONE_SHOT |
-| `event_support_babylon5` | Support Babylon 5 | ONE_SHOT |
-| `event_the_price_of_power` | The Price of Power | ONE_SHOT |
-| `event_underworld_connections` | Underworld Connections | DECK_HAND |
-| `event_victory_in_my_grasp` | Victory in My Grasp | ONE_SHOT |
-| `event_you_are_not_ready` | You Are Not Ready | ONE_SHOT |
-| `event_you_know_my_reputation` | You Know My Reputation | ONE_SHOT |
 
 ### B.group
 
-| Card id | Title | Census class |
 |---|---|---|
-| `group_psi_corps_intelligence` | Psi Corps Intelligence | TRIGGERED |
 
 ### B.loc
 
-| Card id | Title | Census class |
 |---|---|---|
-| `loc_centauri_prime` | Centauri Prime | TRIGGERED |
-| `loc_earth` | Earth | TRIGGERED |
-| `loc_mars_colony` | Mars Colony | TRIGGERED |
-| `loc_minbar` | Minbar | TRIGGERED |
-| `loc_narn_homeworld` | Narn Homeworld | TRIGGERED |
-| `loc_quadrant_14` | Quadrant 14 | TRIGGERED |
-| `loc_ragesh_iii` | Ragesh III | TRIGGERED |
 
 ---
 End of proposal.

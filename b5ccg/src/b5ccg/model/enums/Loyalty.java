@@ -48,18 +48,21 @@ public enum Loyalty {
     }
 
     /**
-     * Returns true if a card of this loyalty can be played by a player
-     * of the given race. Rulebook (Character Cards): "Non-Aligned IS a
-     * race name" — NON_ALIGNED cards are loyal to the League race and
-     * are NOT universally playable; NEUTRAL characters are playable by
-     * everyone. (The double-influence-cost rule for sponsoring another
-     * race's loyal characters needs a card cost field the model does
-     * not carry yet — audit finding D13 remainder.)
+     * Legality test only: returns true if a card of this loyalty may be
+     * sponsored by a player of the given race. ANY and NEUTRAL are
+     * playable by any race (including a null one); a race loyalty is
+     * playable only by that same race. NON_ALIGNED cards are loyal to
+     * the League race and are NOT universally playable.
+     *
+     * <p>A different-race character is legal but costs double influence
+     * to sponsor under RB:IV/character-cards :663 and :484
+     * ({@code b5ccg.engine.RulesEngine#baseRecruitCost} doubles via
+     * {@code RulesEngine#isDoubleCostRequired}); the cost-side helper
+     * is {@link b5ccg.engine.CostRules#withDoubleCost}. NEUTRAL and ANY
+     * are exempt from the double-cost rule.
      *
      * <p>Truth table identical to the old
-     * {@code Loyalty.isPlayableBy}: ANY and NEUTRAL are playable by any
-     * race (including a null one); a race loyalty is playable only by
-     * that same race.
+     * {@code Loyalty.isPlayableBy}.
      */
     public boolean isPlayableBy(Race playerRace) {
         if (this == ANY || this == NEUTRAL) return true;

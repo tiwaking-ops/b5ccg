@@ -1,0 +1,7 @@
+Title: Minbari Captain
+Cost: 2
+Type: Minbari Character
+Keywords: Warrior Caste. Multiple.
+Text: All three castes have their own cruisers, but the warrior caste is responsible for defending Minbari interests.
+The warrior caste commanding officers are well-experienced from their campaign against Earth a decade ago.
+Position/Mark: 3

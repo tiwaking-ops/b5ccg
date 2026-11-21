@@ -4,8 +4,8 @@ document:
   status: "Approved by owner (2026-11-07); not yet promoted"
 _proposal: true
 _status: "approved"
-_authority: "authoritative-character-data.json"
-_authority_note: "The only registered Source of Truth is Character Stats (PREMIERE), per AUTHORITY_INDEX.md. Printed card text has no designated authority (AUTHORITY_INDEX.md B5-0232), so scan-data.json and .agent/CARD-TEXT/ are working evidence, not authority. This proposal wires a card whose printed text is transcribed but never implemented."
+_authority: "authoritative-premiere-card-data.json"
+_authority_note: "The registered Source of Truth for the Premiere pool (text and stats) is authoritative-premiere-card-data.json, designated by owner decision on 2026-11-13 (B5-0262), superseding both the character-stats-only designation and the B5-0232 'no designated authority' position on card text. This proposal wires a card whose printed text is transcribed but never implemented; its authority reference was repointed 2026-11-13."
 owner_approval:
   approved_by: "Tiwa Pene (owner)"
   approved_date: "2026-11-07"
@@ -192,12 +192,11 @@ CardEffects/RulesEngine/GameController. Both lanes are required:
   probes, compile.sh GATE_CLASSES), `resources` (effects-v0.json, premiere.json),
   `docs` (DECISIONS entry). One row claims all three; no other live claim may
   hold any of them.
-- Authority: printed card text has **no designated Source of Truth**
-  (AUTHORITY_INDEX.md, B5-0232). `scan-data.json` and `.agent/CARD-TEXT/` are
-  working evidence, not authority — this proposal cites them as evidence of the
-  printed text, not as authority for it. The only registered SoT this change
-  touches indirectly is `authoritative-character-data.json` (Character Stats),
-  which the Data-Authority Gate keeps matching on the deployed pool; this change
+- Authority: printed card text now **has a designated Source of Truth** —
+  `authoritative-premiere-card-data.json` (designated 2026-11-13, B5-0262).
+  `scan-data.json` and `.agent/CARD-TEXT/` are working evidence, not authority —
+  this proposal cites them as evidence of the printed text, not as authority
+  for it. This change's authority flow touches the Premiere pool domain; it
   does not move any character stat.
 - Promotion: same as other proposals — verification gate
   (`RUN_TESTS=1 sh compile.sh` exits 0, including the Data-Authority Gate),

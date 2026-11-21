@@ -1,0 +1,16 @@
+TITLE: Rivalry
+TYPE LINE: Diplomacy Participant Aftermath
+PRINTED NUMBERS: two (non-ambassador Inner Circle characters); one (participant character); one (of the two characters)
+PRINTED TRAITS: NONE
+RULES TEXT: Choose two non-ambassador Inner Circle
+characters the target controls, at least one of
+whom must be a participant character.
+The target must demote one of the two
+characters to a supporting character.
+(Discard this aftermath after play.)
+FLAVOUR TEXT: "Sometimes he thinks he's the Second Coming.
+He has like a God complex.
+You can't talk to him anymore; he doesn't listen."
+— Ganbaldi about Sherdan, ISN interview
+QUALIFIERS: NONE
+ILLEGIBLE REGIONS: NONE

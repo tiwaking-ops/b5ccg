@@ -1,0 +1,7 @@
+Title: Rathenn
+Cost: 7 / 2
+Type: Minbari Character
+Keywords: Grey Council Member. Religious Caste.
+Text: Rotate to alter the Minbari tension toward any race by 1.
+Background: The members of the Grey Council convene on a star ship, travelling between their worlds and directing their people.
+Position/Mark: 9

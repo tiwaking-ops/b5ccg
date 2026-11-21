@@ -1,0 +1,7 @@
+Title: Shal Mayan
+Cost: 1
+Type: Minbari Character
+Keywords: Religious Caste.
+Text: Rotate Shal Mayan and apply 5 influence to ready a rotated Inner Circle character. The effect of that character's action is not cancelled. If the character participated in a conflict, he cannot participate in that same conflict.
+Background: Shal Mayan is a famous Minbari poet and writer of T'Lan. She has traveled widely, and believes that all sentient beings are best defined by their capacity and need for love.
+Position/Mark: 5

@@ -1,0 +1,93 @@
+=== B5 CCG Build ===
+Source: /c/temp/projects/b5ccg/b5ccg/src
+Output: /c/temp/projects/b5ccg/b5ccg/out
+Compiling 253 source files…
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: src\b5ccg\ui\MainWindow.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+3 warnings
+Copying resources…
+
+✓ Build successful. Run with: ./run.sh
+
+=== Verification (RUN_TESTS=1) ===
+Running 42 gate classes (run-all-and-collect; a failure no longer hides later classes).
+Source count: 253  |  Compiled class count: 712
+
+CODE   TIME     RESULT     CLASS
+----------------------------------------------------------------------------
+0      17853ms  PASS       b5ccg.engine.HeadlessConformanceTest
+0      3622ms   PASS       b5ccg.engine.HeadlessFixedSetupTest
+0      1334ms   PASS       b5ccg.engine.HeadlessDrawCadenceTest
+0      8598ms   PASS       b5ccg.engine.HeadlessSmokeTest
+0      7760ms   PASS       b5ccg.engine.B52481HumanPassRoundProbe
+0      2939ms   PASS       b5ccg.engine.HeadlessDoubleRunProbe
+0      187603ms PASS       b5ccg.engine.HeadlessHumanSeatProbe
+0      826ms    PASS       b5ccg.engine.HeadlessAIDifficultyContractTest
+0      625ms    PASS       b5ccg.ai.HeadlessAIScoreFloorTest
+0      798ms    PASS       b5ccg.engine.HeadlessConflictResolutionProbe
+0      831ms    PASS       b5ccg.engine.HeadlessDrawRoundProbe
+0      864ms    PASS       b5ccg.engine.HeadlessJoinTimingProbe
+0      1015ms   PASS       b5ccg.engine.HeadlessHumanConflictAttackWindowTest
+0      853ms    PASS       b5ccg.engine.HeadlessLeadFleetScenarioProbe
+0      1335ms   PASS       b5ccg.engine.HeadlessParticipationGatesProbe
+0      840ms    PASS       b5ccg.engine.HeadlessStationVictoryTest
+0      1648ms   PASS       b5ccg.engine.HeadlessWarConflictProbe
+0      117652ms PASS       b5ccg.engine.HeadlessRaceStateProbe
+0      954ms    PASS       b5ccg.engine.HeadlessBonusFloorProbe
+0      985ms    PASS       b5ccg.engine.HeadlessTieBreakProbe
+0      1241ms   PASS       b5ccg.engine.HeadlessCardIdNamespaceProbe
+0      1234ms   PASS       b5ccg.engine.CardSetManifestChecker
+0      1235ms   PASS       b5ccg.engine.CardSetManifestCrossCheck
+0      1433ms   PASS       b5ccg.engine.HeadlessCanonicalParityProbe
+0      1095ms   PASS       b5ccg.engine.HeadlessSortedOutputProbe
+0      1859ms   PASS       b5ccg.engine.HeadlessUnimplementedTextTripwire
+0      1277ms   PASS       b5ccg.engine.HeadlessInvariantCheckerSelfTest
+0      917ms    PASS       b5ccg.engine.HeadlessVictoryRulesGoldenMaster
+0      997ms    PASS       b5ccg.engine.HeadlessMarkCostRulesProbe
+0      1444ms   PASS       b5ccg.engine.HeadlessEffectSchemaProbe
+0      1608ms   PASS       b5ccg.engine.HeadlessGroupEffectProbe
+0      1659ms   PASS       b5ccg.engine.HeadlessEnhancementEffectProbe
+0      873ms    PASS       b5ccg.engine.HeadlessPrintingDiffTriageProbe
+0      1214ms   PASS       b5ccg.model.EffectCensusChecker
+0      956ms    PASS       b5ccg.engine.HeadlessRulebookPinProbe
+0      1087ms   PASS       b5ccg.model.HeadlessAftermathDetachProbe
+0      3290ms   PASS       b5ccg.ui.GameBoardAgendaBandTest
+0      3063ms   PASS       b5ccg.ui.TrackerColumnFitTest
+0      5360ms   PASS       b5ccg.ui.MainWindowToolbarLayoutTest
+0      3826ms   PASS       b5ccg.ui.MainWindowLeadFleetControlTest
+0      5195ms   PASS       b5ccg.ui.MainWindowAgendaLifecycleControlTest
+0      4584ms   PASS       b5ccg.ui.MainWindowConflictInitiateControlTest
+----------------------------------------------------------------------------
+Summary: 42 passed, 0 failed (of 42 gate classes run)
+Total gate time: 404382ms
+Per-class logs: out_gate/
+✓ Verification passed (all 42 gate classes).
+
+=== Tooling probes (B5-0044) ===
+0      28801ms  PASS       test-param-guard
+0      45433ms  PASS       test-flip-ledger
+0      5692ms   PASS       test-effect-schema
+0      38061ms  PASS       test-process-tax-measurement
+0      14342ms  PASS       test-boot-files
+0      21864ms  PASS       test-find-card-scan-nopool
+Tooling probes: 6 passed, 0 failed
+=== Data-Authority Gate (AGENTS.md §4) ===
+=== Data-Authority Gate Check ===
+
+Checking domain: Character Stats (PREMIERE)
+  [OK] All 4 authoritative characters match deployed
+  [SKIP] Character Stats (DELUXE): missing source_of_truth or deployed
+  [SKIP] Rulebook: missing source_of_truth or deployed
+  [SKIP] Card Text (PREMIERE): source_of_truth is a directory
+  [SKIP] Card Census: missing source_of_truth or deployed
+  [SKIP] Domain Registration Template: missing source_of_truth or deployed
+  [SKIP] <Domain Name>: missing source_of_truth or deployed
+
+[PASS] Data-Authority Gate PASSED
+GATE_EXIT=0

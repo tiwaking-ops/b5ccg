@@ -1,0 +1,78 @@
+=== B5 CCG Build ===
+Source: /c/temp/projects/b5ccg/b5ccg/src
+Output: /c/temp/projects/b5ccg/b5ccg/out
+Compiling 253 source files…
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: src\b5ccg\ui\MainWindow.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+3 warnings
+Copying resources…
+
+✓ Build successful. Run with: ./run.sh
+
+=== Verification (RUN_TESTS=1) ===
+Running 42 gate classes (run-all-and-collect; a failure no longer hides later classes).
+Source count: 253  |  Compiled class count: 712
+
+CODE   TIME     RESULT     CLASS
+----------------------------------------------------------------------------
+0      15756ms  PASS       b5ccg.engine.HeadlessConformanceTest
+0      3039ms   PASS       b5ccg.engine.HeadlessFixedSetupTest
+0      924ms    PASS       b5ccg.engine.HeadlessDrawCadenceTest
+0      8359ms   PASS       b5ccg.engine.HeadlessSmokeTest
+0      7674ms   PASS       b5ccg.engine.B52481HumanPassRoundProbe
+0      2088ms   PASS       b5ccg.engine.HeadlessDoubleRunProbe
+0      186172ms PASS       b5ccg.engine.HeadlessHumanSeatProbe
+0      419ms    PASS       b5ccg.engine.HeadlessAIDifficultyContractTest
+0      362ms    PASS       b5ccg.ai.HeadlessAIScoreFloorTest
+0      325ms    PASS       b5ccg.engine.HeadlessConflictResolutionProbe
+0      304ms    PASS       b5ccg.engine.HeadlessDrawRoundProbe
+0      397ms    PASS       b5ccg.engine.HeadlessJoinTimingProbe
+0      439ms    PASS       b5ccg.engine.HeadlessHumanConflictAttackWindowTest
+0      362ms    PASS       b5ccg.engine.HeadlessLeadFleetScenarioProbe
+0      730ms    PASS       b5ccg.engine.HeadlessParticipationGatesProbe
+0      301ms    PASS       b5ccg.engine.HeadlessStationVictoryTest
+0      709ms    PASS       b5ccg.engine.HeadlessWarConflictProbe
+0      71861ms  PASS       b5ccg.engine.HeadlessRaceStateProbe
+0      290ms    PASS       b5ccg.engine.HeadlessBonusFloorProbe
+0      332ms    PASS       b5ccg.engine.HeadlessTieBreakProbe
+0      547ms    PASS       b5ccg.engine.HeadlessCardIdNamespaceProbe
+0      530ms    PASS       b5ccg.engine.CardSetManifestChecker
+0      522ms    PASS       b5ccg.engine.CardSetManifestCrossCheck
+0      593ms    PASS       b5ccg.engine.HeadlessCanonicalParityProbe
+0      438ms    PASS       b5ccg.engine.HeadlessSortedOutputProbe
+0      874ms    PASS       b5ccg.engine.HeadlessUnimplementedTextTripwire
+0      549ms    PASS       b5ccg.engine.HeadlessInvariantCheckerSelfTest
+0      506ms    PASS       b5ccg.engine.HeadlessVictoryRulesGoldenMaster
+0      305ms    PASS       b5ccg.engine.HeadlessMarkCostRulesProbe
+0      647ms    PASS       b5ccg.engine.HeadlessEffectSchemaProbe
+0      1212ms   PASS       b5ccg.engine.HeadlessGroupEffectProbe
+0      919ms    PASS       b5ccg.engine.HeadlessEnhancementEffectProbe
+0      257ms    PASS       b5ccg.engine.HeadlessPrintingDiffTriageProbe
+0      699ms    PASS       b5ccg.model.EffectCensusChecker
+0      542ms    PASS       b5ccg.engine.HeadlessRulebookPinProbe
+0      278ms    PASS       b5ccg.model.HeadlessAftermathDetachProbe
+0      2218ms   PASS       b5ccg.ui.GameBoardAgendaBandTest
+0      2104ms   PASS       b5ccg.ui.TrackerColumnFitTest
+0      5360ms   PASS       b5ccg.ui.MainWindowToolbarLayoutTest
+0      2978ms   PASS       b5ccg.ui.MainWindowLeadFleetControlTest
+0      4684ms   PASS       b5ccg.ui.MainWindowAgendaLifecycleControlTest
+0      3591ms   PASS       b5ccg.ui.MainWindowConflictInitiateControlTest
+----------------------------------------------------------------------------
+Summary: 42 passed, 0 failed (of 42 gate classes run)
+Total gate time: 331196ms
+Per-class logs: out_gate/
+✓ Verification passed (all 42 gate classes).
+
+=== Tooling probes (B5-0044) ===
+1      9119ms   FAIL       test-param-guard
+0      42581ms  PASS       test-flip-ledger
+0      2938ms   PASS       test-effect-schema
+      0 [main] bash (12128) child_copy: cygheap read copy failed, 0x800000000..0x800028080, done 0, windows pid 12128, Win32 error 299
+   6824 [main] bash 1669 child_copy: dll data read copy failed, 0x210247000..0x210260CB0, done 0, windows pid 12128, Win32 error 299
+  35036 [main] bash 1669 C:\Program Files\Git\usr\bin\bash.exe: *** fatal error in forked process - couldn't create signal pipe, Win32 error 5

@@ -1,0 +1,19 @@
+TITLE: Du'Nar
+TYPE_LINE: Narn Character
+BADGES: top-left-ramp-upper,two-glyph,07 ; top-left-ramp-middle,two-glyph,04 ; top-left-ramp-lower,two-glyph,04 ; bottom-right,orange,11
+IDENTITY-UNRESOLVED: three ramps top-left, none labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Member of the Kha'Ri.
+If Du'Nar is injured but not neutralized,
+remove 1 damage token
+from him during each ready round.
+
+FLAVOUR_TEXT:
+Members of the First Circle of the Kha'Ri led
+the insurgency against Centauri oppression.
+They remain the most respected
+leaders of the Narn Regime.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible (incl. 11 in bottom-right orb).

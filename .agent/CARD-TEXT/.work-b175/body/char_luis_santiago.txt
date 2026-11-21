@@ -1,0 +1,24 @@
+TITLE: Luis Santiago
+TYPE_LINE: Human Character
+BADGES: top-left-ramp,two-glyph,12 ; bottom-right,orange,11
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed (ramp shows two glyphs "1""2").
+TRAITS: Unique (word printed bold as first line of text block - recorded here and in RULES_TEXT)
+RULES_TEXT:
+Unique.
+Earth Alliance President.
+Luis Santiago cannot become
+an Inner Circle character.
+Rotate Luis Santiago to move
+any altered Human tension or unrest
+to the level at which it began the turn.
+
+FLAVOUR_TEXT:
+Luis Santiago was re-elected president in 2258.
+His campaign promises included cutting spending, keeping
+Earth out of war, resolving problems with the Mars colony
+and preserving Earth's cultures.
+
+He strongly supports Babylon 5's goals.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

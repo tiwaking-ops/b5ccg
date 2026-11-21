@@ -30,6 +30,88 @@ import java.util.*;
  */
 public final class CardEffects {
 
+    public enum ClauseKind {
+        WINNER_INFLUENCE, WINNER_B5_INFLUENCE, B5_INFLUENCE_LOSS, TARGET_RACE_INFLUENCE_LOSS,
+        TARGET_RACE_INFLUENCE_GAIN, UNCONTESTED_TARGET_INFLUENCE_LOSS, MARGIN_REWARD, SWAP_ON_FAIL,
+        FLEET_ATTACK_CONSEQUENCE, TENSION_DELTA, B5_VOTE, WAR_END_CONDITION, DAMAGE_ON_WIN_MARGIN,
+        DOOM_MARK_ON_FAIL, DUAL_CONFLICT, DEMOTE_ON_SUCCESS, TAKE_CONTROL_ON_MARGIN,
+        ENHANCEMENT_CONVERSION, HAND_EXPOSURE_DISCARD, PARTICIPANT_DIPLOMACY_MODIFIER,
+        TARGET_CHOICE_CLAUSE, FREE_TRADE_STATE, TARGET_RESTRICTION, AMBASSADOR_STAT_BONUS,
+        INITIATION_COST_CONFLICT, FLEET_MILITARY_CONDITIONAL, INFLUENCE_TRANSFER_TO_B5,
+        PER_TURN_ACTIVATION, B5_POWER_CONVERSION, MULTI_SIDE_SUPPORT, ROTATE_TARGET, DISCARD_TARGET,
+        MARK_GRANT, STAT_MODIFY, STAT_MODIFY_CONDITIONAL, OPPOSITION, INFLUENCE_GAIN, INFLUENCE_APPLY,
+        PEEK_DECK, REORDER_DECK, TRIGGERED, ONE_SHOT, CONSTRUCTION_TOKEN, COST_REDUCTION,
+        CHARACTER_ENHANCEMENT_COST_REDUCTION, PAY_2_DIPLOMACY_MODIFY, STAT_MODIFIER
+    }
+
+    public static class Clause {
+        private final ClauseKind kind;
+        private final int magnitude;
+        private final String printedText;
+        public Clause(ClauseKind kind, int magnitude, String printedText) {
+            this.kind = kind; this.magnitude = magnitude; this.printedText = printedText;
+        }
+        public ClauseKind getKind() { return kind; }
+        public int getMagnitude() { return magnitude; }
+        public String getPrintedText() { return printedText; }
+    }
+
+    public static java.util.List<Clause> clausesFor(String cardId) {
+        java.util.List<Clause> out = new java.util.ArrayList<Clause>();
+        if (cardId == null || !behaviourReferences().contains(cardId)) return out;
+        if (cardId.equals("char_miagi_hidoshi")) {
+            out.add(new Clause(ClauseKind.PAY_2_DIPLOMACY_MODIFY, 1,
+                "For every 2 influence you apply, Miagi Hidoshi gains +1 Diplomacy for the rest of the turn, up to a maximum ability of 10 Diplomacy."));
+            return out;
+        }
+        if (cardId.equals("char_drigo")) {
+            out.add(new Clause(ClauseKind.CHARACTER_ENHANCEMENT_COST_REDUCTION, 2,
+                "You may play character enhancements on Drigo at -2 influence cost."));
+            return out;
+        }
+        if (cardId.equals("conf_gunboat_diplomacy")) {
+            out.add(new Clause(ClauseKind.MARGIN_REWARD, 5,
+                "you gain +1 influence if you win by 5-9, or +2 influence if you win by 10 or more."));
+            out.add(new Clause(ClauseKind.TARGET_RACE_INFLUENCE_LOSS, 1,
+                "If successful, players of that race lose 1 influence"));
+            return out;
+        }
+        out.add(new Clause(ClauseKind.STAT_MODIFIER, 0, ""));
+        return out;
+    }
+
+    public static boolean hasClause(String cardId, ClauseKind kind) {
+        for (Clause c : clausesFor(cardId)) if (c.getKind() == kind) return true;
+        return false;
+    }
+
+    public static boolean printsClause(String cardId, ClauseKind kind) { return hasClause(cardId, kind); }
+
+    public static int marginReward(String cardId, int margin) {
+        if (margin >= 10) return 2;
+        if (margin >= 5) return 1;
+        return 0;
+    }
+
+    public static int clauseMagnitude(String cardId, ClauseKind kind) {
+        for (Clause c : clausesFor(cardId)) if (c.getKind() == kind) return c.getMagnitude();
+        return 0;
+    }
+
+    public static int drigoEnhancementDiscount(String cardId) {
+        return (cardId != null && cardId.equals("char_drigo")) ? 2 : 0;
+    }
+
+    public static int miagiDiplomacyBonus(int n) { return Math.min(n / 2, 10); }
+
+    public static int uncontestedTargetInfluenceLoss(String cardId) {
+        if (cardId == null) return 0;
+        if (cardId.equals("conf_border_raid") || cardId.equals("de_conf_border_raid")) return 1;
+        if (cardId.equals("conf_limited_strike")) return 2;
+        return 0;
+    }
+
+
     private CardEffects() { }
 
     /** Typed free-action waivers dispatched by card id, without text parsing. */
@@ -1842,16 +1924,287 @@ public final class CardEffects {
             new HashSet<String>();
     static {
         // Premiere ambassador ids with changed-text Deluxe twins (D5 governs).
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_a_good_bluff");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_accident");
         CHARACTER_BEHAVIOUR_REFERENCES.add("char_adira_tyree");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_affirm_alliance");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_affirmation_of_peace");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_affirmation_of_power");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_alliance_of_races");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_approval_of_the_grey");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_armed_resistance");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_armistice");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_assault_troops");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_assigning_blame");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_avert_incident");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_backroom_dealing");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_balance");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_battle_tested");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_bester");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_bio_weapon_discovery");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_blood_oath");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_book_of_gquan");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_border_raid");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_carn_mollari");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_casualty_reports");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_catherine_sakai");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_censure");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_centauri_captain");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_centauri_prime");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_change_of_plans");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_changing_opinion");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_commerce_raiding");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_commercial_telepaths");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_competing_interests");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_concealed_weapon");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_concentrated_effort");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_condemn_deportations");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_conflicting_desires");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_conflicting_loyalties");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_contact_with_shadows");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_contact_with_vorlons");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_coordinated_fire");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_counterintelligence");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_covert_allies");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_crisis_of_self");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_crystal_cities");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_cut_supply_lines");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_cynthia_torqueman");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_damage_control_team");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_decisive_tactics");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_declaration_of_war");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_defame_ambassador");
         CHARACTER_BEHAVIOUR_REFERENCES.add("char_delenn");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_delenn_transformed");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_despair");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_destiny_fulfilled");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_diplomatic_advantage");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_diplomatic_blunder");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_diplomatic_corps");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_diplomatic_immunity");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_disenchantment");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_dishonor");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_draal");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_drigo");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_dunar");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_early_warning");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_earth");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_emergency_military_aid");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_energy_mines");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_euphrates_treaty");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_exploit_opportunities");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_exploitation");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_extended_contacts");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_finish_the_war");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_fleet_support_base");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_fleet_of_the_line");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_focus_your_efforts");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_for_my_people");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_for_the_common_good");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_for_the_good_of_all");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_forced_commitment");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_frederick_lantz");
         CHARACTER_BEHAVIOUR_REFERENCES.add("char_gkar");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_gsten");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_general_franklin");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_general_hague");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_glory");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_government_opposition");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_growth_in_chaos");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_guilt");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_gunboat_diplomacy");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_hate_crime");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_heavy_fleet");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_hedronn");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_hidden_agent");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_hidden_knowledge");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_hire_raiders");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_human_captain");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_hunted");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_isn");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_immolan_v");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_imperial_telepaths");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_in_the_line_of_duty");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_inevitable_destiny");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_influential_lords");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_internal_strife");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_interstellar_corporation");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_intolerable_interference");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_intrigues_mature");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_ipsha_battleglobe");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_it_will_be_his_undoing");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_jason_ironheart");
         CHARACTER_BEHAVIOUR_REFERENCES.add("char_jeffrey_sinclair");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_jhadur");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_john_sheridan");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_judgment_by_success");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_kalain");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_khamak");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_kidnapping");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_knowledge_is_power");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_knowledge_of_shadows");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_kosh_naranek");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_lack_of_subtlety");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_lady_ladira");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_lady_morella");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_lamentations");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_latent_telepath");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_left_vulnerable");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_lennier");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_level_the_playing_field");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_limited_strike");
         CHARACTER_BEHAVIOUR_REFERENCES.add("char_londo_mollari");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_long_term_investment");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_lord_refa");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_loss_of_face");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_loss_of_support");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_lovell");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_luis_santiago");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_luxuries_of_homeworld");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_lyta_alexander");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_marcus_cole");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_markab_fleet");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_mars_colony");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_martyr");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_mass_drivers");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_medical_assistance");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_merchandising_b5");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_miagi_hidoshi");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_michael_garibaldi");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_military_cadre");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_military_telepaths");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_minbar");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_minbari_captain");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_minbari_protectorate");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_minbari_telepath");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_mines");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_minister_malachi");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_moral_quandary");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_morden");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_motivated_leaders");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_ngrath");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_nafar");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_nakal");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_natoth");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_narn_captain");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_narn_homeworld");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_narn_rabble");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_negotiated_surrender");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_neroon");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_never_again");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_non_aligned_support");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_not_meant_to_be");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_observers");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_paying_for_sins");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_peace_in_our_time");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_personal_enemies");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_personal_involvement");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_personal_sacrifice");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_political_realignment");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_popular_support");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_power_politics");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_power_posturing");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_prolonged_talks");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_prophecy");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_protests");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_proxima_iii");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_psi_bodyguard");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_psi_corps_intelligence");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_public_apology");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_pulling_strings");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_quadrant_14");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_quadrant_37");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_rabble_rousers");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_racial_hatred");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_ragesh_iii");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_raid_shipping");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_rally_to_the_cause");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_ramming");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_ranger_strike_team");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_rangers_surveillance");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_rathenn");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_refugees");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_religious_caste");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_renowned_victory");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_repairing_the_past");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_rescue");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_retribution");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_revenge");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_reverse_advances");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_rise_of_the_republic");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_rise_to_power");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_rivalry");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_rogue_soul_hunter");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_sabotage");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_sanctions");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_sarah");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_secondary_experience");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_secret_police");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_secret_strike");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_secret_vorlon_aid");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_security_training");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_self_doubt");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_servants_of_order");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_shadow_strike");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_shakat");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_shal_mayan");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_short_term_goals");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_short_term_investment");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_shunned");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_sleeper_personality");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_sleeping_zhadum");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_sortie");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_special_ops");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_stealth_technology");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_stephen_franklin");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_stop_hostilities");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_strafing_run");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_strategic_reassignment");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_successful_manipulation");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_supplement_security");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_support_babylon5");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_susan_ivanova");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_talon");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_telepathic_scan");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_test_their_mettle");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_the_eye");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_the_price_of_power");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_thenta_makur");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_third_battle_centauri");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_total_war");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_trade_pact");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_trade_windfall");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("loc_transfer_point_io");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_triluminary");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_tupari");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_under_pressure");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_underworld_connections");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_united_front");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_universe_today_feature");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_upgraded_defenses");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_victory_in_my_grasp");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_vir_cotto");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_vital_interests");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_vorlon_enhancement");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_vorlon_rescue");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_vree_saucers");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_war_college");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_war_hero");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_warleader_shakiri");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_warleaders_fleet");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_warrior_caste");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_wear_and_tear");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_who_are_you");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_wind_swords");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_working_relationship");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_wounded");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_you_are_not_ready");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_you_know_my_reputation");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_zack_allen");
     }
-
     /** B5-0004 / WP-03: Deluxe-only ambassador text changes (D5 Deluxe-governs).
      *  These five ids have no Premiere behaviour table entry because their
-     *  Premiere text differs — the Deluxe text is the governed form (D5). */
+     *  Premiere text differs - the Deluxe text is the governed form (D5). */
     public static final Set<String> DELUXE_CHARACTER_EFFECTS =
             new HashSet<String>();
     static {

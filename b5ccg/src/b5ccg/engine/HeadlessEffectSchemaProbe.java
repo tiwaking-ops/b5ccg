@@ -81,15 +81,16 @@ public class HeadlessEffectSchemaProbe {
      * entry (PURGE_MARKS with markType, PSI_AT_LEAST condition, SET_STAT
      * operation) in B5-0107, reducing the count by one.</p>
      *
-     * <p>The count then grew one B5-0178 follow-up batch at a time; B5-0199
-     * (event cards, part 2) is the most recent step and brings it to 161
-     * entries across 152 distinct cards. The constant is updated with each
-     * batch so the probe fails loudly if a batch is reverted or doubled.</p>
+     * <p>The count then grew one B5-0178 follow-up batch at a time. The
+     * constant is updated with each batch so the probe fails loudly if a
+     * batch is reverted or doubled; B5-0219 (char_hedronn, data lane) is
+     * the most recent step and brings it to 243 entries across 233
+     * distinct cards.</p>
      */
-    private static final int EXPECTED_ENTRIES = 214;
+    private static final int EXPECTED_ENTRIES = 242;
 
-    /** The number of distinct cards the v0 document describes (193 after B5-0201). */
-    private static final int EXPECTED_CARDS = 204;
+    /** The number of distinct cards the v0 document describes (233 after B5-0219). */
+    private static final int EXPECTED_CARDS = 233;
 
     /**
      * The canonical rendering of one known entry.

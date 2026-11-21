@@ -1,0 +1,19 @@
+TITLE: Disaffected Human
+TYPE_LINE: Neutral Character
+BADGES: top-left-ramp,two-glyph,02 ; bottom-right,orange,6
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Multiple. Each player may only have 1
+Disaffected Human in play. While Disaffected
+Human is a member of your Inner Circle, you may
+sponsor Human characters at normal (instead of
+double) influence cost. If you use this ability,
+you cannot apply any other cost reduction.
+
+FLAVOUR_TEXT:
+Some humans will work with any
+ally to bring their enemies down.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

@@ -1,0 +1,13 @@
+TITLE: Renowned Victory
+TYPE LINE: Won Military Aftermath
+PRINTED NUMBERS: 5 (strength), 5 (Military strength), +1 (Diplomacy), +2 (Leadership)
+PRINTED TRAITS: NONE
+RULES TEXT: The initiator must have won the conflict by at
+least 5 strength and must have neutralized at
+least 5 Military strength of fleets with attacks.
+Target ambassador gains +1 Diplomacy,
++2 Leadership and a Destiny Mark.
+FLAVOUR TEXT: "I say fight."
+— Susan Ivanova
+QUALIFIERS: NONE
+ILLEGIBLE REGIONS: NONE

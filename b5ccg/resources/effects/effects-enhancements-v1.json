@@ -1,0 +1,1350 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "cardId": "enh_upgraded_defenses",
+      "title": "Upgraded Defenses",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "BABYLON5",
+        "controllerRelation": "ANY",
+        "cardTypes": [],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_GAIN",
+          "params": {
+            "amount": "4"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:I/influence",
+          "RB:IV/enhancement-cards"
+        ],
+        "textSha256": "7e94609a4a4a6e7ea1c17650e78006f2d2888c367136dfd40686eb9be91c4cb8",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_the_eye",
+      "title": "The Eye",
+      "kind": "ONGOING",
+      "window": "ANY",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [
+          "CENTAURI"
+        ],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": true,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_RATING_MODIFY",
+          "params": {
+            "amount": "1",
+            "beneficiary": "TARGET_CONTROLLER"
+          },
+          "optional": false
+        },
+        {
+          "primitive": "MARK_PROVIDE",
+          "params": {
+            "mark": "DESTINY",
+            "count": "1"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:II/influence-changes",
+          "RB:VI/marks"
+        ],
+        "textSha256": "3585653839eae9fa65eea859e5e82b9a96d27f87388813c0c8700436ae345613",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_book_of_gquan",
+      "title": "Book of G'Quan",
+      "kind": "ONGOING",
+      "window": "ANY",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [
+          "NARN"
+        ],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": true,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "STAT_MODIFY",
+          "params": {
+            "stat": "DIPLOMACY",
+            "amount": "2"
+          },
+          "optional": false
+        },
+        {
+          "primitive": "STAT_MODIFY",
+          "params": {
+            "stat": "LEADERSHIP",
+            "amount": "1"
+          },
+          "optional": false
+        },
+        {
+          "primitive": "MARK_PROVIDE",
+          "params": {
+            "mark": "DESTINY",
+            "count": "1"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards",
+          "RB:VI/marks"
+        ],
+        "textSha256": "9277312504dc93a0baa9b2580ec1f6e8939bf1b1174020c5b197cb0bbe5a19dd",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_triluminary",
+      "title": "Triluminary",
+      "kind": "ONGOING",
+      "window": "ANY",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [
+          "MINBARI"
+        ],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": true,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "STAT_MODIFY",
+          "params": {
+            "stat": "DIPLOMACY",
+            "amount": "2"
+          },
+          "optional": false
+        },
+        {
+          "primitive": "TENSION_CAP",
+          "params": {
+            "race": "MINBARI",
+            "toward": "HUMAN",
+            "value": "4"
+          },
+          "optional": false
+        },
+        {
+          "primitive": "MARK_PROVIDE",
+          "params": {
+            "mark": "DESTINY",
+            "count": "1"
+          },
+          "optional": false
+        },
+        {
+          "primitive": "MARK_PROVIDE",
+          "params": {
+            "mark": "VORLON",
+            "count": "1"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:II/tension",
+          "RB:VI/marks",
+          "RB:IV/enhancement-cards"
+        ],
+        "textSha256": "9379ecceaefacbe7751a94f68143b2e7876b270a0171c1399f4386e708e58e87",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_covert_allies",
+      "title": "Covert Allies",
+      "kind": "ONGOING",
+      "window": "ANY",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "STAT_MODIFY_DERIVED",
+          "params": {
+            "stat": "INTRIGUE",
+            "from": "DIPLOMACY",
+            "formula": "HALF_ROUND_UP",
+            "excludeSources": "[\"enh_power_posturing\"]"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards"
+        ],
+        "textSha256": "ec37ca9eed294bfd181871562e0c064fdfc42a5110963488871aff13b50f62cd",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_power_posturing",
+      "title": "Power Posturing",
+      "kind": "ONGOING",
+      "window": "ANY",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "STAT_MODIFY_DERIVED",
+          "params": {
+            "stat": "DIPLOMACY",
+            "from": "INTRIGUE",
+            "formula": "HALF_ROUND_UP",
+            "excludeSources": "[\"enh_covert_allies\"]"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards"
+        ],
+        "textSha256": "308961b0d89fb9026ffaef27ac7fc51262f4e0d6db475f59c40d056ae29bd4fd",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_psi_bodyguard",
+      "title": "Psi Bodyguard",
+      "kind": "ONGOING",
+      "window": "CONFLICT",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [
+        {
+          "type": "PSI_AT_LEAST",
+          "amount": 1,
+          "subject": null
+        }
+      ],
+      "operations": [
+        {
+          "primitive": "ABILITY_AS",
+          "params": {
+            "from": "PSI",
+            "formula": "HALF_ROUND_UP",
+            "as": "INTRIGUE",
+            "use": "OPPOSE",
+            "conflictType": "INTRIGUE",
+            "targetFilter": "ANY_OF_YOUR_CHARACTERS",
+            "optional": "true"
+          },
+          "optional": true
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards",
+          "RB:V/intrigue-conflicts"
+        ],
+        "textSha256": "ae061498f55280a32761b0fc2efaa59d8a1d0c2edca76f493d4a16a84b4c3061",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_latent_telepath",
+      "title": "Latent Telepath",
+      "kind": "ONGOING",
+      "window": "ANY",
+      "trigger": null,
+      "requirements": [
+        {
+          "type": "ROTATE_SPONSOR",
+          "amount": 1,
+          "markType": null,
+          "sponsor": "ANY"
+        }
+      ],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [],
+        "racesNot": [
+          "NARN"
+        ],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": true,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [
+        {
+          "type": "PSI_AT_MOST",
+          "amount": 0,
+          "subject": "PSI"
+        }
+      ],
+      "operations": [
+        {
+          "primitive": "SET_STAT",
+          "params": {
+            "stat": "PSI",
+            "value": "3"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards",
+          "RB:IV/characters",
+          "RB:II/psi"
+        ],
+        "textSha256": "9cec004cb0c1206d66674c93640d9330bd5ca465afd5e50c17e11444325a7372",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_working_relationship",
+      "title": "Working Relationship",
+      "kind": "ONGOING",
+      "window": "ANY",
+      "trigger": null,
+      "requirements": [
+        {
+          "type": "ROTATE_SPONSOR",
+          "amount": 1,
+          "markType": null,
+          "sponsor": "ANY"
+        }
+      ],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": true,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "COST_MODIFIER",
+          "params": {
+            "cost": "SPONSOR",
+            "amount": "-2",
+            "appliesToRace": "CHOSEN_AT_PLAY",
+            "appliesTo": "CHARACTER_SPONSORING"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards",
+          "RB:IV/sponsoring"
+        ],
+        "textSha256": "157b0ec1d679a340dc1e9da28444bc0efbf23484e406a4b63051db90bce94d2d",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_shunned",
+      "title": "Shunned",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "trigger": null,
+      "requirements": [
+        {
+          "type": "ROTATE_SPONSOR",
+          "amount": 1,
+          "markType": null,
+          "sponsor": "AMBASSADOR"
+        }
+      ],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "BABYLON5_VOTE",
+          "params": {
+            "onPass": "[{\"primitive\":\"INFLUENCE_GAIN\",\"params\":{\"amount\":\"1\"}},{\"primitive\":\"STAT_REDUCE\",\"params\":{\"stat\":\"DIPLOMACY\",\"from\":\"BABYLON5_INFLUENCE_RATING\",\"formula\":\"HALF_ROUND_UP\",\"floor\":\"1\"}}]",
+            "onFail": "[]"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:V/votes",
+          "RB:IV/enhancement-cards"
+        ],
+        "textSha256": "1f60350802a700b2e3beabae3195bc779ff14ab10d1bcdb314bd1984ea82619c",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_crystal_cities",
+      "title": "Crystal Cities",
+      "kind": "TRIGGERED",
+      "window": "ACTION",
+      "trigger": "ROTATE_CARD",
+      "requirements": [
+        {
+          "type": "APPLY_INFLUENCE_COST",
+          "amount": 0,
+          "markType": null,
+          "sponsor": null
+        }
+      ],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "LOCATION"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "CONVERT_INFLUENCE_TO_SUPPORT",
+          "params": {
+            "ratio": "3",
+            "supportPerInfluence": "1",
+            "conflictType": "DIPLOMACY",
+            "targetConflictFilter": "ANY",
+            "maxRecipients": "1"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards",
+          "RB:V/diplomacy-conflicts"
+        ],
+        "textSha256": "66527a5b594374cfaf0a30d26e2976d04d8e26c45b250833d94df96ef4b63989",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_fleet_support_base",
+      "title": "Fleet Support Base",
+      "kind": "TRIGGERED",
+      "window": "ACTION",
+      "trigger": "ROTATE_CARD",
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "LOCATION"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "HEAL",
+          "params": {
+            "amount": "4",
+            "distribute": "true",
+            "targetFilter": "{\"scope\":\"CARD\",\"controllerRelation\":\"SELF\",\"cardTypes\":[\"FLEET\"]}"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards",
+          "RB:III/fleets"
+        ],
+        "textSha256": "9e47627223d16eb826aa15c97eb494e5f5800331883f839b0eabeed5dc8a3448",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_luxuries_of_homeworld",
+      "title": "Luxuries of Homeworld",
+      "kind": "ONGOING",
+      "window": "ANY",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": true,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "GRANT_INNER_CIRCLE_TAG",
+          "params": {
+            "whileNeutralized": "HEAL_AS_INNER_CIRCLE",
+            "onUnneutralized": "DISCARD_SOURCE"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards",
+          "RB:IV/characters"
+        ],
+        "textSha256": "280689f1056fc3608b1986285e206e1a533d579032f58ffb06532ec9b55c6b9d",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_armed_resistance",
+      "title": "Armed Resistance",
+      "kind": "ONGOING",
+      "window": "ACTION",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "LOCATION"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": "WAS_PLAYED_BY_YOU_AND_CONQUERED",
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "UNREST_CHANGE",
+          "params": {
+            "amount": "1",
+            "target": "CURRENT_CONTROLLER"
+          },
+          "optional": false
+        },
+        {
+          "primitive": "GRANT_EXTRA_CONFLICT",
+          "params": {
+            "conflictType": "INTRIGUE",
+            "perTurn": "1"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards",
+          "RB:II/unrest",
+          "RB:V/intrigue-conflicts"
+        ],
+        "textSha256": "b23132b8550c3f0aaddd14eb2267770f7d6c9e8f67378c2c460ad0736eb7433f",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_assault_troops",
+      "title": "Assault Troops",
+      "kind": "ONGOING",
+      "window": "CONFLICT",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "PLAYER",
+        "controllerRelation": "ANY",
+        "cardTypes": [],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "CONVERT_INFLUENCE_TO_SUPPORT",
+          "params": {
+            "ratio": "1",
+            "supportPerInfluence": "2",
+            "conflictType": "MILITARY",
+            "targetConflictFilter": "TARGETING_LOCATION",
+            "maxRecipients": "1"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards",
+          "RB:V/military-conflicts"
+        ],
+        "textSha256": "1fd9aa4c771a4661a0f719a563be1c481507116113ff90216d50d08f18c76380",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_backroom_dealing",
+      "title": "Backroom Dealing",
+      "kind": "ONGOING",
+      "window": "VOTE",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": true,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "VOTE_ALTER",
+          "params": {
+            "fromVote": "ABSTAIN",
+            "toVote": "[\"YES\",\"NO\"]",
+            "excludedAmbassadors": "[\"VORLON\"]",
+            "cost": "{\"primitive\":\"APPLY_INFLUENCE\",\"amount\":\"ANY\"}",
+            "counter": "{\"anyPlayerMay\":true,\"applyInfluence\":\"AMOUNT_PLUS_1\",\"revertsTo\":\"ABSTAIN\"}"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:V/votes",
+          "RB:IV/enhancement-cards"
+        ],
+        "textSha256": "7e6bf3d66be45602d61936ef0b6618453e2ce46d23aab4d825e2f971dfa40b78",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_energy_mines",
+      "title": "Energy Mines",
+      "kind": "ONGOING",
+      "window": "COMBAT",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "FLEET"
+        ],
+        "races": [
+          "NARN"
+        ],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [
+          "ATTACKER",
+          "DEFENDER"
+        ],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "DEAL_PRE_COMBAT_DAMAGE",
+          "params": {
+            "amount": "1",
+            "targetFilter": "{\"scope\":\"CARD\",\"cardTypes\":[\"FLEET\"],\"relationToTarget\":[\"ATTACKER\",\"DEFENDER\"]}"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:III/fleets",
+          "RB:IV/enhancement-cards"
+        ],
+        "textSha256": "8d40f99af3ee9fac09c2d2ad09d135a323e5c246696e47bcdd8268d4be0a7067",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_exploitation",
+      "title": "Exploitation",
+      "kind": "ONGOING",
+      "window": "ANY",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "LOCATION"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": "ORIGINAL_SPONSOR_RACE_NOT_YOURS",
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "GRANT_SPONSORSHIP_BENEFITS",
+          "params": {
+            "to": "CONTROLLER"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards",
+          "RB:IV/locations"
+        ],
+        "textSha256": "b1bce9270fe2fd035a46ec90093cf73d7fe0de6462b8ab8ab9114deb063d412d",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_mass_drivers",
+      "title": "Mass Drivers",
+      "kind": "ONGOING",
+      "window": "CONFLICT",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "FLEET"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [
+        {
+          "type": "CONFLICT_TARGETS_LOCATION",
+          "amount": 0,
+          "subject": null
+        }
+      ],
+      "operations": [
+        {
+          "primitive": "STAT_MODIFY",
+          "params": {
+            "stat": "MILITARY",
+            "amount": "10"
+          },
+          "optional": false
+        },
+        {
+          "primitive": "TENSION_CHANGE_ALL_OTHERS",
+          "params": {
+            "toward": "CONTROLLER_OF_FLEET",
+            "amount": "1"
+          },
+          "optional": false
+        },
+        {
+          "primitive": "INFLUENCE_CHANGE",
+          "params": {
+            "scope": "BABYLON5",
+            "amount": "-1"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:II/tension",
+          "RB:I/influence",
+          "RB:IV/enhancement-cards",
+          "RB:V/military-conflicts"
+        ],
+        "textSha256": "c7ef62d6a3dc15a66eab31ddaae4f8df2675dc284f13ea3a42d9597fbc972d60",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_pulling_strings",
+      "title": "Pulling Strings",
+      "kind": "ONGOING",
+      "window": "ANY",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [
+        {
+          "type": "MARK_COUNT_AT_LEAST",
+          "amount": 1,
+          "subject": "DESTINY"
+        }
+      ],
+      "operations": [
+        {
+          "primitive": "DISCARD_SOURCE",
+          "params": {},
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:VI/marks",
+          "RB:IV/enhancement-cards"
+        ],
+        "textSha256": "bfd3d74bfb1fb3e7d1e390838d5350f44c7de9adfd73cddc8797b571c8e6c14f",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_pulling_strings",
+      "title": "Pulling Strings",
+      "kind": "TRIGGERED",
+      "window": "ACTION",
+      "trigger": "ROTATE_CARD",
+      "requirements": [
+        {
+          "type": "APPLY_INFLUENCE_COST",
+          "amount": 2,
+          "markType": null,
+          "sponsor": null
+        }
+      ],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "STAT_MODIFY",
+          "params": {
+            "stat": "DIPLOMACY",
+            "amount": "2"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "END_OF_TURN",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/enhancement-cards"
+        ],
+        "textSha256": "bfd3d74bfb1fb3e7d1e390838d5350f44c7de9adfd73cddc8797b571c8e6c14f",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_security_training",
+      "title": "Security Training",
+      "kind": "ONGOING",
+      "window": "CONFLICT",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": {
+          "scope": "CARD",
+          "controllerRelation": "ANY",
+          "cardTypes": [
+            "CHARACTER"
+          ],
+          "races": [],
+          "racesNot": [],
+          "status": [],
+          "traits": [],
+          "innerCircleOnly": false,
+          "supportingOnly": false,
+          "ambassadorOnly": false,
+          "notAmbassador": false,
+          "relationToTarget": [],
+          "condition": null,
+          "protectedCharacter": null
+        }
+      },
+      "conditions": [
+        {
+          "type": "CONFLICT_TYPE_IS",
+          "amount": 0,
+          "subject": "INTRIGUE"
+        },
+        {
+          "type": "TARGET_IS_READY_AND_NOT_NEUTRALIZED",
+          "amount": 0,
+          "subject": null
+        }
+      ],
+      "operations": [
+        {
+          "primitive": "REDIRECT_DAMAGE",
+          "params": {
+            "from": "PROTECTED_CHARACTER",
+            "to": "TARGET_CHARACTER"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:V/intrigue-conflicts",
+          "RB:IV/enhancement-cards"
+        ],
+        "textSha256": "c95c6abbd2182cfca3b140dd6322c98627bc24e3966ea9c4bcfd4de1e49692b1",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "enh_stealth_technology",
+      "title": "Stealth Technology",
+      "kind": "ONGOING",
+      "window": "COMBAT",
+      "trigger": null,
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "FLEET"
+        ],
+        "races": [
+          "MINBARI"
+        ],
+        "racesNot": [],
+        "status": [],
+        "traits": [],
+        "innerCircleOnly": false,
+        "supportingOnly": false,
+        "ambassadorOnly": false,
+        "notAmbassador": false,
+        "relationToTarget": [],
+        "condition": null,
+        "protectedCharacter": null
+      },
+      "conditions": [
+        {
+          "type": "MARK_COUNT_AT_LEAST",
+          "amount": 0,
+          "subject": "DOOM"
+        }
+      ],
+      "operations": [
+        {
+          "primitive": "HALVE_DAMAGE_TAKEN",
+          "params": {
+            "rounding": "UP"
+          },
+          "optional": false
+        }
+      ],
+      "duration": "WHILE_SOURCE_IN_PLAY",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:III/fleets",
+          "RB:VI/marks",
+          "RB:IV/enhancement-cards"
+        ],
+        "textSha256": "b152c113292e2aea1730d903cc2c3ac1c0f25a92862d2a26d795252fe87a861e",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+PASS premiere count=446
+PASS deluxe count=383
+PASS premiere order == corrected order
+PASS level title fixed
+PASS no 3+9 in premiere
+PASS group_interstellar_corporation text stripped
+PASS group_observers text stripped
+PASS observers traits=[Multiple]
+PASS interstellar traits=[Multiple]
+PASS traits=86
+PASS emptyTexts=8
+PASS zero nulls
+PASS cost keys=230
+PASS rogue cost omitted
+PASS deluxe text all match corrected twin
+PASS deluxe traits match premiere twin
+PASS warleaders text == corrected pool
+PASS sidecar annotations=110
+PASS sidecar variants=154
+PASS sidecar all status unverified
+PASS census no 3+9
+PASS census title Level the Playing Field
+PASS effect pins total=135
+PASS effect pins non-empty
+PASS all deliverables BOM-less
+
+PROBE B PASSED: all checks green

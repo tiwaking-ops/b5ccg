@@ -1,0 +1,20 @@
+TITLE: Catherine Sakai
+TYPE_LINE: Neutral Character
+BADGES: top-left-ramp,two-glyph,01 ; bottom-right,orange,5
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Rotate Catherine Sakai and apply 5 influence.
+Go through your deck until
+you find the first location.
+Put the location in your hand
+and shuffle your deck.
+
+FLAVOUR_TEXT:
+Catherine Sakai attended the EarthForce Academy.
+A skilled pilot, she now surveys planets
+in her small craft, the Skydancer.
+She is the fiancee of Jeffrey Sinclair.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

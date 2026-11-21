@@ -1,0 +1,17 @@
+TITLE: Lady Morella
+TYPE_LINE: Centauri Character
+BADGES: top-left-ramp-upper,two-glyph,05 ; top-left-ramp-lower,two-glyph,02 ; bottom-right,orange,8
+IDENTITY-UNRESOLVED: ramps/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Seeress.
+
+FLAVOUR_TEXT:
+Lady Morella is the wife of Emperor Turhan.
+She is also a prophetess, able to see into the future.
+Londo may request her assistance to confirm
+if the visions of his destiny are true,
+and if he can do anything to avoid those events.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.
