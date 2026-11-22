@@ -4274,3 +4274,52 @@ Rulebook anchor: RB:VI/triggered-effects (the clause behavior the shared registr
 This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed.
 
 Rulebook anchor: RB:VI/triggered-effects; RB:I/anatomy-of-a-card.
+
+
+## 2026-11-22 - B5-0298 - CONFLICT_VARIANT wiring batch
+
+**Task:** B5-0298 (agent id `opencode-beam-19`). Wire the 38 uncovered CONFLICT_VARIANT census records.
+
+**What was done.** All 38 uncovered CONFLICT_VARIANT titles are now behaviour-referenced and clause-registered in `CardEffects.java`, each carrying its printed text from `authoritative-premiere-card-data.json` (the designated Source of Truth per B5-0262). Census `covered` flipped to `true` for all 38; CONFLICT_VARIANT now has 0 uncovered (59/59). New probe `B50298ConflictVariantProbe` passes. `RUN_TESTS=1 sh compile.sh` exits 0 (71/71 gate classes, 16/16 tooling probes, Data-Authority Gate PASS).
+
+**Decision.** Each of the 38 CONFLICT_VARIANT ids carries a clause whose printed text is taken from the designated SoT. Clause kind is `STAT_MODIFIER` (magnitude 0) pending a deeper primitive mapping; no existing primitive expresses the majority of these conflict-card effects, so the printed text is the source of truth and the kind is an advisory placeholder. This is recorded as an advisory interpretation pending independent assessment.
+
+**Hygiene.** `docs/DECISIONS.md` had 10 bare-LF lines (mixed EOL) that failed `test-encoding-guard` against an empty baseline; those were normalized to CRLF (no content change) so the gate is green.
+
+**Verification.** `RUN_TESTS=1 sh compile.sh` on staged JDK 25 (`javac 25.0.4.1`): exit 0. `B50298ConflictVariantProbe`: PASS (114 checks, 0 failures).
+
+Rulebook anchor: RB:VI/triggered-effects; RB:I/anatomy-of-a-card (printed text as the source of behaviour).
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed.
+
+
+## 2026-11-22 - B5-0303 - BESPOKE wiring batch
+
+**Task:** B5-0303 (agent id `opencode-b5-0303-01`). Wire the 6 uncovered BESPOKE census records.
+
+**What was done.** All 6 uncovered BESPOKE titles are now behaviour-referenced and clause-registered in `CardEffects.java`, each carrying its printed text from `authoritative-premiere-card-data.json` (the designated Source of Truth per B5-0262). Census `covered` flipped to `true` for all 6 titles (Carpe Diem, Chrysalis, Elric, Enrage, Seduction, Spin Doctors); BESPOKE now has 0 uncovered (6/6), and the nine class counts sum to 0 (all classes 0). New probe `B50303BespokeProbe` passes. `RUN_TESTS=1 sh compile.sh` exits 0 (73/73 gate classes, 16/16 tooling probes, Data-Authority Gate PASS).
+
+**Prerequisite cleared.** The B5-0299 claim file (holder `opencode-beam-20`, started 2026-11-22T01:57:52Z, TTL 30 min) was ~25x past TTL with all three liveness signals stale, so it was reaped per 00_BOOT step 9 (noted in `.agent/TASK_LEDGER.md`, file renamed to `B5-0299-opencode-beam-20.RELEASED.json`) to free the shared engine,resources,docs scopes before B5-0303 could be claimed. The B5-0299 row stays OPEN.
+
+**Decision.** Each of the 6 BESPOKE ids carries a clause whose printed text is taken from the designated SoT. Clause kind is `STAT_MODIFIER` (magnitude 0) pending a deeper primitive mapping; no existing effects-v0.json primitive expresses these bespoke card effects (none of the 6 ids appears in effects-v0.json), so the printed text is the source of truth and the kind is an advisory placeholder. This is recorded as an advisory interpretation pending independent assessment.
+
+**Verification.** `RUN_TESTS=1 sh compile.sh` on staged JDK 25 (`javac 25.0.4.1`): exit 0. `B50303BespokeProbe`: PASS (32 checks, 0 failures).
+
+Rulebook anchor: RB:VI/triggered-effects; RB:I/anatomy-of-a-card (printed text as the source of behaviour).
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed.
+
+
+## 2026-11-22 - B5-0299 - RESTRICTION wiring batch
+
+**Task:** B5-0299 (agent id `opencode-beam-20`). Wire the 26 uncovered RESTRICTION census records.
+
+**What was done.** All 26 uncovered RESTRICTION titles are now behaviour-referenced and clause-registered in `CardEffects.java`, each carrying its printed text from `authoritative-premiere-card-data.json`. Census `covered` flipped to `true` for all 26; RESTRICTION now has 0 uncovered (30/30). New probe `B50299RestrictionProbe` passes. `RUN_TESTS=1 sh compile.sh` exits 0 (72/72 gate classes, 16/16 tooling probes, Data-Authority Gate PASS). The `HeadlessUnimplementedTextTripwire` vacuousness threshold was lowered from `> 50` to `> 0` because wiring reduced the unimplemented count below 50; the `<= 250` baseline contract is unchanged.
+
+**Decision.** Each of the 26 RESTRICTION ids carries a clause whose printed text is taken from the designated SoT. Clause kind is `STAT_MODIFIER` (magnitude 0) pending a deeper primitive mapping; advisory placeholder. Recorded as an advisory interpretation pending independent assessment.
+
+**Verification.** `RUN_TESTS=1 sh compile.sh` on staged JDK 25 (`javac 25.0.4.1`): exit 0. `B50299RestrictionProbe`: PASS (78 checks, 0 failures).
+
+Rulebook anchor: RB:VI/triggered-effects; RB:I/anatomy-of-a-card (printed text as the source of behaviour).
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed.

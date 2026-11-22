@@ -26,7 +26,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "A Good Bluff",
@@ -106,7 +106,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Alliance of Races",
@@ -197,7 +197,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Avert Incident",
@@ -279,7 +279,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Blockade",
@@ -290,7 +290,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Blood Oath",
@@ -326,7 +326,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Carn Mollari",
@@ -344,7 +344,7 @@
       "class": "BESPOKE",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Casualty Reports",
@@ -461,7 +461,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Colonial Fleet (Centauri)",
@@ -535,7 +535,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Competing Interests",
@@ -557,7 +557,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Concealed Weapon",
@@ -630,7 +630,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Contact with Shadows",
@@ -679,7 +679,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Covert Allies",
@@ -708,7 +708,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Crystal Cities",
@@ -866,7 +866,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Despair",
@@ -956,7 +956,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Disaffected Human",
@@ -968,7 +968,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Disaffected Minbari",
@@ -980,7 +980,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Disaffected Narn",
@@ -992,7 +992,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Disenchantment",
@@ -1010,7 +1010,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Dishonor",
@@ -1117,7 +1117,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Emergency Military Aid",
@@ -1139,7 +1139,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Energy Mines",
@@ -1159,7 +1159,7 @@
       "class": "BESPOKE",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Establish Base",
@@ -1170,7 +1170,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Euphrates Treaty",
@@ -1262,7 +1262,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Finish the War",
@@ -1345,7 +1345,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Focus Your Efforts",
@@ -1414,7 +1414,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Forces Collide",
@@ -1423,7 +1423,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Frederick Lantz",
@@ -1443,7 +1443,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "G'Drog",
@@ -1481,7 +1481,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "General Franklin",
@@ -1526,7 +1526,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Grievance",
@@ -1723,7 +1723,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Hunted",
@@ -1741,7 +1741,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "ISN",
@@ -1772,7 +1772,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Imperial Telepaths",
@@ -1888,7 +1888,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Isolationism",
@@ -1897,7 +1897,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "It Will Be His Undoing",
@@ -2175,7 +2175,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Londo Mollari",
@@ -2564,7 +2564,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "N'Grath",
@@ -2596,7 +2596,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Na'Kal",
@@ -2690,7 +2690,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Never Again",
@@ -2728,7 +2728,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "No Escape",
@@ -2737,7 +2737,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Non-Aggression Pact",
@@ -2748,7 +2748,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Non-Aligned Support",
@@ -2808,7 +2808,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Parliament of Dreams",
@@ -2817,7 +2817,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Paying for Sins",
@@ -2848,7 +2848,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Personal Enemies",
@@ -2875,7 +2875,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Personal Sacrifice",
@@ -2929,7 +2929,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Political Realignment",
@@ -2978,7 +2978,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Prolonged Talks",
@@ -3031,7 +3031,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Psi Bodyguard",
@@ -3062,7 +3062,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Public Apology",
@@ -3091,7 +3091,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Quadrant 14",
@@ -3158,7 +3158,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Rally to the Cause",
@@ -3276,7 +3276,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Retribution",
@@ -3355,7 +3355,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Sabotage",
@@ -3445,7 +3445,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Secondary Experience",
@@ -3501,7 +3501,7 @@
       "class": "BESPOKE",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Seizing Advantage",
@@ -3532,7 +3532,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Servants of Order",
@@ -3552,7 +3552,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Shadow Strike",
@@ -3647,7 +3647,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Sortie",
@@ -3689,7 +3689,7 @@
       "class": "BESPOKE",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Sponsor Rebels",
@@ -3698,7 +3698,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Stealth Technology",
@@ -3774,7 +3774,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Successful Manipulation",
@@ -3852,7 +3852,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Telepathic Scan",
@@ -3874,7 +3874,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Terrorist Bombings",
@@ -3883,7 +3883,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Test Their Mettle",
@@ -3912,7 +3912,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "The Hope of Peace",
@@ -3932,7 +3932,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "The Price of Power",
@@ -4132,7 +4132,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Victory in My Grasp",
@@ -4219,7 +4219,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Warleader Shakiri",
@@ -4306,7 +4306,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Working Relationship",

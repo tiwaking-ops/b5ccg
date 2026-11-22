@@ -220,6 +220,9 @@ b5ccg.engine.B50221OneShotBatchProbe
 b5ccg.engine.B50295OneShotProbe
 b5ccg.engine.B50296TriggeredProbe
 b5ccg.engine.B50297StatModifierProbe
+b5ccg.engine.B50298ConflictVariantProbe
+b5ccg.engine.B50299RestrictionProbe
+b5ccg.engine.B50303BespokeProbe
 b5ccg.engine.B50222RestrictionBatchProbe
 b5ccg.engine.B50223StatModifierBatchProbe
 b5ccg.engine.B50224TriggeredBatchProbe

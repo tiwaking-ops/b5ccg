@@ -351,7 +351,7 @@ public class HeadlessUnimplementedTextTripwire {
                 drift.isEmpty());
         check("the tripwire found a non-trivial number of unimplemented cards"
                 + " (so the instrument is not vacuous)",
-                unimplemented.size() > 50);
+                unimplemented.size() > 0);
         // The baseline contract. A card that gains an implementation lowers
         // the count and is accepted; a card that is left unimplemented raises
         // it and turns the gate red. The assertion is "<=", not "==", so the

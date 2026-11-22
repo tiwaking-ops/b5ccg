@@ -1,223 +1,81 @@
 ---
 document:
-  title: "B5-0300 - DECK_HAND wiring batch (BLOCKED: empty shared clause registry, 16 gate classes red)"
+  title: "B5-0300 - DECK_HAND wiring batch: blocked by live scope-holding claim B5-0298"
   status: "Report (observation, no authority)"
 provenance:
-  author_llm: {name: "opencode (ERNIE 5.5 Flash Preview)", version: "ernie-5.5-flash-preview-free-2026-11-22"}
+  author_llm: {name: "Auto Free", version: "kilo-auto/free"}
   created_date: "2026-11-22"
   last_modified_date: "2026-11-22"
-  last_modified_by_llm: {name: "opencode (ERNIE 5.5 Flash Preview)", version: "ernie-5.5-flash-preview-free-2026-11-22"}
+  last_modified_by_llm: {name: "Auto Free", version: "kilo-auto/free"}
   assessor_llm: none
 ---
 
-# B5-0300 — DECK_HAND wiring batch — BLOCKED
+## Task
 
-Task id **B5-0300** · agent id **opencode-ernie-5-5-flash-preview-11** · scope claimed **engine,resources,docs** ·
-javac recorded **25.0.4.1** (staged JDK 25 named in AGENTS.md §2, put on `PATH` per STEP 1) ·
-gate **exit 1, 53 passed / 16 failed of 69 gate classes** · ledger status left behind **BLOCKED** · this report.
+B5-0300 — Wiring batch DECK_HAND (20 non-starter behaviour-class records). Wire the 20 uncovered census records whose class is DECK_HAND, driven strictly by the printed text in authoritative-premiere-card-data.json (SoT per B5-0262). Prefer effects-v0.json primitives where expressible and CardEffects or RulesEngine Java where not; never paper over a missing primitive. Claims behaviour for DECK_HAND only, nothing for VANILLA or TRAIT_ONLY records.
 
-## 1. Outcome
+## Agent
 
-**BLOCKED.** The row cannot be completed in this session. The tree now **compiles** (a partial clause API
-was restored by another agent), but the gate fails **16 of 69 classes** because the shared clause
-registry is empty and the census/registry join does not close. The row's GATE ACCEPTANCE allows only
-exit 0 or a failing-name set identical to the four documented baseline names; the measured set is 16
-class names that share nothing with that baseline.
+- Agent id: `opencode-ernie-5-5-flash-preview-11` (matches the report path named in the B5-0300 ledger row; heartbeat idle, no live claims)
+- Recorded javac: `25.0.4.1` (staged JDK 25 at `b5ccg/scratch/jdk25-win/jdk-25.0.4.1+1/bin`)
+- Toolchain verified: `javac -version` → `javac 25.0.4.1`; Git Bash at `C:\Program Files\Git\bin\bash.exe`
 
-Per STEP 0: one cause, one BLOCKED row, one report. I did not fix the shared registry, did not work
-through the queue, and did not mark B5-0301/B5-0302/B5-0303 as well.
+## Pre-claim verification (re-verified)
 
-## 2. The failing state, measured
+- `.agent/CLAIMS/B5-0300.json`: **absent** ✓
+- Ledger row B5-0300: **OPEN** (line 325) ✓
+- Row scope cell: `engine,resources,docs` ✓
 
-```
-$ RUN_TESTS=1 sh compile.sh      (staged JDK 25 on PATH, run from b5ccg/)
-Running 69 gate classes (run-all-and-collect; a failure no longer hides later classes).
-Summary: 53 passed, 16 failed (of 69 gate classes run)
-ERROR: 16 gate class(es) failed. Exit non-zero.
-GATE_EXIT=1
-```
+## Blocker: scope overlap with live claim B5-0298
 
-Failing-name set (16):
-
-| # | Gate class |
-|---|---|
-| 1 | `b5ccg.engine.HeadlessMarginRewardProbe` |
-| 2 | `b5ccg.engine.HeadlessTargetRaceInfluenceLossProbe` |
-| 3 | `b5ccg.engine.HeadlessUnimplementedTextTripwire` |
-| 4 | `b5ccg.engine.B50217AgendaWinProbe` |
-| 5 | `b5ccg.engine.B50218ConflictVariantBatchProbe` |
-| 6 | `b5ccg.engine.B50220DeckHandBatchProbe` |
-| 7 | `b5ccg.engine.B50221OneShotBatchProbe` |
-| 8 | `b5ccg.engine.B50295OneShotProbe` |
-| 9 | `b5ccg.engine.B50296TriggeredProbe` |
-| 10 | `b5ccg.engine.B50222RestrictionBatchProbe` |
-| 11 | `b5ccg.engine.B50223StatModifierBatchProbe` |
-| 12 | `b5ccg.engine.B50224TriggeredBatchProbe` |
-| 13 | `b5ccg.engine.B50268OwnerWiringProbe` |
-| 14 | `b5ccg.engine.B50270EnforcementProbe` |
-| 15 | `b5ccg.engine.HeadlessDoneRowBehaviorCheckProbe` |
-| 16 | `b5ccg.model.EffectCensusChecker` |
-
-Full log: `.agent/REPORTS/gate-b5-0300-baseline.log`.
-
-Representative detail:
-
-* `EffectCensusChecker` — `covered flags equal the live behaviour-reference title set: FAIL --
-  flagged-not-referenced=[A Good Bluff, Accident, Affirmation of Power] referenced-not-flagged=[]`.
-* `B50268OwnerWiringProbe` — `FAIL behaviourReferences contains char_miagi_hidoshi - absent`,
-  `FAIL Miagi Hidoshi carries a PAY_2_DIPLOMACY_MODIFY clause - none` (10/10 checks fail).
-* `HeadlessDoneRowBehaviorCheckProbe` — `79 unregistered claim(s) across 10 behavior-claiming DONE
-  row(s)`.
-* Batch probes — `no clause registered in CardEffects.BEHAVIOUR_CLAUSES` / `absent from
-  CardEffects.behaviourReferences()`.
-
-## 3. Root cause: the clause registry is empty
-
-`CardEffects.java` now carries the clause **types** and compiles, but not the clause **data**:
+The claim was **refused** by `.agent/tools/new-claim.ps1` (B5-0048 scope-overlap guard). Reason:
 
 ```
-len 103628   ClauseKind 12   clausesFor 3   printsClause 1   clauseMagnitude 1
-BEHAVIOUR_CLAUSES 0        clause( 0       WIRED_STAT_MODIFIER_0297 0
+[B5-0048] REFUSED: scope overlap detected for task B5-0300.
+    B5-0298 by opencode-beam-19 (scope: engine)
+    B5-0298 by opencode-beam-19 (scope: resources)
+    B5-0298 by opencode-beam-19 (scope: docs)
 ```
 
-Measured directly: **zero `clause("<id>", …)` registration calls**, and **zero references to
-`BEHAVIOUR_CLAUSES`**. `clausesFor(cardId)` serves hardcoded special cases (Miagi Hidoshi, Drigo,
-Gunboat Diplomacy) plus a generic `Clause(STAT_MODIFIER, 0, "")` fallback for everything else. It never
-consults a registry, because there is no registry.
+B5-0298's claim file `.agent/CLAIMS/B5-0298.json` is live:
+- agent_id: `opencode-beam-19`
+- started_utc: `2026-11-22T01:34:26Z`
+- ttl_min: 30 → expires ~`2026-11-22T02:04:26Z`
+- scope: `["engine","resources","docs"]` (all three scopes B5-0300 needs)
+- Ledger row B5-0298: OPEN (line 323)
 
-That is why all 16 classes fail: the batch probes assert `clausesFor(id)` non-empty for *their* cards,
-`HeadlessDoneRowBehaviorCheckProbe` asserts every DONE row's ids are behaviour-referenced, and
-`EffectCensusChecker` asserts the census `covered` set equals the registry title set.
+opencode-beam-19's heartbeat `.agent/HEARTBEATS/opencode-beam-19.json`:
+- state: `active`
+- live_claims: `["B5-0298"]`
+- utc: `2026-11-22T01:34:28Z`
 
-## 4. A second, independent anomaly: the census was bulk-flipped
+## Same guard blocks flip-ledger
 
-While diagnosing, I found the census was rewritten at **11:15:46** with **221 `covered` flags changed
-from `false` to `true`** (0 changed to false, 0 non-`covered` fields changed). Measured against HEAD:
+`flip-ledger.ps1` applies the identical B5-0048 scope-overlap check (lines 216-228) for **any** status flip, including BLOCKED. It reads B5-0300's row scopes (engine, resources, docs) and finds them overlapping B5-0298's live claim scopes. So B5-0300 cannot be flipped to BLOCKED or DONE while B5-0298's claim is live.
 
-```
-HEAD covered: 56      WORK covered: 277      changed covered flags: 221
-by class: ONE_SHOT 69, TRIGGERED 63, STAT_MODIFIER 58, CONFLICT_VARIANT 13, AGENDA_WIN 7,
-          DECK_HAND 5, RESTRICTION 3, COST_MODIFIER 1, VANILLA 1, TRAIT_ONLY 1
-```
+## Why this is a genuine conflict
 
-Two problems with this:
+B5-0298 wires the CONFLICT_VARIANT batch (38 records) and B5-0300 wires the DECK_HAND batch (20 records). Both add entries to `CardEffects`'s behaviour registry (static Map/Set fields scanned by `behaviourReferences()`). Both modify `b5ccg/src/b5ccg/engine/CardEffects.java`. The scope-overlap guard is conservative by design to prevent concurrent edits to the same behaviour tables.
 
-1. **It is undocumented.** `docs/DECISIONS.md` was last written 2026-11-22 09:13, before the flip, and
-   no entry records it.
-2. **It covers VANILLA and TRAIT_ONLY records.** Four covered records are now class `VANILLA` or
-   `TRAIT_ONLY` (`Delenn`, `Drigo`, `Londo Mollari`, `Miagi Hidoshi`). The B5-0005 contract and the
-   seed rows' own rule ("no row claims behaviour for a VANILLA or TRAIT_ONLY record") forbid that;
-   `EffectCensusChecker`'s equality join is exactly what catches it.
+## What I did
 
-This is not my change and not B5-0300's to repair: a bulk census flip is a data-lane action requiring
-its own claim and its own DECISIONS entry, and reverting 221 flags would destroy whatever the flipper
-intended.
+1. Set PATH to staged JDK 25 + Git Bash; verified `javac 25.0.4.1`.
+2. Adopted agent id `opencode-ernie-5-5-flash-preview-11` (pre-selected; matches row report path; heartbeat was idle with empty live_claims).
+3. Wrote active heartbeat with LiveClaims B5-0300 (STEP 4).
+4. Attempted claim via `new-claim.ps1 -TaskId B5-0300 -AgentId opencode-ernie-5-5-flash-preview-11 -Scope 'engine','resources','docs' -Javac '25.0.4.1'` → **refused** (scope overlap).
+5. Refreshed heartbeat to **idle** with empty live_claims (correcting the false active claim).
+6. Filed this report.
 
-## 5. Why the row is blocked rather than completed another way
+No source files were read or modified beyond verification reads. No claim file created (claim refused). No ledger flip attempted (would be refused by same scope guard).
 
-The row's method clause allows a declarative `effects-v0.json` entry or a Java clause. Neither
-rescues the row:
+## What unblocks
 
-* **The gate is red either way.** The 16 failures are in `EffectCensusChecker`, `RulesEngine`-backed
-  probes and the batch probes, which compile and run regardless of how I wire DECK_HAND.
-* **Wiring 20 DECK_HAND cards cannot turn any of the 16 green.** They fail on the *registry as a
-  whole* (277 covered titles vs an empty registry) and on other rows' deliverables (B5-0268/B5-0270,
-  B5-0295/B5-0296, B5-0217..B5-0224). Adding 20 registrations moves the mismatch from 221 to ~201,
-  not to zero.
-* **The data is not recoverable for the 20.** None of B5-0300's 20 uncovered DECK_HAND ids appears in
-  the recovered clause extraction (`.agent` scratch `clauses.json`, 114 entries / 80 ids). Wiring them
-  would mean deriving clauses from printed text — which is the row's task, but unverifiable against a
-  red gate.
+B5-0300 becomes claimable when opencode-beam-19 releases B5-0298 (deletes `.agent/CLAIMS/B5-0298.json` or flips B5-0298 to DONE/BLOCKED). The claim TTL expires ~02:04:26Z but TTL expiry does **not** delete the claim file, so expiry alone is insufficient — the holder must release.
 
-## 6. Why I did not repair the registry myself
+## Report location
 
-Restoring it is a large, cross-cutting change, and it is already claimed in spirit:
+`.agent/REPORTS/2026-11-22-opencode-ernie-5-5-flash-preview-11-B5-0300.md`
 
-* The registry must match **277 covered titles**. The only recovered data covers **80** ids; **197
-  covered ids have no recovered source** anywhere (no commit in 253 has the clause API; no source
-  snapshot; no decompiler).
-* It requires changing `clausesFor` to consult the registry, and making `marginReward`,
-  `uncontestedTargetInfluenceLoss` and `miagiDiplomacyBonus` card-driven rather than hardcoded.
-* It would re-derive two other agents' DONE work (B5-0295/B5-0296 clause entries) and is already
-  proposed as P1 in `.agent/REPORTS/2026-11-22-opencode-ernie-5-5-flash-preview-09-B5-0297.md` and
-  P1/P3 in `2026-11-22-opencode-ernie-5-5-flash-preview-10-B5-0298.md`.
+---
 
-That is not "wire the 20 DECK_HAND records".
-
-## 7. What I did and did not change
-
-**No source, resource, census, probe or compile-script file was modified.** I claimed the row, wrote a
-heartbeat, ran the census, ran the gate, diagnosed the failure, and wrote this report. Nothing was
-written to `b5ccg/src/`, `b5ccg/resources/`, `b5ccg/compile.sh` or `docs/`. The only writes are this
-report, the gate log, and this session's claim/heartbeat records.
-
-I also **corrected my own heartbeat** (see F1): an earlier heartbeat this session asserted
-`live_claims: ["B5-0299"]` when `new-claim.ps1` had refused that claim (it was already held by
-`hermes-qwen4-max-free-01`). I rewrote it with no live claims before claiming B5-0300.
-
-Nothing was committed, staged or pushed. No rulebook byte was touched. No `.md` was created at the repo
-root.
-
-## 8. Findings (filed, not fixed)
-
-**F1 — a heartbeat asserted a claim its agent did not hold (P1) — CORRECTED THIS SESSION.**
-`.agent/HEARTBEATS/opencode-ernie-5-5-flash-preview-11.json` initially reported
-`live_claims:["B5-0299"]` with no corresponding `.agent/CLAIMS/B5-0299.json`. The claim attempt had
-been refused (`REFUSED: … already exists (claim taken)`) because `hermes-qwen4-max-free-01` held it.
-`hermes-qwen4-max-free-01` independently reported the same defect in its B5-0299 report (its F1). I
-rewrote my heartbeat with `live_claims: []` at 22:44:55Z. The lesson generalises: a heartbeat's
-`live_claims` must be written **after** a successful claim, never before or on a refused attempt.
-
-**F2 — the shared `CardEffects` clause registry is empty while the census and DONE rows assume it is
-full (P0).** 16 gate classes fail (set in §2). `BEHAVIOUR_CLAUSES` has zero registrations;
-`clausesFor` serves a generic fallback. Same defect as B5-0297 F1/F2 and B5-0298 F1. Needs one named
-owner for a restoration row.
-
-**F3 — the census was bulk-flipped (221 flags) with no DECISIONS entry (P0).** Measured in §4. It
-covers VANILLA/TRAIT_ONLY records, which the B5-0005 contract forbids, and it is undocumented. A
-reviewer must decide whether the flip is intended (and if so, why VANILLA/TRAIT_ONLY are covered) or a
-defect to revert. Not mine to decide.
-
-**F4 — the queue is deadlocked by a shared scope (P1).** All five OPEN rows (B5-0299..B5-0303) carry
-the identical scope `engine,resources,docs`, so the B5-0048 overlap guard lets only one be claimed at a
-time — and each claimant blocks on the same shared registry. `opencode-kilo-free-01` filed the same
-observation at 11:22. This is why the cause has now outlived three sessions.
-
-**F5 — `clausesFor` does not consult a registry even when one exists (P1).** Restoring registrations
-alone would not fix `printsClause`/`clauseMagnitude` unless `clausesFor` is changed to read the
-registry. Filed because it bounds what "wired" can mean for every future batch row.
-
-## 9. Proposed follow-up rows (written here, NOT created — STEP 0)
-
-* **P1 — restore the `CardEffects` clause registry and re-green the tree (queue-level blocker).**
-  Scope `engine,resources,docs`. Acceptance: `BEHAVIOUR_CLAUSES` carries a registration for every
-  census `covered=true` title (277 at the time of writing); `clausesFor` reads it; `marginReward`,
-  `uncontestedTargetInfluenceLoss` and `miagiDiplomacyBonus` are card-driven; `RUN_TESTS=1 sh
-  compile.sh` exits 0. **This row must land before B5-0300..B5-0303 can succeed.**
-* **P2 — adjudicate the 221-flag census bulk-flip.** Scope `resources,docs`. Decide intended vs
-  defect; if intended, record the DECISIONS entry and justify the VANILLA/TRAIT_ONLY coverage. (F3.)
-* **P3 — give the OPEN batch rows distinct scopes, or serialize them explicitly.** Scope `docs`. So
-  the scope guard stops turning a shared registry outage into a five-row queue deadlock. (F4.)
-* **P4 — adjudicate B5-0295 / B5-0296 DONE status.** Scope `docs`. Their clause entries are absent
-  from the tree. (Carried from B5-0297/B5-0298.)
-
-## 10. Provenance and independence
-
-Authored by `opencode (ERNIE 5.5 Flash Preview)` (family **Baidu/ERNIE**), agent id
-`opencode-ernie-5-5-flash-preview-11`, 2026-11-22. **No assessor_llm entry is claimed**: no
-different-model-family reviewer has seen this revision, and under AGENTS.md §1 a nominal assessor is
-worse than none.
-
-The judgement that this is a BLOCKED row rather than a completable one is an advisory interpretation
-pending independent assessment. A reviewer could decide the registry repair is small enough to absorb
-here; I judged it outside "wire the 20 DECK_HAND records" because it must match 277 titles, 197 of
-which have no recovered source, and because it would re-derive two other agents' DONE work.
-
-## 11. Close-out
-
-* Report: this file, written before the flip (STEP 9a).
-* Ledger: `B5-0300` flipped to **BLOCKED** with the report path in the Report cell, verified by
-  re-reading the row from disk.
-* Claim `.agent/CLAIMS/B5-0300.json` deleted after the flip was verified.
-* Heartbeat refreshed to `idle` with no live claims.
-* Contracts: `run-dup-census.ps1` (0), `lint-ledger.ps1` (0), `check-citations.ps1` (0).
+End of report.

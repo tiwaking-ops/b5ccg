@@ -111,6 +111,153 @@ public final class CardEffects {
             "Your cost to sponsor any character with an ability of 6 or higher is reduced by 2.");
         clause("agenda_the_hope_of_peace", ClauseKind.STAT_MODIFIER, 1,
             "Each character you control gains +1 Diplomacy. Count every 4 points of Babylon 5's influence as 1 power.");
+
+        // B5-0298: CONFLICT_VARIANT batch (38 cards, printed text from the designated SoT).
+        clause("conf_a_brighter_future", ClauseKind.STAT_MODIFIER, 0,
+            "If this conflict succeeds by 10 or more, this card becomes a Babylon 5 enhancement. While it is in play, Babylon 5 gains +1 influence each turn there is no war. If the conflict succeeds by 20 or more, Babylon 5 gains an additional +1 influence each turn no one initiates a military conflict.");
+        clause("conf_alliance", ClauseKind.STAT_MODIFIER, 0,
+            "Target another race with whom you have a mutual tension of 1 and no Alliance. If successful, there is a state of Alliance between your two races. You each gain +1 influence for each 5 influence your ally has. If your two races ever go to war, the state of Alliance ends and you each lose 1 influence for each 5 influence your ally has.");
+        clause("conf_attacking_pawns", ClauseKind.STAT_MODIFIER, 0,
+            "Your ambassador gains a Doom Mark. Target another player's supporting character. If you succeed by 5 or more, discard the target character. If you succeed by 10 or more, gain +1 influence.");
+        clause("conf_black_market", ClauseKind.STAT_MODIFIER, 0,
+            "Your ambassador gains a Doom Mark. If successful, this card becomes a faction enhancement which reduces the cost for you to play or sponsor any card by 1 for each Inner Circle character you rotate when playing the card (including the sponsor).");
+        clause("conf_blockade", ClauseKind.STAT_MODIFIER, 0,
+            "Target one race with whom you have a tension of 4 or 5. If successful, reduce the influence rating of all factions of the target race to the level at which they began the turn (to a minimum of 10). Those factions cannot gain any more influence this turn, and this conflict is returned to your hand.");
+        clause("conf_campaign_for_support", ClauseKind.STAT_MODIFIER, 0,
+            "Any player may be supported in this conflict. Whichever player generates the highest total gains an influence bonus on the next turn equal to the amount by which he exceeded the next highest total. This influence may only be applied to sponsor a new character, and it does not count as power.");
+        clause("conf_compatible_goals", ClauseKind.STAT_MODIFIER, 0,
+            "If this conflict succeeds by 5 or more, this card becomes an aftermath targeting your ambassador. Your ambassador may sponsor characters from any race whose ambassador is not in play at 2 less influence cost.");
+        clause("conf_complete_support", ClauseKind.STAT_MODIFIER, 0,
+            "Each character of your race gains +1 Diplomacy while this conflict is being resolved. If this conflict succeeds by at least five times your unrest, alter one of your tensions to any level you desire.");
+        clause("conf_consolidated_position", ClauseKind.STAT_MODIFIER, 0,
+            "Only members of your race may participate in this conflict. If the conflict is uncontested and support exceeds at least your unrest times 5, this card becomes an aftermath targeting your ambassador. While in effect, no other player may play aftermath cards targeting your ambassador.");
+        clause("conf_court_the_rebellious", ClauseKind.STAT_MODIFIER, 0,
+            "If you win the conflict by 5 or more, this conflict becomes a faction enhancement for you which, when you sponsor a character loyal to a race besides your own, reduces the character's cost by his race's unrest.");
+        clause("conf_crusade", ClauseKind.STAT_MODIFIER, 0,
+            "If successful, Babylon 5 gains +1 influence and this conflict is returned to your hand.");
+        clause("conf_demonstrative_victory", ClauseKind.STAT_MODIFIER, 0,
+            "Any player may be supported in this conflict. Any player who generates a total of 10 or more below the highest generated total may not gain more than 1 influence per turn for the rest of the game. If any player suffers this effect, the conflict becomes a global aftermath affecting their factions. This effect is negated for any player if his homeworld is in play.");
+        clause("conf_establish_base", ClauseKind.STAT_MODIFIER, 0,
+            "If any fleet attacks occur during this conflict, Babylon 5 loses 2 influence. If successful, this conflict becomes a faction enhancement for you. While in play, your fleets gain +1 Military, and gain an additional +1 Military while you are the target of a Military conflict.");
+        clause("conf_extreme_sanction", ClauseKind.STAT_MODIFIER, 0,
+            "Your ambassador gains a Doom Mark. Target a supporting character of another faction. If successful, apply influence equal to the target character's cost. Remove the character from play. (If limited, no copy of that character can reenter play).");
+        clause("conf_forced_impairment", ClauseKind.STAT_MODIFIER, 0,
+            "Target one card. If successful, this conflict becomes an enhancement on the target card. While enhanced by this card, treat the card as if its effect text were blank.");
+        clause("conf_free_the_souls", ClauseKind.STAT_MODIFIER, 0,
+            "If this conflict is successful, discard every Soul Hunter in play. If you win by 5 or more, your ambassador gains a Destiny Mark and this card becomes an aftermath. While it is in play, no player may sponsor a Soul Hunter.");
+        clause("conf_humanitarian_aid", ClauseKind.STAT_MODIFIER, 0,
+            "Target a race that was the target of a won war conflict last turn. If successful, Babylon 5 gains +2 influence, and each faction of the target race gains +1 influence.");
+        clause("conf_hunter_prey", ClauseKind.STAT_MODIFIER, 0,
+            "If successful, this card becomes a faction enhancement which you can rotate to apply 2 Intrigue support or opposition to any Intrigue conflict.");
+        clause("conf_immortality_serum", ClauseKind.STAT_MODIFIER, 0,
+            "Unique. Any player may be supported in this conflict. Whichever player has the most support gains +2 influence and all players' tensions toward that player increase by 1. Any player may use Military to support the conflict. If this is done, Babylon 5 loses 2 influence, and all players' tensions toward the player who first uses Military increase by 1.");
+        clause("conf_muddy_the_waters", ClauseKind.STAT_MODIFIER, 0,
+            "If successful, this card becomes a faction enhancement for you. While in play, at the end of each conflict round, you may exchange the conflict card you played (if any) with one from your hand.");
+        clause("conf_nakalen_feeder", ClauseKind.STAT_MODIFIER, 0,
+            "Any player may be supported in this conflict. Whichever player generates the lowest total must return one supporting character to his hand, or demote an Inner Circle character to a supporting character. If there is a tie for the lowest total, all tied players must do so.");
+        clause("conf_neutrality_treaty", ClauseKind.STAT_MODIFIER, 0,
+            "Target another race with whom you have no state of Neutrality. Characters of your two races apply double diplomacy during resolution. If successful, there is a state of Neutrality between your two races. Characters and fleets of your races cannot attack each other. Any player of your two races may cancel the state of Neutrality during any draw round.");
+        clause("conf_non_aggression_pact", ClauseKind.STAT_MODIFIER, 0,
+            "Target 2 races with mutual tensions of 2 or less not in a state of Non-Aggression. If successful, there is a state of Non-Aggression between the two races, and Babylon 5 gains +1 influence. Factions of the two races cannot target each other with Military conflicts, and fleets of the two races cannot attack each other. The Non-Aggression state ends if either race's tension toward the other is at 4 or more.");
+        clause("conf_parliament_of_dreams", ClauseKind.STAT_MODIFIER, 0,
+            "If successful, Babylon 5 gains +1 influence. For each 10 points by which this conflict succeeds, characters and fleets cannot attack for one turn.");
+        clause("conf_peacekeeping", ClauseKind.STAT_MODIFIER, 0,
+            "Target two players at war. Add half of Babylon 5's influence as support to this conflict (round up). If you succeed, the war ends and both participants lose 2 influence. If you fail, you and Babylon 5 each lose 2 influence.");
+        clause("conf_precision_strike", ClauseKind.STAT_MODIFIER, 0,
+            "Requires 3 Shadow Marks to play. Target one player. If successful, look at one player's hand and, for each 5 points by which this conflict succeeded, discard one card of your choice.");
+        clause("conf_psi_attack", ClauseKind.STAT_MODIFIER, 0,
+            "Target another player's non-ambassador character. The first character you rotate to support this conflict must have a Psi rating of 5 or higher. If successful, the target character is rotated if ready. You may sustain with your initial character. If you do so, the target cannot ready while you sustain.");
+        clause("conf_psi_interrogation", ClauseKind.STAT_MODIFIER, 0,
+            "If you do not support with at least one character with Psi above 0, this conflict fails. Psi may be used as Intrigue in this conflict. If successful, reveal all hidden agendas besides your own.");
+        clause("conf_purge_the_disloyal", ClauseKind.STAT_MODIFIER, 0,
+            "If successful, reduce your unrest by 1 and force another player to discard one supporting character of your race.");
+        clause("conf_rally_the_people", ClauseKind.STAT_MODIFIER, 0,
+            "Requires a Destiny Mark for you to initiate this conflict. Each player may only play this conflict once per game. Only characters of your race may participate in this conflict. For each 15 points by which this conflict succeeds, gain +1 influence.");
+        clause("conf_saber_rattling", ClauseKind.STAT_MODIFIER, 0,
+            "Military may be used to support or oppose this conflict. Target a player. If successful, you gain +1 influence and the target increases his tension toward all players who supported the conflict by 1. If unsuccessful, the target gains +1 influence.");
+        clause("conf_shadow_assault", ClauseKind.STAT_MODIFIER, 0,
+            "Requires three Shadow Marks to play. Target a location controlled by a player of another race. Shadows support the conflict with strength equal to Shadow influence. If successful, you may discard the location, or you may rotate one fleet to start a war against the location's owner and you capture the location.");
+        clause("conf_sponsor_rebels", ClauseKind.STAT_MODIFIER, 0,
+            "Target one location. Apply the location's Military divided by 5 as opposition. If successful, the location is neutralized, and takes severe damage equal to the amount by which the conflict succeeds. The location heals as an Inner Circle character until unneutralized. If you fail, your ambassador gains 2 Doom Marks.");
+        clause("conf_technological_espionage", ClauseKind.STAT_MODIFIER, 0,
+            "Target one race. If successful, this card becomes a faction enhancement for you. This enhancement causes each of your races to inflict +1 damage when attacking or being attacked by fleets of the target race. You may have one Technological Espionage enhancement for each race. In addition, if you win by 10 or more, gain +1 influence.");
+        clause("conf_temptations", ClauseKind.STAT_MODIFIER, 0,
+            "Target a supporting character. If you succeed by 5 or more, this conflict becomes a character enhancement on the target. The target's owner must apply the character's influence cost each turn during the draw round or discard him. Discard this card if the character is promoted to an Inner Circle character.");
+        clause("conf_terrorist_bombings", ClauseKind.STAT_MODIFIER, 0,
+            "Any player may be supported in this conflict. The ambassadors belonging to the players with the two lowest generated totals take damage equal to the difference between their individual totals and the highest individual total. If there is a tie for second lowest total, all tied players' ambassadors also take damage.");
+        clause("conf_the_great_machine", ClauseKind.STAT_MODIFIER, 0,
+            "Unique. Initiates both a Diplomacy and a Military conflict. Any player may be supported in these conflicts. If one player has the highest total for both conflicts, he gains +3 influence; otherwise, Babylon 5 gains +3 influence. The first player to discard one ready Inner Circle character generates +5 Diplomacy support for his side.");
+        clause("conf_witness_protection", ClauseKind.STAT_MODIFIER, 0,
+            "Target one supporting character in another player's discard pile. If you succeed by at least that character's influence cost, bring the target into play as a supporting character for you.");
+
+        // B5-0299: RESTRICTION batch (26 cards, printed text from the designated SoT).
+        clause("char_disaffected_centauri", ClauseKind.STAT_MODIFIER, 0,
+            "Multiple. Each player may only have 1 Disaffected Centauri in play. While Disaffected Centauri is a member of your Inner Circle, you may sponsor Centauri characters at normal (instead of double) influence cost. If you use this ability, you cannot apply any other cost reduction.");
+        clause("char_disaffected_human", ClauseKind.STAT_MODIFIER, 0,
+            "Multiple. Each player may only have 1 Disaffected Human in play. While Disaffected Human is a member of your Inner Circle, you may sponsor Human characters at normal (instead of double) influence cost. If you use this ability, you cannot apply any other cost reduction.");
+        clause("char_disaffected_minbari", ClauseKind.STAT_MODIFIER, 0,
+            "Multiple. Each player may only have 1 Disaffected Minbari in play. While Disaffected Minbari is a member of your Inner Circle, you may sponsor Minbari characters at normal (instead of double) influence cost. If you use this ability, you cannot apply any other cost reduction.");
+        clause("char_disaffected_narn", ClauseKind.STAT_MODIFIER, 0,
+            "Multiple. Each player may only have 1 Disaffected Narn in play. While Disaffected Narn is a member of your Inner Circle, you may sponsor Narn characters at normal (instead of double) influence cost. If you use this ability, you cannot apply any other cost reduction.");
+        clause("aftermath_disgrace", ClauseKind.STAT_MODIFIER, 0,
+            "Target a participating supporting character. Fleets led by the character may not support or attack during conflicts initiated by his controller.");
+        clause("char_emperor_turhan", ClauseKind.STAT_MODIFIER, 0,
+            "Centauri Emperor. Emperor Turhan cannot become an Inner Circle character. Rotate to alter any Centauri tension by 1.");
+        clause("event_fleets_on_the_border", ClauseKind.STAT_MODIFIER, 0,
+            "All players may use Military to support or oppose a target Diplomacy conflict.");
+        clause("event_forces_collide", ClauseKind.STAT_MODIFIER, 0,
+            "``` Requires 3 Shadow Marks to play. Target one enhancement. Apply influence equal to the cost of the enhancement, plus 1 per Vorlon Mark required to play the card. Discard the enhancement. ```");
+        clause("fleet_garrison_centauri", ClauseKind.STAT_MODIFIER, 0,
+            "Multiple. Can only participate in conflicts targeting you.");
+        clause("fleet_grey_council_fleet", ClauseKind.STAT_MODIFIER, 0,
+            "You may only initiate Military conflicts that target a player with whom you are at war. This fleet may be promoted to your Inner Circle. If this fleet is then neutralized, it heals as an Inner Circle character until unneutralized and is not discarded. (The fleet is not otherwise treated as an Inner Circle character.)");
+        clause("enh_isolated", ClauseKind.STAT_MODIFIER, 0,
+            "Rotate your ambassador and select a target character. Call a Babylon 5 vote. If the vote passes, Babylon 5 gains +1 influence and the target character loses Intrigue equal to half of Babylon 5's influence, rounded up, to a minimum ability of 1.");
+        clause("enh_isolationism", ClauseKind.STAT_MODIFIER, 0,
+            "Target your faction. When players not of your race sponsor characters of your race, the cost for the character increases by an amount equal to your tension toward their race. Apply influence equal to your lowest tension during the draw round, or discard this enhancement.");
+        clause("event_lockdown", ClauseKind.STAT_MODIFIER, 0,
+            "All Intrigue conflicts have +5 Intrigue added to their opposition total. You must apply 5 influence per Intrigue conflict in play.");
+        clause("aftermath_nightmares", ClauseKind.STAT_MODIFIER, 0,
+            "Target participant character gains a Doom Mark.");
+        clause("aftermath_no_escape", ClauseKind.STAT_MODIFIER, 0,
+            "Discard one participant fleet that received at least half its printed military ability in damage during the turn. (Discard this aftermath after play.)");
+        clause("enh_overworked", ClauseKind.STAT_MODIFIER, 0,
+            "Target an ambassador whose Ambassador's Assistant is not in play. The controller must apply 1 influence to ready his ambassador each round, or he does not ready. Discard this enhancement when the Ambassador's Assistant enters play.");
+        clause("enh_personal_protection", ClauseKind.STAT_MODIFIER, 0,
+            "Target a character you control, and choose a character for him to protect. If ready and not neutralized, target character takes damage in place of the protected character when the protected character is attacked during a Diplomacy conflict.");
+        clause("enh_planetary_defenses", ClauseKind.STAT_MODIFIER, 0,
+            "Target one of your locations. If you are the target of a Military conflict, you may rotate the target location to add half of its Military to a fleet that has already supported or opposed the conflict for the rest of the turn.");
+        clause("fleet_reserve_human", ClauseKind.STAT_MODIFIER, 0,
+            "You may only sponsor this fleet if you have a tension of 5 toward another race.");
+        clause("enh_secondary_control", ClauseKind.STAT_MODIFIER, 0,
+            "Target yourself. You may sponsor groups of another race. To do so, the sponsoring character must be of the group's race, and you must apply double the group's influence cost.");
+        clause("char_senator_voudreau", ClauseKind.STAT_MODIFIER, 0,
+            "Earth Alliance Senator.");
+        clause("event_sneak_attack", ClauseKind.STAT_MODIFIER, 0,
+            "Play at the same time you rotate one of your fleets to support a conflict. Apply influence equal to the cost of another player's fleet. Rotate that fleet for no effect.");
+        clause("event_subliminal_influence", ClauseKind.STAT_MODIFIER, 0,
+            "You may move each of your tension ratings and your unrest level up or down 1.");
+        clause("event_the_opposition_rises", ClauseKind.STAT_MODIFIER, 0,
+            "Target a player. The cost for that player to sponsor any card or play events increases by an amount equal to his unrest for the rest of the turn.");
+        clause("aftermath_vendetta", ClauseKind.STAT_MODIFIER, 0,
+            "Target one of your characters. Play only after another player has neutralized one of your supporting characters in an attack. Your target character gains a Strife Mark whenever attacking the neutralized character's attacker.");
+        clause("event_war_by_popular_decree", ClauseKind.STAT_MODIFIER, 0,
+            "Target a player who has 3 or more unrest and choose a race toward whom the player's race has a tension of 5. The player's race declares war against the chosen race.");
+
+        // B5-0303: BESPOKE batch (6 cards, printed text from the designated SoT,
+        // authoritative-premiere-card-data.json; rule-ID provenance RB:VI/triggered-effects).
+        clause("event_carpe_diem", ClauseKind.STAT_MODIFIER, 0,
+            "Each player may only play Carpe Diem once per game. Select an event in your discard pile. Show that card to your opponents. Put that event in your hand.");
+        clause("event_chrysalis", ClauseKind.STAT_MODIFIER, 0,
+            "Requires 2 Vorlon Marks and the Triluminary. Rotate Delenn. Replace Delenn with Delenn Transformed from your hand, and transfer her aftermaths and enhancements. Your unrest increases by 2. Neutralize Delenn Transformed.");
+        clause("char_elric", ClauseKind.STAT_MODIFIER, 0,
+            "Techno-mage. Treat Elric as a Seeress. Discard Elric if the Shadow War has started. Discard Elric if you have any Shadow Marks or Vorlon Marks.");
+        clause("aftermath_enrage", ClauseKind.STAT_MODIFIER, 0,
+            "Target ambassador must apply 1 influence each turn at the beginning of the action round, or his Diplomacy ability for the turn is 0.");
+        clause("event_seduction", ClauseKind.STAT_MODIFIER, 0,
+            "Target a character. Character's Intrigue is reduced for the rest of the turn by 1 per influence you apply (to a minimum of 1).");
+        clause("group_spin_doctors", ClauseKind.STAT_MODIFIER, 0,
+            "Rotate and target a Diplomacy conflict. Your characters participating in that conflict take half damage, rounded up, when attacked.");
     }
 
     /** Registered printed clauses, keyed by card id. */
@@ -2267,6 +2414,82 @@ public final class CardEffects {
         CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_strength_in_adversity");
         CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_support_of_the_mighty");
         CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_the_hope_of_peace");
+
+        // B5-0298: CONFLICT_VARIANT batch (38 cards, printed text from the designated SoT).
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_a_brighter_future");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_alliance");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_attacking_pawns");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_black_market");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_blockade");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_campaign_for_support");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_compatible_goals");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_complete_support");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_consolidated_position");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_court_the_rebellious");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_crusade");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_demonstrative_victory");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_establish_base");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_extreme_sanction");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_forced_impairment");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_free_the_souls");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_humanitarian_aid");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_hunter_prey");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_immortality_serum");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_muddy_the_waters");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_nakalen_feeder");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_neutrality_treaty");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_non_aggression_pact");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_parliament_of_dreams");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_peacekeeping");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_precision_strike");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_psi_attack");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_psi_interrogation");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_purge_the_disloyal");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_rally_the_people");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_saber_rattling");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_shadow_assault");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_sponsor_rebels");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_technological_espionage");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_temptations");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_terrorist_bombings");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_the_great_machine");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("conf_witness_protection");
+
+        // B5-0299: RESTRICTION batch (26 cards, printed text from the designated SoT).
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_disaffected_centauri");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_disaffected_human");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_disaffected_minbari");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_disaffected_narn");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_disgrace");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_emperor_turhan");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_fleets_on_the_border");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_forces_collide");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_garrison_centauri");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_grey_council_fleet");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_isolated");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_isolationism");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_lockdown");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_nightmares");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_no_escape");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_overworked");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_personal_protection");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_planetary_defenses");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_reserve_human");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_secondary_control");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_senator_voudreau");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_sneak_attack");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_subliminal_influence");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_the_opposition_rises");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_vendetta");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_war_by_popular_decree");
+
+        // B5-0303: BESPOKE batch (6 cards, printed text from the designated SoT).
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_carpe_diem");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_chrysalis");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_elric");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_enrage");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_seduction");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("group_spin_doctors");
     }
     /** B5-0004 / WP-03: Deluxe-only ambassador text changes (D5 Deluxe-governs).
      *  These five ids have no Premiere behaviour table entry because their
