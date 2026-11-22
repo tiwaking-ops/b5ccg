@@ -4244,3 +4244,19 @@ rows).
 **Verification.** `RUN_TESTS=1 sh compile.sh` on staged JDK 25: exit 0, 70/70 gate classes, 16/16 tooling probes, Data-Authority Gate PASS, failing-name set empty.
 
 Rulebook anchor: RB:VI/triggered-effects; RB:I/anatomy-of-a-card (printed text as the source of behaviour).
+
+## 2026-11-22 — Queue-level blocker convention (Proposal A)
+
+**Task:** Owner-approved Planner convention, 2026-11-22 (agent id `opencode-hy4-flash-free-planner-01`). Adopt Proposal A: a queue-level blocker path for shared infrastructure.
+
+**Problem.** AGENTS.md §5 gives one writer per scope and requires a multi-scope row to claim only when no other live claim holds any of its scopes. Every wiring batch B5-0295..B5-0303 carries `engine,resources,docs`, so only one can be claimed at a time. When a claimant met the shared `CardEffects` clause-registry outage it could mark only its own row BLOCKED; the next claimant met the same outage and did the same. Four sessions were consumed without the shared cause getting an owner. The rule set had no way to say "the queue is blocked on artifact X."
+
+**Decision.** A row may now block on a shared artifact. The claimant names the artifact, the proof (measurement or failing-name set), and a proposed restoration row with a named owner and scope in its report, then blocks only its own row and releases the claim. The Planner opens the single restoration row, marks dependent rows BLOCKED with `queue-blocker: <restoration-id>` in the Task cell, and withholds claims until that row is DONE. Re-entry: the Planner records the clearing here, reopens dependents with `flip-ledger.ps1`, and re-censuses OPEN rows. The blocker suspends scheduling; it confers no authority, and the restoration row still needs a green gate and a DECISIONS entry. This is now written into AGENTS.md §5. It needs no tool change: `flip-ledger.ps1` already handles status and the OPEN-task census is run by the existing queue tool.
+
+**First instance and its clearing.** The outage raised from B5-0301 (registry held 102 of 277 covered ids; 12 gate classes red on `flagged-not-referenced`) was restored and the gate re-greened: `RUN_TESTS=1 sh compile.sh` exit 0, 70/70 gate classes, 16/16 tooling probes, Data-Authority PASS (commits `25ef9fa`, `48fcdef`). The rows B5-0298, B5-0299 and B5-0300 were BLOCKED solely on that shared cause and are reopened under the re-entry step. No active queue-level blocker remains at the time of writing.
+
+**Why not Proposal B now.** Splitting each batch into separate engine/resources/docs rows would allow parallelism but would let a resources row flip census flags before the engine row registers the ids — the exact B5-0005 failure already adjudicated in B5-0263. It needs a sequencing rule and a freeze window, so it is not adopted here.
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed.
+
+Rulebook anchor: RB:VI/triggered-effects (the clause behavior the shared registry implements); RB:I/anatomy-of-a-card (printed text as the source of behaviour).
