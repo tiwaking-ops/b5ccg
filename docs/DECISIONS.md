@@ -4337,3 +4337,33 @@ This entry is author-written and NOT independently assessed; no `assessor_llm` e
 This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed.
 
 Rulebook anchor: RB:VI/triggered-effects; RB:I/anatomy-of-a-card.
+
+## 2026-11-22 — R-05 owner ruling - relax the census flag-equality join for VANILLA/TRAIT_ONLY
+
+**Owner:** Tiwa Pene (steward). **Recorded by:** opencode (Hy4 flash Free) acting as Planner proxy. **Decision:** option **(a)** of the two alternatives at `docs/DECISIONS.md:3964` (B5-0263), as presented by `proposal-b5ccg-repair-plan-v2.md` §4.4a (R-05 owner decision gate).
+
+**Ruling.** Relax `EffectCensusChecker`'s `covered` flag-equality join for the two `BEHAVIOUR_FREE` census classes, VANILLA and TRAIT_ONLY, mirroring the skip `HeadlessUnimplementedTextTripwire` already applies to those classes. The equality must continue to bind every behaviour-bearing record without exemption. The "flip `covered=true` as nothing-to-wire" clause of the B5-0263 seed directive is therefore **live** for VANILLA/TRAIT_ONLY records; it is no longer a dead clause.
+
+**Conflict resolved.** B5-0263 (2026-11-13) measured 60 uncovered VANILLA/TRAIT_ONLY records: 35 with no printed ability line and 25 carrying a printed ability or constraint line that were census misroutes from the first LLM pass. The 2026-11-22 B5-0291 entry restated the older claim that all 58 such records carry no ability line. This ruling resolves that contradiction in favour of the B5-0263 byte-level measurement: 35 are confirmed nothing-to-wire; the 25 misroutes are to be reclassified from printed text by B5-0290 (R-06), and the blanket "no printed ability line" wording in the B5-0291 entry is corrected by this ruling.
+
+**Effect on sequence.** The R-05 prerequisite is now recorded, so R-06 (`B5-0290`, reclassify the 25 misroutes) and R-11 (`B5-0291`, already DONE) are unblocked. The code change that gives the ruling effect in `EffectCensusChecker` is **not** made by this decision; it needs its own task row and a red-then-green probe. No census file is modified by this ruling.
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed. Rulebook anchor: RB:I/anatomy-of-a-card (printed text as the source of behaviour). Related: B5-0263, B5-0290, B5-0291, `proposal-b5ccg-repair-plan-v2.md` §4.4a.
+
+## 2026-11-22 — B5-0283 - close the Narn OCR repair row - owner ruling and fix count
+
+**Task:** B5-0283 (row reopened from BLOCKED 2026-11-22 after B5-0279 closed the D1 NPE that had made the gate red).
+
+**Owner ruling.** 2026-11-14, generalising the 2026-11-13 Euphrates Treaty ruling already recorded in the Source of Truth: the race name is always **Narn**; any whole-word `Nam` or `Narm` in a live layer is an OCR-class misread of `Narn`. Evidence layers (scan-data, `.agent/CARD-TEXT`, `premiere - Copy.json`, `premiere-tiwa-edit.json`, reports, ledger prose and DECISIONS entries) are records and are not rewritten, per B5-0047.
+
+**Fix count per file, as applied and re-verified 2026-11-22:**
+
+| File | Replacements | Where |
+|---|---:|---|
+| `b5ccg/src/b5ccg/engine/CardEffects.java` | 2 | `conf_euphrates_treaty` `TENSION_DELTA` clause text and `PARTICIPANT_DIPLOMACY_MODIFIER` clause text, `Nam` to `Narn` |
+| `b5ccg/resources/cards/deluxe.json` | 1 | `de_fleet_strike_fleet` printed text, `Nam` to `Narn` |
+| Total | 3 | No other file or field was edited by this row. |
+
+**Verification.** A whole-word `\b(Nam|Narm)\b` sweep over `b5ccg/src`, the live card/effect/census resources and the Source of Truth returns zero hits in live layers. The 13 remaining text hits are in the evidence files listed above (6) and in Source-of-Truth `rejected[]` values and `source`/`notes` provenance (4 in `conf_euphrates_treaty` / `conf_gunboat_diplomacy`), which the B5-0047 rule keeps as read. Pool and Source-of-Truth title sets match at 446 each. `RUN_TESTS=1 sh compile.sh` on staged JDK 25 exits 0 with the failing-name set empty.
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed. Rulebook anchor: RB:II/choosing-your-race. Related: B5-0266, B5-0279, B5-0283, `.agent/REPORTS/2026-11-16-hermes-longcat-2-5-free-02-B5-0283.md`.
