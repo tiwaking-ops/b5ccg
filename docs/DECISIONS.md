@@ -4260,3 +4260,17 @@ Rulebook anchor: RB:VI/triggered-effects; RB:I/anatomy-of-a-card (printed text a
 This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed.
 
 Rulebook anchor: RB:VI/triggered-effects (the clause behavior the shared registry implements); RB:I/anatomy-of-a-card (printed text as the source of behaviour).
+
+## 2026-11-22 — Per-row post-work residual targets for B5-0298..B5-0303
+
+**Task:** Planner correction, 2026-11-22 (agent id `opencode-hy4-flash-free-planner-01`). Follow-on to the accepted amendment of the nine-class acceptance clauses.
+
+**Problem found.** The 2026-11-22 amendment restated the stale 250 clause to 96 in B5-0298 through B5-0303. But 96 is the residual *after* B5-0301 landed; the row acceptance is an **end-state** condition. Once a batch lands, the residual falls again, so a row still reading 96 would be uncompletable for the same category of reason as the original 250 clause. Caught immediately after the B5-0298 claim was created, before any batch work began.
+
+**Correction.** Each remaining row now names the residual that holds after its own records land: B5-0298 (CONFLICT_VARIANT) 58 with CONFLICT_VARIANT 0; B5-0299 (RESTRICTION) 32 with RESTRICTION 0; B5-0300 (DECK_HAND) 12 with DECK_HAND 0; B5-0302 (COST_MODIFIER) 6 with COST_MODIFIER 0; B5-0303 (BESPOKE) 0 with all classes 0. B5-0301 retains 96, which is its correct end state. B5-0295 through B5-0297 are DONE and outside this authorisation; their original text is untouched.
+
+**Why this is the same failure mode.** A target written as a global snapshot goes stale the moment any batch lands. The per-row residual is derived from the measured census at the time of the amendment (111 before B5-0301, 96 after) and from each row's own class count; it is not a new policy figure. No census flag or source file changed in this correction.
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed.
+
+Rulebook anchor: RB:VI/triggered-effects; RB:I/anatomy-of-a-card.
