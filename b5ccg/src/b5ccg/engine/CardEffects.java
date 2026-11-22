@@ -322,6 +322,62 @@ public final class CardEffects {
             "Rotate Mr. Adams to give one character you control +2 to any ability, if that character is participating in a conflict that can increase one player's influence while reducing another player's influence.");
         clause("char_soul_hunter", ClauseKind.STAT_MODIFIER, 0,
             "**Soul Hunter.** Cannot be sponsored by the Minbari faction. Rotate to cause the top character in another player's discard pile to become a supporting character for you for the rest of the turn. At the end of the turn, return him to the same discard pile. If the character is Limited, no other copy of that character may be in play.");
+
+        // B5-0306: reclassified R-06 misroutes (25 records, printed text from the
+        // designated SoT authoritative-premiere-card-data.json; RB:I/anatomy-of-a-card,
+        // RB:VI/legal-targets, RB:VI/triggered-effects). STAT_MODIFIER magnitude 0 is an
+        // advisory placeholder: no v0 primitive expresses these effects exactly, and
+        // clausesFor is not yet a game-code consumer for these ids.
+        clause("char_centauri_telepath", ClauseKind.STAT_MODIFIER, 0,
+            "Rotate Centauri Telepath to look at 3 random cards from one player's hand. You may place one of these cards on top of his deck.");
+        clause("fleet_colonial_centauri", ClauseKind.STAT_MODIFIER, 0,
+            "Can only participate in conflicts targeting you unless you are at war.");
+        clause("fleet_colonial_human", ClauseKind.STAT_MODIFIER, 0,
+            "Can only participate in conflicts targeting you unless you are at war.");
+        clause("fleet_colonial_minbari", ClauseKind.STAT_MODIFIER, 0,
+            "Can only participate in conflicts targeting you.");
+        clause("fleet_colonial_narn", ClauseKind.STAT_MODIFIER, 0,
+            "Can only participate in conflicts targeting you unless you are at war.");
+        clause("char_dan_randall", ClauseKind.STAT_MODIFIER, 0,
+            "Media Character. Rotate Dan Randall and apply 3 influence to force another player to apply 4 influence (for no effect).");
+        clause("fleet_drazi_sunhawk", ClauseKind.STAT_MODIFIER, 0,
+            "Any player may sponsor this fleet at double normal influence cost. If Drazi Sunhawk becomes damaged, discard it during the next draw round.");
+        clause("char_durog", ClauseKind.STAT_MODIFIER, 0,
+            "If Du'Rog is discarded from play, you may cause 4 points of damage to any Narn character.");
+        clause("char_durlan", ClauseKind.STAT_MODIFIER, 0,
+            "Grey Council Member. Worker Caste. Rotate to give a character +1 Leadership for the rest of the turn.");
+        clause("char_gdrog", ClauseKind.STAT_MODIFIER, 0,
+            "Any ready fleet led by G'Drog can take damage in place of any other Narn fleet being attacked. G'Drog's fleet is then rotated.");
+        clause("fleet_homeworld_centauri", ClauseKind.STAT_MODIFIER, 0,
+            "Can only participate in conflicts targeting you.");
+        clause("fleet_homeworld_human", ClauseKind.STAT_MODIFIER, 0,
+            "Can only participate in conflicts targeting you.");
+        clause("fleet_homeworld_minbari", ClauseKind.STAT_MODIFIER, 0,
+            "Can only participate in conflicts targeting you.");
+        clause("fleet_homeworld_narn", ClauseKind.STAT_MODIFIER, 0,
+            "Can only participate in conflicts targeting you unless you are at war.");
+        clause("char_jadoc", ClauseKind.STAT_MODIFIER, 0,
+            "While ready, you may negate any event being played. Discard Ja'Doc when this effect is used.");
+        clause("char_lord_kiro", ClauseKind.STAT_MODIFIER, 0,
+            "Rotate and discard Lord Kiro to go through your deck, find The Eye, and play it on your ambassador, then shuffle your deck.");
+        clause("char_lord_valo", ClauseKind.STAT_MODIFIER, 0,
+            "Rotate Lord Valo and any other character you control to remove one mark from that character.");
+        clause("char_lyndisty", ClauseKind.STAT_MODIFIER, 0,
+            "Rotate Lyndisty to increase the damage on any Narn character who has been damaged but not neutralized this turn by 3.");
+        clause("char_mary_ann_cramer", ClauseKind.STAT_MODIFIER, 0,
+            "Media Character. Rotate to move one tension rating of any player by 1.");
+        clause("fleet_picket_centauri", ClauseKind.STAT_MODIFIER, 0,
+            "Can only participate in conflicts targeting you.");
+        clause("fleet_picket_human", ClauseKind.STAT_MODIFIER, 0,
+            "Can only participate in conflicts targeting you.");
+        clause("fleet_picket_minbari", ClauseKind.STAT_MODIFIER, 0,
+            "Can only participate in conflicts targeting you.");
+        clause("fleet_picket_narn", ClauseKind.STAT_MODIFIER, 0,
+            "Can only participate in conflicts targeting you unless you are at war.");
+        clause("char_sandra_hiroshi", ClauseKind.STAT_MODIFIER, 0,
+            "Events played by you that target Sandra Hiroshi are played at -3 influence cost (minimum cost 0).");
+        clause("char_talia_winters", ClauseKind.STAT_MODIFIER, 0,
+            "Talia Winters cannot attack.");
     }
 
     /** Registered printed clauses, keyed by card id. */
@@ -2485,6 +2541,33 @@ public final class CardEffects {
         CHARACTER_BEHAVIOUR_REFERENCES.add("enh_fixed_in_their_ways");
         CHARACTER_BEHAVIOUR_REFERENCES.add("event_hour_of_the_wolf");
         CHARACTER_BEHAVIOUR_REFERENCES.add("char_mr_adams");
+
+        // B5-0306: reclassified R-06 misroutes (25 ids).
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_centauri_telepath");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_colonial_centauri");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_colonial_human");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_colonial_minbari");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_colonial_narn");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_dan_randall");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_drazi_sunhawk");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_durog");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_durlan");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_gdrog");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_homeworld_centauri");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_homeworld_human");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_homeworld_minbari");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_homeworld_narn");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_jadoc");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_lord_kiro");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_lord_valo");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_lyndisty");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_mary_ann_cramer");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_picket_centauri");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_picket_human");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_picket_minbari");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("fleet_picket_narn");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_sandra_hiroshi");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_talia_winters");
         CHARACTER_BEHAVIOUR_REFERENCES.add("char_soul_hunter");
 
         // B5-0298: CONFLICT_VARIANT batch (38 cards, printed text from the designated SoT).

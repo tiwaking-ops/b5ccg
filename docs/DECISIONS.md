@@ -4367,3 +4367,19 @@ This entry is author-written and NOT independently assessed; no `assessor_llm` e
 **Verification.** A whole-word `\b(Nam|Narm)\b` sweep over `b5ccg/src`, the live card/effect/census resources and the Source of Truth returns zero hits in live layers. The 13 remaining text hits are in the evidence files listed above (6) and in Source-of-Truth `rejected[]` values and `source`/`notes` provenance (4 in `conf_euphrates_treaty` / `conf_gunboat_diplomacy`), which the B5-0047 rule keeps as read. Pool and Source-of-Truth title sets match at 446 each. `RUN_TESTS=1 sh compile.sh` on staged JDK 25 exits 0 with the failing-name set empty.
 
 This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed. Rulebook anchor: RB:II/choosing-your-race. Related: B5-0266, B5-0279, B5-0283, `.agent/REPORTS/2026-11-16-hermes-longcat-2-5-free-02-B5-0283.md`.
+
+## 2026-11-22 — B5-0305 - give effect to the R-05 BEHAVIOUR_FREE ruling
+
+**Task:** B5-0305 (Planner follow-up to the R-05 owner ruling of 2026-11-22; agent `opencode-hy4-flash-free-r05impl-01`). Give effect to option (a) in `EffectCensusChecker`: the `covered` flag-equality join now exempts the two `BEHAVIOUR_FREE` census classes, VANILLA and TRAIT_ONLY, on both sides, mirroring `HeadlessUnimplementedTextTripwire`. Every behaviour-bearing class remains bound by strict equality.
+
+**Evidence.** `b5ccg/src/b5ccg/model/EffectCensusChecker.java` exposes `behaviourFreeTitles(...)` and `coverageJoin(...)`; `run()` calls them and guards against a vacuous exemption. New probe `b5ccg/src/b5ccg/engine/B50305BehaviourFreeJoinProbe.java`, registered in `compile.sh`, drives those same helpers: VANILLA and TRAIT_ONLY covered flags with no live literal are clean, stale behaviour-bearing flags and missing behaviour-bearing flags are still fatal, and a relabel negative control proves the exemption is doing the work. Red before the change (helper absent), green after.
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed. Rulebook anchor: RB:I/anatomy-of-a-card (printed text as the source of behaviour). Related: R-05 ruling 2026-11-22, B5-0263, B5-0290.
+
+## 2026-11-22 — B5-0306 - reclassify and wire the 25 R-06 misroutes
+
+**Task:** B5-0306 (Planner follow-up to B5-0290 and the R-05 ruling; agent `opencode-hy4-flash-free-r06wiring-01`). Reclassify and wire the 25 B5-0263 Bucket B misroutes recorded in the B5-0290 report. 15 RESTRICTION, 4 ONE_SHOT, 2 COST_MODIFIER, 1 DECK_HAND, 1 TRIGGERED, 1 STAT_MODIFIER and 1 BESPOKE record moved out of VANILLA/TRAIT_ONLY, with `covered` flipped true and the ids registered in `CardEffects.BEHAVIOUR_CLAUSES` and `CHARACTER_BEHAVIOUR_REFERENCES` with printed text from `authoritative-premiere-card-data.json` (SoT per B5-0262).
+
+**Counts.** Census: 446 records, 413 covered (was 388). Remaining behaviour-free: VANILLA 29 + TRAIT_ONLY 8 = 37. New probe `B50306MisrouteWiringProbe` checks all 25 for class, covered flag, registry id and printed clause text (178/178 local checks, red before the change). The 14 starter cards among the 25 are now visible to `HeadlessUnimplementedTextTripwire` rather than hidden by the `BEHAVIOUR_FREE` skip. No baseline, drift, starter or coverage check was weakened; no SoT, rulebook or evidence file was edited. `ClauseKind.STAT_MODIFIER` magnitude 0 is the same advisory placeholder used in B5-0302/B5-0303; no in-play enforcement is claimed for these ids.
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed. Rulebook anchors: RB:I/anatomy-of-a-card, RB:VI/legal-targets, RB:VI/triggered-effects. Related: R-05 ruling 2026-11-22, B5-0263, B5-0290, B5-0305.

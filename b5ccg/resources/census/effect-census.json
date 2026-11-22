@@ -418,10 +418,10 @@
       "title": "Centauri Telepath",
       "type": "CHARACTER",
       "printing": "DUAL",
-      "class": "TRAIT_ONLY",
+      "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Change of Plans",
@@ -467,37 +467,37 @@
       "title": "Colonial Fleet (Centauri)",
       "type": "FLEET",
       "printing": "DUAL",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Colonial Fleet (Human)",
       "type": "FLEET",
       "printing": "DUAL",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Colonial Fleet (Minbari)",
       "type": "FLEET",
       "printing": "DUAL",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Colonial Fleet (Narn)",
       "type": "FLEET",
       "printing": "DUAL",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Combat Experience",
@@ -754,10 +754,10 @@
       "title": "Dan Randall",
       "type": "CHARACTER",
       "printing": "DUAL",
-      "class": "TRAIT_ONLY",
+      "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Decisive Tactics",
@@ -1046,10 +1046,10 @@
       "title": "Drazi Sunhawk",
       "type": "FLEET",
       "printing": "DUAL",
-      "class": "TRAIT_ONLY",
+      "class": "COST_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Drigo",
@@ -1073,19 +1073,19 @@
       "title": "Du'Rog",
       "type": "CHARACTER",
       "printing": "DUAL",
-      "class": "TRAIT_ONLY",
+      "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Durlan",
       "type": "CHARACTER",
       "printing": "DUAL",
-      "class": "TRAIT_ONLY",
+      "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Early Warning",
@@ -1449,10 +1449,10 @@
       "title": "G'Drog",
       "type": "CHARACTER",
       "printing": "DUAL",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "G'Kar",
@@ -1648,37 +1648,37 @@
       "title": "Homeworld Fleet (Centauri)",
       "type": "FLEET",
       "printing": "PREMIERE_ONLY",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Homeworld Fleet (Human)",
       "type": "FLEET",
       "printing": "PREMIERE_ONLY",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Homeworld Fleet (Minbari)",
       "type": "FLEET",
       "printing": "PREMIERE_ONLY",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Homeworld Fleet (Narn)",
       "type": "FLEET",
       "printing": "PREMIERE_ONLY",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Hour of the Wolf",
@@ -1912,10 +1912,10 @@
       "title": "Ja'Doc",
       "type": "CHARACTER",
       "printing": "DUAL",
-      "class": "TRAIT_ONLY",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Jason Ironheart",
@@ -2199,10 +2199,10 @@
       "title": "Lord Kiro",
       "type": "CHARACTER",
       "printing": "DUAL",
-      "class": "TRAIT_ONLY",
+      "class": "BESPOKE",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Lord Refa",
@@ -2217,10 +2217,10 @@
       "title": "Lord Valo",
       "type": "CHARACTER",
       "printing": "DUAL",
-      "class": "VANILLA",
+      "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Loss of Face",
@@ -2278,10 +2278,10 @@
       "title": "Lyndisty",
       "type": "CHARACTER",
       "printing": "DUAL",
-      "class": "TRAIT_ONLY",
+      "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Lyta Alexander",
@@ -2349,10 +2349,10 @@
       "title": "Mary Ann Cramer",
       "type": "CHARACTER",
       "printing": "DUAL",
-      "class": "TRAIT_ONLY",
+      "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Mass Drivers",
@@ -2890,37 +2890,37 @@
       "title": "Picket Fleet (Centauri)",
       "type": "FLEET",
       "printing": "DUAL",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Picket Fleet (Human)",
       "type": "FLEET",
       "printing": "DUAL",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Picket Fleet (Minbari)",
       "type": "FLEET",
       "printing": "DUAL",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Picket Fleet (Narn)",
       "type": "FLEET",
       "printing": "DUAL",
-      "class": "VANILLA",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Planetary Defenses",
@@ -3388,10 +3388,10 @@
       "title": "Sandra Hiroshi",
       "type": "CHARACTER",
       "printing": "DUAL",
-      "class": "TRAIT_ONLY",
+      "class": "COST_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Sarah",
@@ -3838,10 +3838,10 @@
       "title": "Talia Winters",
       "type": "CHARACTER",
       "printing": "PREMIERE_ONLY",
-      "class": "TRAIT_ONLY",
+      "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Technological Espionage",

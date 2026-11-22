@@ -253,20 +253,21 @@ public class EffectCensusChecker {
         check("every live behaviour literal names a pool title",
               dangling.isEmpty(),
               dangling.size() + ": " + firstFew(dangling));
-        Set<String> flaggedCovered = new TreeSet<String>();
-        for (Iterator<String> it = censusTitles.iterator(); it.hasNext();) {
-            String t = it.next();
-            if (isTrue(byTitle.get(t).get("covered"))) flaggedCovered.add(t);
-        }
-        Set<String> covOnlyFlag = new TreeSet<String>(flaggedCovered);
-        covOnlyFlag.removeAll(liveCovered);
-        Set<String> covMissed = new TreeSet<String>(liveCovered);
-        covMissed.removeAll(flaggedCovered);
-        check("covered flags equal the live behaviour-reference title set",
-              covOnlyFlag.isEmpty() && covMissed.isEmpty(),
-              "flagged-not-referenced=" + firstFew(covOnlyFlag)
-              + " referenced-not-flagged=" + firstFew(covMissed));
-        System.out.println("  covered titles:   " + liveCovered.size());
+        // B5-0305 / R-05: VANILLA and TRAIT_ONLY records carry no engine
+        // behaviour, so their covered flags are exempt from this equality join
+        // (the same classes HeadlessUnimplementedTextTripwire skips). Every
+        // behaviour-bearing class remains bound by strict equality.
+        Set<String> behaviourFree = behaviourFreeTitles(censusTitles, byTitle);
+        check("the census carries behaviour-free records to exempt",
+              !behaviourFree.isEmpty(), "no VANILLA or TRAIT_ONLY record found");
+        CoverageJoin join = coverageJoin(censusTitles, byTitle, liveCovered);
+        check("covered flags equal the live behaviour-reference title set "
+              + "(BEHAVIOUR_FREE exempt)",
+              join.flaggedNotReferenced.isEmpty() && join.referencedNotFlagged.isEmpty(),
+              "flagged-not-referenced=" + firstFew(join.flaggedNotReferenced)
+              + " referenced-not-flagged=" + firstFew(join.referencedNotFlagged));
+        System.out.println("  covered titles:   " + liveCovered.size()
+                + " (behaviour-bearing; " + behaviourFree.size() + " exempt)");
 
         // ── 7. Class table (the owner-review artefact) + sum. ──
         Map<String, Integer> counts = new TreeMap<String, Integer>();
@@ -306,6 +307,57 @@ public class EffectCensusChecker {
         check("mutation 3: a wrong starter flag is detected",
               m3flag.size() == 1 && m3flag.contains("Elric"),
               "got " + m3flag);
+    }
+
+    /**
+     * The two sides of the coverage equality join, after the R-05 exemption.
+     * Kept public so B50305BehaviourFreeJoinProbe exercises the same code the
+     * gate class uses, rather than a re-implementation of the rule.
+     */
+    public static final class CoverageJoin {
+        public final Set<String> flaggedNotReferenced = new TreeSet<String>();
+        public final Set<String> referencedNotFlagged = new TreeSet<String>();
+    }
+
+    /** Census titles whose class is VANILLA or TRAIT_ONLY (B5-0305 / R-05). */
+    public static Set<String> behaviourFreeTitles(
+            Set<String> censusTitles, Map<String, ? extends Map> byTitle) {
+        Set<String> out = new TreeSet<String>();
+        for (Iterator<String> it = censusTitles.iterator(); it.hasNext();) {
+            String t = it.next();
+            Map rec = (Map) byTitle.get(t);
+            if (rec == null) continue;
+            String cls = str(rec.get("class"));
+            if ("VANILLA".equals(cls) || "TRAIT_ONLY".equals(cls)) {
+                out.add(t);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * Strict equality between the covered flags and the live behaviour set,
+     * with the R-05 BEHAVIOUR_FREE exemption applied to BOTH sides. A
+     * behaviour-bearing title with a stale covered flag is still fatal.
+     */
+    public static CoverageJoin coverageJoin(Set<String> censusTitles,
+            Map<String, ? extends Map> byTitle, Set<String> liveCovered) {
+        CoverageJoin out = new CoverageJoin();
+        Set<String> exempt = behaviourFreeTitles(censusTitles, byTitle);
+        Set<String> flagged = new TreeSet<String>();
+        for (Iterator<String> it = censusTitles.iterator(); it.hasNext();) {
+            String t = it.next();
+            Map rec = (Map) byTitle.get(t);
+            if (rec != null && isTrue(rec.get("covered"))) flagged.add(t);
+        }
+        flagged.removeAll(exempt);
+        Set<String> live = new TreeSet<String>(liveCovered);
+        live.removeAll(exempt);
+        out.flaggedNotReferenced.addAll(flagged);
+        out.flaggedNotReferenced.removeAll(live);
+        out.referencedNotFlagged.addAll(live);
+        out.referencedNotFlagged.removeAll(flagged);
+        return out;
     }
 
     /** Effective pool record for a title: deluxe governs duals (D5). */
