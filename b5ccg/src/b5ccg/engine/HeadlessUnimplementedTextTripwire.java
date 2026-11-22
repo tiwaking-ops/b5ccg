@@ -286,7 +286,7 @@ public class HeadlessUnimplementedTextTripwire {
             // registry has no implementation behind it. This is the case the
             // tripwire is named for. EVERY such card is a finding - the
             // starter-deck subset is the fatal one, and the rest are counted.
-            if (!r.covered && !inRegistry) {
+            if (wouldFlagUnimplemented(r, implementedTitles)) {
                 unimplemented.add(new Finding(r.title, r.cardClass, r.starter,
                         "behaviour-bearing, not covered by the census, and not named by the engine registry"));
             }
@@ -349,9 +349,20 @@ public class HeadlessUnimplementedTextTripwire {
 
         check("the census's covered flag agrees with the engine registry",
                 drift.isEmpty());
-        check("the tripwire found a non-trivial number of unimplemented cards"
+        // B5-0304: the former check required unimplemented.size() > 0, which
+        // fails once every behaviour-bearing card is implemented - the project's
+        // end state, not a regression. Prove the instrument is still
+        // discriminating with a synthetic fixture instead, so the guard keeps
+        // its meaning without depending on live findings. Drift, baseline and
+        // starter checks below are unchanged.
+        CensusRecord vacuityFixture = new CensusRecord();
+        vacuityFixture.title = "__tripwire_fixture_unimplemented__";
+        vacuityFixture.cardClass = "ONE_SHOT";
+        vacuityFixture.starter = false;
+        vacuityFixture.covered = false;
+        check("the tripwire still flags an unimplemented fixture"
                 + " (so the instrument is not vacuous)",
-                unimplemented.size() > 0);
+                wouldFlagUnimplemented(vacuityFixture, implementedTitles));
         // The baseline contract. A card that gains an implementation lowers
         // the count and is accepted; a card that is left unimplemented raises
         // it and turns the gate red. The assertion is "<=", not "==", so the
@@ -380,6 +391,19 @@ public class HeadlessUnimplementedTextTripwire {
      * does not name it, or the other way round. Either direction is drift
      * between the data artefact and the code.
      */
+    /**
+     * The tripwire's classification rule for an unimplemented card, factored out
+     * so a synthetic fixture can prove the instrument is still discriminating
+     * even when the real census has no unimplemented cards left (the project end
+     * state, B5-0304). This is the same condition the main join applies.
+     */
+    private static boolean wouldFlagUnimplemented(CensusRecord r,
+            Set<String> implementedTitles) {
+        return !BEHAVIOUR_FREE.contains(r.cardClass)
+                && !r.covered
+                && !implementedTitles.contains(r.title);
+    }
+
     private static int starterUnimplemented(List<Finding> unimplemented) {
         int n = 0;
         for (Finding f : unimplemented) {

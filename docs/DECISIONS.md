@@ -4323,3 +4323,17 @@ This entry is author-written and NOT independently assessed; no `assessor_llm` e
 Rulebook anchor: RB:VI/triggered-effects; RB:I/anatomy-of-a-card (printed text as the source of behaviour).
 
 This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed.
+
+## 2026-11-22 — B5-0304 - retire the mid-project tripwire vacuity check
+
+**Task:** B5-0304 (owner-approved repair; agent id `opencode-hy4-flash-free-restorer-01`). Retire the mid-project vacuity check in `HeadlessUnimplementedTextTripwire`.
+
+**Reason.** The check `unimplemented.size() > 0` ("the tripwire found a non-trivial number of unimplemented cards") was a guard against a vacuous instrument while the project still had unimplemented behaviour cards. All 250 behaviour-class census records are now implemented, so the live count is 0 and the check fails at the project end state. Every substantive assertion passes: census/engine coverage agrees, drift 0, no new unimplemented cards, starter unimplemented 0, and a non-trivial behaviour-bearing set exists. This is completion, not regression.
+
+**Decision.** Keep the guard's intent without depending on live findings. The classification rule is now `wouldFlagUnimplemented(CensusRecord, Set<String>)`, used both by the main join and by a synthetic fixture (`__tripwire_fixture_unimplemented__`, ONE_SHOT, covered=false) that must be classified as unimplemented for the check to pass. The drift, baseline and starter checks are unchanged, and no failing name is added to the AGENTS.md §4 baseline — accepting the name would have permanently disabled the guard. This is an end-state repair, not a re-baseline.
+
+**Verification.** `RUN_TESTS=1 sh compile.sh`, staged JDK 25, `--release 8`: exit 0, 75/75 gate classes, 16/16 tooling probes, Data-Authority PASS, failing-name set empty.
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed.
+
+Rulebook anchor: RB:VI/triggered-effects; RB:I/anatomy-of-a-card.
