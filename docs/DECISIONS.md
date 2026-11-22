@@ -4230,3 +4230,17 @@ RB:VI/triggered-effects (trigger and ability reading), RB:IV/character-cards,
 RB:IV/fleet-cards. Related: B5-0178 (batch precedent), B5-0263 (residual triage and
 the planner-seeding reference), B5-0291 (this seed), B5-0295..B5-0303 (the seeded
 rows).
+
+## 2026-11-22 — B5-0301 - AGENDA_WIN wiring and clause-registry restoration
+
+**Task:** B5-0301 (owner-authorised Planner close-out 2026-11-22; agent id `opencode-hy4-flash-free-planner-01`). Wire the 15 AGENDA_WIN census records and restore a printed-clause registry that `clausesFor` actually consults.
+
+**What was measured before the write.** The census held 292 `covered=true` titles after those 15 flips; the uncovered behaviour-class residual is 96 — CONFLICT_VARIANT 38, RESTRICTION 26, DECK_HAND 20, COST_MODIFIER 6, BESPOKE 6, all other classes 0. The 250 figure in the seed rows (B5-0291) was the residual *at seed time*, not a covered-total target; three DONE batches (B5-0295/0296/0297) had already reduced it to 111. The blocking report's comparison of 277 covered against 250 residual was a category error and is corrected here. A proposal in the same session to revert 221 census flags was rejected and not acted on: 139 of those flips belong to the DONE batches and reverting them would have destroyed their acceptance.
+
+**Decision.** Each of the 15 AGENDA_WIN ids is behaviour-referenced and carries a clause whose kind, magnitude and printed text are derived from `authoritative-premiere-card-data.json`, the designated Source of Truth. Those ids were absent from the decompiled pre-clobber build, so these are new interpretations, not recovered data. `clausesFor` now reads `BEHAVIOUR_CLAUSES` before its generic fallback; the fallback remains for ids without a recovered or printed-text-backed clause and is not evidence of wiring.
+
+**Planner actions.** The stale acceptance clause in B5-0298 through B5-0303 was restated to the measured residual 96 with per-class counts; B5-0295 through B5-0297 retain their original text because they were outside the owner's authorisation and are DONE. B5-0301 was flipped to DONE with `flip-ledger.ps1` after its report existed. This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed.
+
+**Verification.** `RUN_TESTS=1 sh compile.sh` on staged JDK 25: exit 0, 70/70 gate classes, 16/16 tooling probes, Data-Authority Gate PASS, failing-name set empty.
+
+Rulebook anchor: RB:VI/triggered-effects; RB:I/anatomy-of-a-card (printed text as the source of behaviour).
