@@ -48,7 +48,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Accident",
@@ -159,7 +159,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Ashan",
@@ -837,7 +837,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Delenn",
@@ -1405,7 +1405,7 @@
         "COST_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Forced Impairment",
@@ -1631,7 +1631,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Hire Raiders",
@@ -1792,7 +1792,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "In the Line of Duty",
@@ -1821,7 +1821,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Influential Lords",
@@ -2106,7 +2106,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Learning Experience",
@@ -2301,7 +2301,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Marcus Cole",
@@ -2372,7 +2372,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Medical Assistance",
@@ -2799,7 +2799,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Overworked",
@@ -3512,7 +3512,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Self Doubt",
@@ -3756,7 +3756,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Strike Fleet",
@@ -3814,7 +3814,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Susan Ivanova",
@@ -3923,7 +3923,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "The Opposition Rises",

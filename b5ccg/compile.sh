@@ -212,6 +212,7 @@ b5ccg.engine.HeadlessPrintingDiffTriageProbe
 b5ccg.engine.HeadlessB50206TextReconcileProbe
 b5ccg.engine.B50201FleetBatchProbe
 b5ccg.engine.B50217AgendaWinProbe
+b5ccg.engine.B50301AgendaWinProbe
 b5ccg.engine.B50218ConflictVariantBatchProbe
 b5ccg.engine.B50219CostModifierBatchProbe
 b5ccg.engine.B50220DeckHandBatchProbe

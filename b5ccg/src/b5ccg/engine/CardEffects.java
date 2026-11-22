@@ -56,24 +56,74 @@ public final class CardEffects {
         public String getPrintedText() { return printedText; }
     }
 
+    /** Card-id to printed-clause registrations. Registrations are evidence-backed:
+     *  each printedText is taken from authoritative-premiere-card-data.json. */
+    private static final java.util.Map<String, java.util.List<Clause>> BEHAVIOUR_CLAUSES =
+            new java.util.HashMap<String, java.util.List<Clause>>();
+
+    private static void clause(String cardId, ClauseKind kind, int magnitude, String printedText) {
+        java.util.List<Clause> list = BEHAVIOUR_CLAUSES.get(cardId);
+        if (list == null) {
+            list = new java.util.ArrayList<Clause>();
+            BEHAVIOUR_CLAUSES.put(cardId, list);
+        }
+        list.add(new Clause(kind, magnitude, printedText));
+    }
+
+    static {
+        clause("char_miagi_hidoshi", ClauseKind.PAY_2_DIPLOMACY_MODIFY, 1,
+            "For every 2 influence you apply, Miagi Hidoshi gains +1 Diplomacy for the rest of the turn, up to a maximum ability of 10 Diplomacy.");
+        clause("char_drigo", ClauseKind.CHARACTER_ENHANCEMENT_COST_REDUCTION, 2,
+            "You may play character enhancements on Drigo at -2 influence cost.");
+        clause("conf_gunboat_diplomacy", ClauseKind.MARGIN_REWARD, 5,
+            "you gain +1 influence if you win by 5-9, or +2 influence if you win by 10 or more.");
+        clause("conf_gunboat_diplomacy", ClauseKind.TARGET_RACE_INFLUENCE_LOSS, 1,
+            "If successful, players of that race lose 1 influence");
+
+        // B5-0301: AGENDA_WIN batch, printed text from the designated SoT.
+        clause("agenda_a_rising_power", ClauseKind.STAT_MODIFIER, 5,
+            "Rotate this agenda to provide +5 support to any Diplomacy conflict that will give you influence. Count each 10 Diplomacy you have from ready characters you control as +1 power.");
+        clause("agenda_as_it_was_meant_to_be", ClauseKind.TRIGGERED, 1,
+            "Your ambassador gains a Destiny Mark each time you initiate and win a conflict. Count each character you control with a Destiny Mark as 1 power.");
+        clause("agenda_defense_in_depth", ClauseKind.STAT_MODIFIER, 2,
+            "All of your fleets gain +2 Military while you are the target of a Military conflict. All of your locations gain +5 Military.");
+        clause("agenda_forced_evolution", ClauseKind.INFLUENCE_TRANSFER_TO_B5, 1,
+            "You may transfer 1 influence per turn to the Shadows.");
+        clause("agenda_higher_calling", ClauseKind.STAT_MODIFIER, 4,
+            "Your ambassador gains +4 to each of his abilities while participating in any conflict which can result in your faction gaining a Destiny Mark.");
+        clause("agenda_imperialism", ClauseKind.STAT_MODIFIER, 2,
+            "Your ambassador gains +2 Leadership. Gain +2 influence for each location you capture. Lose 2 influence if a location you control is captured.");
+        clause("agenda_infiltrate_and_exploit", ClauseKind.INITIATION_COST_CONFLICT, 5,
+            "Apply 5 influence to initiate an Intrigue conflict. Choose one of the following goals, which will occur if successful: Gain +1 influence; Your target loses 1 influence.");
+        clause("agenda_leading_the_races", ClauseKind.COST_REDUCTION, 1,
+            "For each Destiny Mark your ambassador has, the cost for you to sponsor any character is reduced by 1.");
+        clause("agenda_maintain_the_peace", ClauseKind.STAT_MODIFIER, 20,
+            "You must have at least 20 Military in ready fleets to sponsor this agenda. Each turn no Military conflict resolves, place a peace token on this agenda. Count each peace token as 1 power.");
+        clause("agenda_meddling_with_others", ClauseKind.INITIATION_COST_CONFLICT, 5,
+            "Apply 5 influence to initiate one conflict against a target race: Intrigue: If successful, the target's unrest increases by 1. Diplomacy: If successful, factions of the target race lose 1 influence.");
+        clause("agenda_order_above_all", ClauseKind.INFLUENCE_TRANSFER_TO_B5, 1,
+            "You may transfer 1 influence per turn to the Vorlons.");
+        clause("agenda_seizing_advantage", ClauseKind.INITIATION_COST_CONFLICT, 5,
+            "Pay 5 influence (in addition to other conflict requirements) to play a conflict card from another player's discard pile.");
+        clause("agenda_strength_in_adversity", ClauseKind.STAT_MODIFIER, 0,
+            "Rotate this agenda to apply support or opposition to any conflict. The amount applied is equal to the difference between the highest player influence rating minus your influence rating.");
+        clause("agenda_support_of_the_mighty", ClauseKind.COST_REDUCTION, 2,
+            "Your cost to sponsor any character with an ability of 6 or higher is reduced by 2.");
+        clause("agenda_the_hope_of_peace", ClauseKind.STAT_MODIFIER, 1,
+            "Each character you control gains +1 Diplomacy. Count every 4 points of Babylon 5's influence as 1 power.");
+    }
+
+    /** Registered printed clauses, keyed by card id. */
+    public static java.util.Map<String, java.util.List<Clause>> behaviourClauses() {
+        return java.util.Collections.unmodifiableMap(BEHAVIOUR_CLAUSES);
+    }
+
     public static java.util.List<Clause> clausesFor(String cardId) {
         java.util.List<Clause> out = new java.util.ArrayList<Clause>();
         if (cardId == null || !behaviourReferences().contains(cardId)) return out;
-        if (cardId.equals("char_miagi_hidoshi")) {
-            out.add(new Clause(ClauseKind.PAY_2_DIPLOMACY_MODIFY, 1,
-                "For every 2 influence you apply, Miagi Hidoshi gains +1 Diplomacy for the rest of the turn, up to a maximum ability of 10 Diplomacy."));
-            return out;
-        }
-        if (cardId.equals("char_drigo")) {
-            out.add(new Clause(ClauseKind.CHARACTER_ENHANCEMENT_COST_REDUCTION, 2,
-                "You may play character enhancements on Drigo at -2 influence cost."));
-            return out;
-        }
-        if (cardId.equals("conf_gunboat_diplomacy")) {
-            out.add(new Clause(ClauseKind.MARGIN_REWARD, 5,
-                "you gain +1 influence if you win by 5-9, or +2 influence if you win by 10 or more."));
-            out.add(new Clause(ClauseKind.TARGET_RACE_INFLUENCE_LOSS, 1,
-                "If successful, players of that race lose 1 influence"));
+        java.util.List<Clause> registered = BEHAVIOUR_CLAUSES.get(cardId);
+        if (registered != null && !registered.isEmpty()) {
+            out.addAll(registered);
             return out;
         }
         out.add(new Clause(ClauseKind.STAT_MODIFIER, 0, ""));
@@ -2201,6 +2251,22 @@ public final class CardEffects {
         CHARACTER_BEHAVIOUR_REFERENCES.add("event_you_are_not_ready");
         CHARACTER_BEHAVIOUR_REFERENCES.add("event_you_know_my_reputation");
         CHARACTER_BEHAVIOUR_REFERENCES.add("char_zack_allen");
+        // B5-0301: AGENDA_WIN batch (15 cards, printed text from the designated SoT).
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_a_rising_power");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_as_it_was_meant_to_be");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_defense_in_depth");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_forced_evolution");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_higher_calling");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_imperialism");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_infiltrate_and_exploit");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_leading_the_races");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_maintain_the_peace");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_meddling_with_others");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_order_above_all");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_seizing_advantage");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_strength_in_adversity");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_support_of_the_mighty");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_the_hope_of_peace");
     }
     /** B5-0004 / WP-03: Deluxe-only ambassador text changes (D5 Deluxe-governs).
      *  These five ids have no Premiere behaviour table entry because their
