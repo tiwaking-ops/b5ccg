@@ -217,7 +217,7 @@
       "class": "COST_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Backroom Dealing",
@@ -450,7 +450,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Chrysalis",
@@ -506,7 +506,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Commerce Raiding",
@@ -619,7 +619,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Consolidated Position",
@@ -895,7 +895,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Dhaliri",
@@ -904,7 +904,7 @@
       "class": "COST_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Diplomatic Advantage",
@@ -1040,7 +1040,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Drazi Sunhawk",
@@ -1244,7 +1244,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Extended Contacts",
@@ -1318,7 +1318,7 @@
       "class": "COST_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Fleet Support Base",
@@ -1535,7 +1535,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Growth in Chaos",
@@ -1573,7 +1573,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Hate Crime",
@@ -1687,7 +1687,7 @@
       "class": "COST_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Human Agent",
@@ -2023,7 +2023,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Ko'Dath",
@@ -2115,7 +2115,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Left Vulnerable",
@@ -2166,7 +2166,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Lockdown",
@@ -2390,7 +2390,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Merchandising B5",
@@ -2553,7 +2553,7 @@
       "class": "COST_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Muddy the Waters",
@@ -2710,7 +2710,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "News of Galactic Import",
@@ -2719,7 +2719,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Nightmares",
@@ -2788,7 +2788,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Order Above All",
@@ -3218,7 +3218,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Refugees",
@@ -3373,7 +3373,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Sanctions",
@@ -3617,7 +3617,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Sleeper Personality",
@@ -3669,7 +3669,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Special Ops",
@@ -4078,7 +4078,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Upgraded Defenses",
@@ -4275,7 +4275,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Who Are You?",

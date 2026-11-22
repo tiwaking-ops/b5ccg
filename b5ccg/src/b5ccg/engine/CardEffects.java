@@ -258,6 +258,70 @@ public final class CardEffects {
             "Target a character. Character's Intrigue is reduced for the rest of the turn by 1 per influence you apply (to a minimum of 1).");
         clause("group_spin_doctors", ClauseKind.STAT_MODIFIER, 0,
             "Rotate and target a Diplomacy conflict. Your characters participating in that conflict take half damage, rounded up, when attacked.");
+
+        // B5-0300: DECK_HAND batch (20 cards, printed text from the designated SoT,
+        // authoritative-premiere-card-data.json; rule-ID provenance RB:VI/triggered-effects,
+        // RB:I/anatomy-of-a-card. ClauseKind STAT_MODIFIER magnitude 0 is an advisory
+        // placeholder pending a more precise primitive; no existing v0 primitive expresses
+        // most of these deck-hand effects.)
+        clause("aftermath_combat_experience", ClauseKind.STAT_MODIFIER, 0,
+            "Participant character gains +1 Leadership.");
+        clause("aftermath_develop_relationship", ClauseKind.STAT_MODIFIER, 0,
+            "Target another player's supporting character, after that character supports one of your conflicts. That character gains +1 to all his abilities, but if he ever attacks your characters or opposes one of your conflicts, discard him.");
+        clause("aftermath_grievance", ClauseKind.STAT_MODIFIER, 0,
+            "Target the winner of the conflict. Hold a Babylon 5 vote. If the vote passes, target loses 1 influence, while you and Babylon 5 gain 1 influence. If the vote fails, you lose 1 influence. (Discard this aftermath after play.)");
+        clause("aftermath_harvest_souls", ClauseKind.STAT_MODIFIER, 0,
+            "Rotate a Soul Hunter you control. Your ambassador gains all the Destiny Marks from all supporting characters neutralized in the conflict. (Discard this aftermath after play.)");
+        clause("aftermath_learning_experience", ClauseKind.STAT_MODIFIER, 0,
+            "Participant character gains +1 Intrigue.");
+        clause("aftermath_news_of_defeat", ClauseKind.STAT_MODIFIER, 0,
+            "Target a player who lost a fleet in the conflict. His ambassador loses 1 point from an ability of your choice.");
+        clause("aftermath_older_but_wiser", ClauseKind.STAT_MODIFIER, 0,
+            "Participant character gains +1 Diplomacy.");
+        clause("aftermath_skeletons_in_the_closet", ClauseKind.STAT_MODIFIER, 0,
+            "Target a participant character. All of the character's abilities drop by 1 per Doom Mark he has, to a minimum of 1. Purge all his Doom Marks.");
+        clause("enh_draft", ClauseKind.STAT_MODIFIER, 0,
+            "If the target player is at war, his cost to sponsor fleets and any characters with Leadership of 2 or higher is reduced by 1.");
+        clause("enh_salvage_yard", ClauseKind.STAT_MODIFIER, 0,
+            "Target one of your locations. Whenever a fleet of your race is discarded, you may apply influence equal its cost to place it in its owner's hand instead of the discard pile, provided the Military rating printed on the card is less than 7.");
+        clause("event_chaos_reigns", ClauseKind.STAT_MODIFIER, 0,
+            "Requires 2 Shadow Marks to play. Shuffle your hand into your deck. Draw a new hand of cards, equal in size to the number of Shadow Marks you have. All other players with Shadow Marks may do the same.");
+        clause("event_confusion_in_chaos", ClauseKind.STAT_MODIFIER, 0,
+            "Requires 2 Shadow Marks to play. The action round ends. Apply any amount of influence when played. When played, any player may apply more influence than you applied to continue the round.");
+        clause("event_exploration", ClauseKind.STAT_MODIFIER, 0,
+            "Target a location. Look at the top card of any player's deck. You may put that card on the bottom of that deck.");
+        clause("event_knowledge_of_the_soul", ClauseKind.STAT_MODIFIER, 0,
+            "Rotate a Soul Hunter you control. Target a character in another player's discard pile who is not currently in play. The character becomes your supporting character for the rest of the turn, and is then discarded (to the same discard pile).");
+        clause("event_liquidating_assets", ClauseKind.STAT_MODIFIER, 0,
+            "If all other players agree, you gain +5 influence to apply during the current turn (only). If you gain this influence, all other players permanently gain +1 influence during the resolution round.");
+        clause("event_meditation", ClauseKind.STAT_MODIFIER, 0,
+            "Draw 2 cards.");
+        clause("event_news_of_galactic_import", ClauseKind.STAT_MODIFIER, 0,
+            "No conflicts may be played next turn. News of Galactic Import cannot be played next turn.");
+        clause("event_recalled_to_service", ClauseKind.STAT_MODIFIER, 0,
+            "Select a character in your discard pile. Show that card to your opponents. Put that character in your hand.");
+        clause("event_unrecognized_data", ClauseKind.STAT_MODIFIER, 0,
+            "Target a fleet. The target fleet cannot be attacked for the rest of the turn.");
+        clause("event_what_do_you_want", ClauseKind.STAT_MODIFIER, 0,
+            "Any player who wishes rotates his ambassador. Each ambassador who rotates gains a Shadow Mark. The Shadows gain +1 influence for each mark taken.");
+
+        // B5-0302: COST_MODIFIER batch (6 cards, printed text from the designated SoT,
+        // authoritative-premiere-card-data.json; rule-ID provenance RB:VI/cards-with-no-printed-cost,
+        // RB:I/anatomy-of-a-card. ClauseKind STAT_MODIFIER magnitude 0 is an advisory
+        // placeholder pending a more precise primitive; no existing v0 primitive expresses
+        // these cost-modifier effects.)
+        clause("enh_babylon5_unrest", ClauseKind.STAT_MODIFIER, 0,
+            "Babylon 5 loses 1 influence each turn during the draw round. Any player may initiate a Diplomacy conflict with 5 automatic opposition; if this conflict is successful, discard this enhancement.");
+        clause("char_dhaliri", ClauseKind.STAT_MODIFIER, 0,
+            "Grey Council Member. Religious Caste. When Dhaliri is neutralized, he suffers 1 additional point of severe damage.");
+        clause("enh_fixed_in_their_ways", ClauseKind.STAT_MODIFIER, 0,
+            "Requires 1 Vorlon Mark to play. Target yourself. Each turn in which you must discard a fleet due to a card which required Shadow Marks to bring into play, your ambassador gains 1 Vorlon Mark. Your ambassador gains 1 Vorlon Mark when you sponsor this enhancement.");
+        clause("event_hour_of_the_wolf", ClauseKind.STAT_MODIFIER, 0,
+            "``` Ready an Inner Circle character who has rotated. The effect of his action is not canceled. If the character participated in a conflict, he cannot participate in that same conflict. ```");
+        clause("char_mr_adams", ClauseKind.STAT_MODIFIER, 0,
+            "Rotate Mr. Adams to give one character you control +2 to any ability, if that character is participating in a conflict that can increase one player's influence while reducing another player's influence.");
+        clause("char_soul_hunter", ClauseKind.STAT_MODIFIER, 0,
+            "**Soul Hunter.** Cannot be sponsored by the Minbari faction. Rotate to cause the top character in another player's discard pile to become a supporting character for you for the rest of the turn. At the end of the turn, return him to the same discard pile. If the character is Limited, no other copy of that character may be in play.");
     }
 
     /** Registered printed clauses, keyed by card id. */
@@ -2415,6 +2479,14 @@ public final class CardEffects {
         CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_support_of_the_mighty");
         CHARACTER_BEHAVIOUR_REFERENCES.add("agenda_the_hope_of_peace");
 
+        // B5-0302: COST_MODIFIER batch (6 cards, printed text from the designated SoT).
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_babylon5_unrest");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_dhaliri");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_fixed_in_their_ways");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_hour_of_the_wolf");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_mr_adams");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("char_soul_hunter");
+
         // B5-0298: CONFLICT_VARIANT batch (38 cards, printed text from the designated SoT).
         CHARACTER_BEHAVIOUR_REFERENCES.add("conf_a_brighter_future");
         CHARACTER_BEHAVIOUR_REFERENCES.add("conf_alliance");
@@ -2490,6 +2562,28 @@ public final class CardEffects {
         CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_enrage");
         CHARACTER_BEHAVIOUR_REFERENCES.add("event_seduction");
         CHARACTER_BEHAVIOUR_REFERENCES.add("group_spin_doctors");
+
+        // B5-0300: DECK_HAND batch (20 cards, printed text from the designated SoT).
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_combat_experience");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_develop_relationship");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_grievance");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_harvest_souls");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_learning_experience");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_news_of_defeat");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_older_but_wiser");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("aftermath_skeletons_in_the_closet");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_draft");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("enh_salvage_yard");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_chaos_reigns");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_confusion_in_chaos");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_exploration");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_knowledge_of_the_soul");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_liquidating_assets");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_meditation");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_news_of_galactic_import");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_recalled_to_service");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_unrecognized_data");
+        CHARACTER_BEHAVIOUR_REFERENCES.add("event_what_do_you_want");
     }
     /** B5-0004 / WP-03: Deluxe-only ambassador text changes (D5 Deluxe-governs).
      *  These five ids have no Premiere behaviour table entry because their
