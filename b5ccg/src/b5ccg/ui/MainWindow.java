@@ -2890,10 +2890,20 @@ public class MainWindow extends JFrame implements RoundEndCallback {
         // window. Pass ends the elective buys and releases the engine to
         // victory check; without it the observable Draw phase could never
         // end. Same submitHumanAction(GameAction.pass()) path as above.
+        // B5-0271 safety net: the last term no longer routes through the UI's
+        // own join predicate. While the ENGINE's join wait is live, PASS is a
+        // legal decline (submitHumanAction releases the window on PASS,
+        // B5-0162), so the button lights even when hasValidJoinCard is false
+        // — a seat with no committable card keeps a decline path whatever any
+        // predicate says. The engine now skips the window in that case
+        // (GameController, B5-0271), so this term is normally unreachable;
+        // it exists so the two gates can never again disagree into a
+        // control-less wait.
         passButton.setEnabled(((phase == GamePhase.ACTION) && myTurn)
                               || ((phase == GamePhase.CONFLICT) && myTurn)
                               || attackWindow
                               || joiningConflict
+                              || MainWindow.this.controller.isWaitingForHumanConflictJoin()
                               || MainWindow.this.controller.isWaitingForHumanDrawEnd());
 
         // B5-0328 F4: split Play/Initiate — enablement lives in one authority,
@@ -3645,26 +3655,18 @@ public class MainWindow extends JFrame implements RoundEndCallback {
      * a conflict they cannot meaningfully participate in.
      */
     private boolean hasValidJoinCard(Player p, Conflict conflict) {
-        if (p == null || conflict == null || conflict.getCard() == null) return false;
-        Participation part = conflict.getCard().getParticipation();
-        if (part == null || part.getCardTypes().isEmpty()) return true; // no restriction
-        // Check fleets
-        for (Card c : p.getFleets()) {
-            if (part.allowsCardType(c) && c.canActAfterNeutralization()
-                    && !c.isRotated() && !c.isFaceDown()) return true;
-        }
-        // Leaders (characters that can commit alongside fleets)
-        if (part.isLeadersIncluded()) {
-            for (Card c : p.getInnerCircle()) {
-                if (part.allowsCardType(c) && c.canActAfterNeutralization()
-                        && !c.isRotated() && !c.isFaceDown()) return true;
-            }
-            for (Card c : p.getSupportingRole()) {
-                if (part.allowsCardType(c) && c.canActAfterNeutralization()
-                        && !c.isRotated() && !c.isFaceDown()) return true;
-            }
-        }
-        return false;
+        // B5-0271: one shared predicate. The engine decides whether the join
+        // window opens; the UI lights the controls that can answer it. Both
+        // now read RulesEngine.hasCommittableJoinCard (Conflict.canCommitCard
+        // underneath), so the two gates cannot drift — before this row the UI
+        // held a stricter card test than the engine's window-open gate, and a
+        // seat with no committable card got a window whose every exit
+        // (picker, Pass, Force Continue) was dark. The old local copy is kept
+        // only as history; the hand-rolled fleet/leaders scan it carried
+        // duplicated canCommitCard's filters and had already started to
+        // diverge (it returned false for war conflicts, where canCommitCard
+        // accepts any ready card).
+        return rules.hasCommittableJoinCard(p, conflict);
     }
 
     /**

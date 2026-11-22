@@ -1,0 +1,1590 @@
+{
+    "annotations":  [
+                        {
+                            "id":  "de_char_shal_mayan",
+                            "title":  "Shal Mayan",
+                            "text":  "Minbari character. Supporting role only. (Deluxe text change: Shal Mayan now also adds 1 to your Diplomacy when in Supporting Role.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_char_durog",
+                            "title":  "Du\u0027Rog",
+                            "text":  "Narn character. Supporting role only. Du\u0027Rog may join Intrigue conflicts. (Deluxe text change: Du\u0027Rog may now also join Diplomacy conflicts.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_char_khamak",
+                            "title":  "Kha\u0027Mak",
+                            "text":  "While Kha\u0027Mak is in your Inner Circle, once per round you may cancel one opponent\u0027s Event card by discarding a card. (Deluxe text change: may cancel any non-Aftermath card, not just Events.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_char_tupari",
+                            "title":  "Tu\u0027Pari",
+                            "text":  "Thenta Makur assassin. When Tu\u0027Pari participates in an Intrigue conflict, if you win, the losing player must discard one character from their Inner Circle. (Deluxe text change: the discarded character may be chosen by the winner, not the loser.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_char_cynthia_torqueman",
+                            "title":  "Cynthia Torqueman",
+                            "text":  "ISN reporter. While in Inner Circle, once per round you may force one opponent to reveal the top card of their draw pile. (Deluxe text change: also forces opponent to reveal if the card is in their hand.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_char_elric",
+                            "title":  "Elric",
+                            "text":  "Technomage. May be recruited by any faction. While in Inner Circle, once per game you may return all cards in your discard pile to your draw pile (shuffle). (Deluxe text change: clarified this ability may only trigger once per game even if Elric leaves and returns.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_char_marcus_cole",
+                            "title":  "Marcus Cole",
+                            "text":  "Ranger. May be recruited by any faction. While in Inner Circle, your Military conflicts gain +2 and your Intrigue conflicts gain +1. (Deluxe text change: Leadership stat increased from 4 to 5.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_char_mr_adams",
+                            "title":  "Mr. Adams",
+                            "text":  "Neutral character. While in Inner Circle, opponents\u0027 Event cards targeting you cost 1 extra Influence. (Deluxe text change: now also includes Aftermath cards.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_char_kosh_naranek",
+                            "title":  "Kosh Naranek",
+                            "text":  "Vorlon Ambassador. May be recruited by any faction. While in Inner Circle, all your Diplomacy conflicts gain +2. Kosh Naranek cannot be damaged or discarded by card effects. (Deluxe text change: Psi bonus clarified to also apply to Psi conflicts.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_fleet_grey_council_fleet",
+                            "title":  "Grey Council Fleet",
+                            "text":  "Minbari War Cruisers commanded by the Grey Council. This fleet\u0027s Military value cannot be reduced by card effects. (Deluxe text change: also immune to Enhancement cards played by opponents.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_fleet_warleaders_fleet",
+                            "title":  "Warleader\u0027s Fleet",
+                            "text":  "Warleader Shakiri\u0027s personal command. +2 Military when Warleader Shakiri is in play. (Deluxe text change: bonus is now unconditional +3 Military.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_fleet_ipsha_battleglobe",
+                            "title":  "Ipsha Battleglobe",
+                            "text":  "Ipsha warships. May be played by any faction. May participate in both Military and Diplomacy conflicts. (Deluxe text change: Diplomacy bonus is now +1 instead of +0.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_agenda_defense_in_depth",
+                            "title":  "Defense in Depth",
+                            "text":  "Win Condition: Reach 20 Influence. Ongoing: When an opponent targets your character with a conflict, you may rotate this Agenda to add 2 to your defense total. (Deluxe text change: bonus increases to 3 when defending your ambassador.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_agenda_finish_the_war",
+                            "title":  "Finish the War",
+                            "text":  "Minbari only. Win Condition: Reach 20 Influence. Ongoing: Your Military conflicts against Human players gain +3. (Deluxe text change: now also applies to Military conflicts against Centauri.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_agenda_imperialism",
+                            "title":  "Imperialism",
+                            "text":  "Win Condition: Reach 20 Influence. Ongoing: Your Military conflicts reward 1 additional Influence when won. (Deluxe text change: also applies when you support the winner of a Military conflict.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_agenda_infiltrate_and_exploit",
+                            "title":  "Infiltrate and Exploit",
+                            "text":  "Win Condition: Reach 20 Influence. Ongoing: Gain 1 Influence whenever an opponent plays an Event card. (Deluxe text change: also triggers when opponent plays an Aftermath card.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_agenda_knowledge_is_power",
+                            "title":  "Knowledge is Power",
+                            "text":  "Win Condition: Reach 20 Influence. Ongoing: Once per round, draw 1 extra card. (Deluxe text change: draw 2 extra cards if you have 3 or more characters in Inner Circle.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_agenda_leading_the_races",
+                            "title":  "Leading the Races",
+                            "text":  "Human only. Win Condition: Reach 20 Influence. Ongoing: Gain 1 Influence whenever you initiate a conflict that another player joins as a supporter. (Deluxe text change: gain 2 Influence if 2 or more players join.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_agenda_meddling_with_others",
+                            "title":  "Meddling with Others",
+                            "text":  "Win Condition: Reach 20 Influence. Ongoing: When an opponent wins a conflict by more than 3, gain 1 Influence. (Deluxe text change: threshold reduced from 3 to 2.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_agenda_peace_in_our_time",
+                            "title":  "Peace In Our Time",
+                            "text":  "Win Condition: Reach 20 Influence. Ongoing: Gain 1 Influence for each round in which no Military conflict occurs. (Deluxe text change: must survive the full round without military conflict, not just your turn.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_agenda_servants_of_order",
+                            "title":  "Servants of Order",
+                            "text":  "Minbari only. Win Condition: Have the most characters in your Inner Circle. Ongoing: At the start of each round, if you have 3 or more characters in your Inner Circle, gain 1 Influence. (Deluxe text change: threshold reduced to 2 characters.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_agenda_strength_in_adversity",
+                            "title":  "Strength in Adversity",
+                            "text":  "Win Condition: Reach 20 Influence. Ongoing: Gain 1 Influence whenever one of your characters is damaged in a conflict. (Deluxe text change: now also triggers when your ambassador is damaged.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_agenda_support_of_the_mighty",
+                            "title":  "Support of the Mighty",
+                            "text":  "Win Condition: Reach 20 Influence. Ongoing: When you support another player\u0027s conflict, gain 1 Influence if that player wins. (Deluxe text change: gain 2 Influence if your support was the deciding factor.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_agenda_total_war",
+                            "title":  "Total War",
+                            "text":  "Win Condition: Have strictly more total Military than every other player. Ongoing: Your fleets gain +1 Military. You may not play Diplomacy conflict cards. (Deluxe text change: restriction now also prohibits playing Diplomacy Aftermath cards.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_alliance",
+                            "title":  "Alliance",
+                            "text":  "Target another race with whom you have a mutual tension of 1 and no Alliance. If successful, there is a state of Alliance between your two races. You each gain +1 influence for each 5 influence your ally has. If your two races ever go to war, the state of Alliance ends and you each lose 1 influence for each 5 influence your ally has. (Deluxe text change: supporter gains 1 Influence regardless of outcome.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_attacking_pawns",
+                            "title":  "Attacking Pawns",
+                            "text":  "Your ambassador gains a Doom Mark. Target another player\u0027s supporting character. If you succeed by 5 or more, discard the target character. If you succeed by 10 or more, gain +1 influence. (Deluxe text change: winner may discard 1 card from the hand they view.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_bio_weapon_discovery",
+                            "title":  "Bio-Weapon Discovery",
+                            "text":  "Target one fleet you control. If you win by 5 or more, this conflict becomes a fleet enhancement for that fleet. During each ready round, place a bio-weapon token on the fleet. The target fleet gains +1 Military for each bio-weapon token to a maximum of +5. If you lose by 5 or more, discard one supporting or non-ambassador Inner Circle character. (Deluxe text change: loser also loses 1 Influence.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_black_market",
+                            "title":  "Black Market",
+                            "text":  "Your ambassador gains a Doom Mark. If successful, this card becomes a faction enhancement which reduces the cost for you to play or sponsor any card by 1 for each Inner Circle character you rotate when playing the card (including the sponsor). (Deluxe text change: winner may instead gain 3 Influence and not draw a card.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_blockade",
+                            "title":  "Blockade",
+                            "text":  "Target one race with whom you have a tension of 4 or 5. If successful, reduce the influence rating of all factions of the target race to the level at which they began the turn (to a minimum of 10). Those factions cannot gain any more influence this turn, and this conflict is returned to your hand. (Deluxe text change: loser\u0027s fleets must also be rotated.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_border_raid",
+                            "title":  "Border Raid",
+                            "text":  "Target another faction. Only the following cards can participate in this conflict: One fleet from you and your target, and leaders for those fleets. If this conflict is uncontested, the target loses 1 influence. If you win by 5 or more, gain +1 influence. Tensions between your two races increase by 1. (Deluxe text change: winner may also seize control of a contested Location card.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_complete_support",
+                            "title":  "Complete Support",
+                            "text":  "Each character of your race gains +1 Diplomacy while this conflict is being resolved. If this conflict succeeds by at least five times your unrest, alter one of your tensions to any level you desire. (Deluxe text change: players who neither support nor oppose lose 1 Influence.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_condemn_deportations",
+                            "title":  "Condemn Deportations",
+                            "text":  "Target another race. If this conflict is successful, the tensions of all races toward the target race increase by 1. If any race was already at 5 tension toward the target race when this tension increase occurred, each faction of the target race loses 1 influence. (Deluxe text change: loser also cannot initiate Diplomacy conflicts next round.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_extreme_sanction",
+                            "title":  "Extreme Sanction",
+                            "text":  "Your ambassador gains a Doom Mark. Target a supporting character of another faction. If successful, apply influence equal to the target character’s cost. Remove the character from play. (If limited, no copy of that character can reenter play). (Deluxe text change: threshold now includes character bonuses from Enhancements.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_gunboat_diplomacy",
+                            "title":  "Gunboat Diplomacy",
+                            "text":  "Target another race. If successful, players of that race lose 1 influence, and you gain +1 influence if you win by 5-9, or +2 influence if you win by 10 or more. If unsuccessful, exchange recipients of these effects. If one or more fleet attacks occur, Babylon 5 loses 1 influence and all players\u0027 tensions grow by 1 toward the race of the fleet that first attacked. (Deluxe text change: now also allows combining half the Leadership value with Military, rounded down.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_hate_crime",
+                            "title":  "Hate Crime",
+                            "text":  "Target another player\u0027s supporting character. For each 5 strength by which this conflict succeeds, Babylon 5 loses 1 influence. If you succeed by 10 or more, discard target supporting character. (Deluxe text change: loser also must discard 1 card.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_humanitarian_aid",
+                            "title":  "Humanitarian Aid",
+                            "text":  "Target a race that was the target of a won war conflict last turn. If successful, Babylon 5 gains +2 influence, and each faction of the target race gains +1 influence. (Deluxe text change: winner may heal up to 2 characters if they won by 5 or more.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_loss_of_support",
+                            "title":  "Loss of Support",
+                            "text":  "Target a player who has an unrest of 3 or more. If successful, the target must discard one group of your choice. (Deluxe text change: loser may not play Event cards until end of round.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_neutrality_treaty",
+                            "title":  "Neutrality Treaty",
+                            "text":  "Target another race with whom you have no state of Neutrality. Characters of your two races apply double diplomacy during resolution. If successful, there is a state of Neutrality between your two races. Characters and fleets of your races cannot attack each other. Any player of your two races may cancel the state of Neutrality during any draw round. (Deluxe text change: loser also cannot play Conflict cards next round.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_non_aggression_pact",
+                            "title":  "Non-Aggression Pact",
+                            "text":  "Target 2 races with mutual tensions of 2 or less not in a state of Non-Aggression. If successful, there is a state of Non-Aggression between the two races, and Babylon 5 gains +1 influence. Factions of the two races cannot target each other with Military conflicts, and fleets of the two races cannot attack each other. The Non-Aggression state ends if either race\u0027s tension toward the other is at 4 or more. (Deluxe text change: pact lasts two rounds instead of one.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_raid_shipping",
+                            "title":  "Raid Shipping",
+                            "text":  "Babylon 5 loses 1 influence. Target one race toward whom you have a tension of at least 3. If successful, factions of the target race lose 1 influence. There is an additional Intrigue conflict. If you do not succeed at the Intrigue conflict, all players\u0027 tensions toward your race increase by 1. (Deluxe text change: steal 2 Influence if winner\u0027s Military exceeded loser\u0027s by 4 or more.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_sabotage",
+                            "title":  "Sabotage",
+                            "text":  "Target a fleet controlled by another player. The fleet\u0027s Military during resolution is applied as opposition to this conflict. If successful, the fleet takes damage equal to the amount by which you succeeded. (Deluxe text change: loser must rotate all fleets if they lost by 5 or more.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_shadow_assault",
+                            "title":  "Shadow Assault",
+                            "text":  "Requires three Shadow Marks to play. Target a location controlled by a player of another race. Shadows support the conflict with strength equal to Shadow influence. If successful, you may discard the location, or you may rotate one fleet to start a war against the location\u0027s owner and you capture the location. (Deluxe text change: bonus reduced to +2 but now applies to all your fleets, not just one.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_sponsor_rebels",
+                            "title":  "Sponsor Rebels",
+                            "text":  "Target one location. Apply the location\u0027s Military divided by 5 as opposition. If successful, the location is neutralized, and takes severe damage equal to the amount by which the conflict succeeded. The location heals as an Inner Circle character until unneutralized. If you fail, your ambassador gains 2 Doom Marks. (Deluxe text change: loser also loses 1 Influence for each Group card in play.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_telepathic_scan",
+                            "title":  "Telepathic Scan",
+                            "text":  "Target another player. If successful, the target player must show you a number of random cards from his hand equal to the base Psi score of the character you first rotated to support the conflict (up to his entire hand). Select and discard one of the cards. (Deluxe text change: winner may also discard 1 card from the viewed hand.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_test_their_mettle",
+                            "title":  "Test Their Mettle",
+                            "text":  "Target a faction of another race. Characters of your two races apply double Diplomacy during resolution. Your target may choose (at initiation) to allow Military to support and oppose this conflict. If successful, gain +1 influence, and if you win by 5 or more your target loses 1 influence. If unsuccessful, exchange recipients of these effects. (Deluxe text change: loser also loses 1 Influence.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_conf_trade_pact",
+                            "title":  "Trade Pact",
+                            "text":  "Target another race with whom you have a mutual tension of 3 or less and no Free Trade state. Characters of your two races apply double Diplomacy during resolution. If successful, there exists a state of Free Trade between your two races. While this state is in effect, factions of your two races each have +1 influence rating. (Deluxe text change: winner may also look at one opponent\u0027s hand.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_concealed_weapon",
+                            "title":  "Concealed Weapon",
+                            "text":  "Attach to a Character. Once per conflict, rotate this Enhancement to add 2 to your Intrigue total. (Deluxe text change: may now be used in Psi conflicts as well.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_covert_allies",
+                            "title":  "Covert Allies",
+                            "text":  "Attach to a Character. That character gains +2 to all stats. (Deluxe text change: character also cannot be targeted by Aftermath cards.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_latent_telepath",
+                            "title":  "Latent Telepath",
+                            "text":  "Attach to a Character. That character gains +2 Psi and may participate in Psi conflicts. (Deluxe text change: Psi bonus increased from +2 to +3.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_luxuries_of_homeworld",
+                            "title":  "Luxuries of Homeworld",
+                            "text":  "Attach to a Character. That character gains +2 Diplomacy. Once per round, you may spend 1 Influence to prevent this character from being rotated. (Deluxe text change: cost reduced to 0 Influence once per game.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_overworked",
+                            "title":  "Overworked",
+                            "text":  "Attach to an opponent\u0027s Character. That character is rotated at the start of each round. The opponent must spend 1 extra Influence to unrotate it. (Deluxe text change: character also loses 1 from all stats while this Enhancement is attached.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_power_posturing",
+                            "title":  "Power Posturing",
+                            "text":  "Attach to a Character. That character gains +3 Leadership. While this Enhancement is in play, your Military conflicts gain +1. (Deluxe text change: Military bonus increased to +2.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_pulling_strings",
+                            "title":  "Pulling Strings",
+                            "text":  "Attach to a Character. That character gains +1 to all stats. (Deluxe text change: character also draws 1 card when this Enhancement first enters play.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_working_relationship",
+                            "title":  "Working Relationship",
+                            "text":  "Attach to a Character. That character gains +2 Diplomacy. Once per round you may use this character\u0027s Diplomacy to support another player\u0027s Diplomacy conflict. (Deluxe text change: may now also use their Intrigue in Intrigue conflicts.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_isolationism",
+                            "title":  "Isolationism",
+                            "text":  "Faction Enhancement. Your characters cannot be targeted by Psi conflicts. Your Psi conflicts gain -1. (Deluxe text change: -1 penalty is removed; now only grants immunity.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_vital_interests",
+                            "title":  "Vital Interests",
+                            "text":  "Faction Enhancement. Once per round, you may spend 2 Influence to force all other players to support or oppose a conflict you initiate. (Deluxe text change: cost reduced to 1 Influence.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_mass_drivers",
+                            "title":  "Mass Drivers",
+                            "text":  "Attach to a Fleet. That fleet gains +3 Military. If you win a Military conflict with this fleet, the loser also loses 1 additional Influence. (Deluxe text change: loser also loses a Location if they control one.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_commerce_raiding",
+                            "title":  "Commerce Raiding",
+                            "text":  "Global Enhancement. At the start of each round, each player with no Location cards in play loses 1 Influence. (Deluxe text change: players with exactly one Location lose 0; players with none lose 2.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_enh_salvage_yard",
+                            "title":  "Salvage Yard",
+                            "text":  "Attach to a Location card. Once per round, you may take a Fleet card from your discard pile and put it into play at half its Military value (rounded down). (Deluxe text change: may now bring back any fleet at full value once per game.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_armistice",
+                            "title":  "Armistice",
+                            "text":  "Play before a conflict resolves. Cancel one Military conflict. No Aftermath cards may be played. (Deluxe text change: the player who played Armistice gains 1 Influence.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_coordinated_fire",
+                            "title":  "Coordinated Fire",
+                            "text":  "Play during a Military conflict you are involved in. Add 2 to your fleet Military total for each fleet you have committed to this conflict. (Deluxe text change: minimum bonus is now 2 even with one fleet.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_defame_ambassador",
+                            "title":  "Defame Ambassador",
+                            "text":  "Play any time. One opponent\u0027s ambassador loses 2 Diplomacy until the end of the round. (Deluxe text change: target also loses 1 Influence.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_early_warning",
+                            "title":  "Early Warning",
+                            "text":  "Play when an opponent initiates a conflict against you. You may look at their hand before the conflict resolves. (Deluxe text change: you may also discard 1 card from their hand.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_for_my_people",
+                            "title":  "For My People",
+                            "text":  "Play any time. One of your faction characters who is in Supporting Role immediately moves to Inner Circle for free. (Deluxe text change: also draw 1 card when this effect triggers.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_knowledge_of_shadows",
+                            "title":  "Knowledge of Shadows",
+                            "text":  "Play any time. Look at one opponent\u0027s entire hand. If they have Morden, gain 1 Influence. (Deluxe text change: may look at 2 opponents\u0027 hands if you have Morden in play.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_lack_of_subtlety",
+                            "title":  "Lack of Subtlety",
+                            "text":  "Play after an opponent plays an Event card. Cancel that card\u0027s effect. (Deluxe text change: you also gain 1 Influence when cancelling.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_medical_assistance",
+                            "title":  "Medical Assistance",
+                            "text":  "Play any time. Heal one face-down character in your Inner Circle. (Deluxe text change: may now heal up to 2 characters if you have Stephen Franklin in your Inner Circle — even though Franklin is not in Deluxe starters, he is accessible through other means.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_news_of_galactic_import",
+                            "title":  "News of Galactic Import",
+                            "text":  "Play any time. All players draw 1 card. (Deluxe text change: if you have the most characters in Inner Circle, draw 2 instead.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_not_meant_to_be",
+                            "title":  "Not Meant to Be",
+                            "text":  "Play after a conflict resolves. Negate the winner\u0027s Influence gain from that conflict. (Deluxe text change: the initiator may not re-initiate that conflict for two rounds.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_prolonged_talks",
+                            "title":  "Prolonged Talks",
+                            "text":  "Play before a Diplomacy conflict. That conflict\u0027s Influence reward is doubled. All participants must commit their ambassador. (Deluxe text change: both participants draw 1 card after resolution.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_sortie",
+                            "title":  "Sortie",
+                            "text":  "Play during a Military conflict. Your fleets gain +1 Military for each fleet you have committed to this conflict. (Deluxe text change: minimum +2 regardless of fleet count.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_trade_windfall",
+                            "title":  "Trade Windfall",
+                            "text":  "Play any time. Gain 1 Influence for each Location card you have in play. (Deluxe text change: gain 2 Influence per Location if you control 3 or more.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_event_vorlon_rescue",
+                            "title":  "Vorlon Rescue",
+                            "text":  "Play when one of your Inner Circle characters would be discarded. That character is moved to Supporting Role instead of discarded. (Deluxe text change: character is also healed when moved.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_casualty_reports",
+                            "title":  "Casualty Reports",
+                            "text":  "Play after a Military conflict. Each player who participated must rotate one fleet. Gain 1 Influence. (Deluxe text change: winner may exempt one fleet from rotation.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_grievance",
+                            "title":  "Grievance",
+                            "text":  "Play after winning any conflict. One opponent must discard 1 card. (Deluxe text change: you may also look at their hand before they discard.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_harvest_souls",
+                            "title":  "Harvest Souls",
+                            "text":  "Play after any conflict. Take 2 cards at random from the losing player\u0027s hand. (Deluxe text change: take 1 card from each other participant who lost.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_hidden_agent",
+                            "title":  "Hidden Agent",
+                            "text":  "Play after winning an Intrigue conflict. Look at one opponent\u0027s hand and take 1 card of your choice. (Deluxe text change: may now take from any participant, not just the loser.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_in_the_line_of_duty",
+                            "title":  "In the Line of Duty",
+                            "text":  "Play after any conflict in which your ambassador participated. Heal your ambassador if damaged. (Deluxe text change: also heal one other Inner Circle character.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_inevitable_destiny",
+                            "title":  "Inevitable Destiny",
+                            "text":  "Play after any conflict. Gain 1 Influence for each character you had participating. (Deluxe text change: minimum 1 Influence even with no characters.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_intolerable_interference",
+                            "title":  "Intolerable Interference",
+                            "text":  "Play after losing any conflict. Gain 1 Influence. The winner may not initiate a conflict against you next round. (Deluxe text change: also prevents the winner from supporting conflicts against you.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_it_will_be_his_undoing",
+                            "title":  "It Will Be His Undoing",
+                            "text":  "Play after losing any conflict. That opponent\u0027s ambassador loses 2 from all stats until end of round. (Deluxe text change: effect lasts until end of next round instead.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_loss_of_face",
+                            "title":  "Loss of Face",
+                            "text":  "Play on an opponent after they lose any conflict. That opponent loses 1 Influence. (Deluxe text change: opponent also loses 1 from their ambassador\u0027s primary stat until healed.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_martyr",
+                            "title":  "Martyr",
+                            "text":  "Play after any conflict in which one of your characters was discarded. Gain 3 Influence. (Deluxe text change: gain 4 Influence if it was your ambassador.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_negotiated_surrender",
+                            "title":  "Negotiated Surrender",
+                            "text":  "Play after a Military conflict. The loser may keep one fleet from being rotated. Gain 1 Influence. (Deluxe text change: loser also draws 1 card.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_no_escape",
+                            "title":  "No Escape",
+                            "text":  "Play after a Military conflict. The loser may not withdraw any fleets; all committed fleets are rotated. (Deluxe text change: loser also loses 1 Influence.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_paying_for_sins",
+                            "title":  "Paying for Sins",
+                            "text":  "Play on an opponent after they lose an Intrigue conflict. That opponent must rotate their highest-Intrigue character. (Deluxe text change: opponent also loses 1 Influence.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_personal_involvement",
+                            "title":  "Personal Involvement",
+                            "text":  "Play after losing any conflict. Draw 1 card. (Deluxe text change: draw 2 cards instead if your ambassador was in the conflict.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_public_apology",
+                            "title":  "Public Apology",
+                            "text":  "Play on an opponent after they lose a Military conflict. That opponent loses 2 Influence. (Deluxe text change: opponent also cannot initiate Military conflicts next round.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_refugees",
+                            "title":  "Refugees",
+                            "text":  "Play after winning a Military conflict. Gain 1 Influence for each Location card you have in play. (Deluxe text change: minimum 1 Influence even with no Locations.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_repairing_the_past",
+                            "title":  "Repairing the Past",
+                            "text":  "Play after winning any conflict. Heal one face-down character in your Inner Circle. (Deluxe text change: also draw 1 card.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_rescue",
+                            "title":  "Rescue",
+                            "text":  "Play after a Military conflict. Return one rotated fleet to unrotated state. (Deluxe text change: may now also heal one damaged character.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_retribution",
+                            "title":  "Retribution",
+                            "text":  "Play after winning any conflict. The loser must rotate one of their Inner Circle characters. (Deluxe text change: winner chooses which character is rotated.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_reverse_advances",
+                            "title":  "Reverse Advances",
+                            "text":  "Play after losing a Diplomacy or Intrigue conflict. Negate the winner\u0027s Influence gain. (Deluxe text change: you also gain 1 Influence when this negation occurs.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_rivalry",
+                            "title":  "Rivalry",
+                            "text":  "Play after participating in a Diplomacy conflict. Gain 1 Influence if you were the initiator or if you supported the winner. (Deluxe text change: gain 2 Influence if both conditions are true.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_am_wounded",
+                            "title":  "Wounded",
+                            "text":  "Play on an opponent after they lose an Intrigue or Military conflict. One of their Inner Circle characters is damaged. (Deluxe text change: you choose which character is damaged.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_group_diplomatic_corps",
+                            "title":  "Diplomatic Corps",
+                            "text":  "Rotate this Group during any Diplomacy conflict. Add 2 to your Diplomacy total. (Deluxe text change: if you win, draw 1 card.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_group_extended_contacts",
+                            "title":  "Extended Contacts",
+                            "text":  "Rotate this Group any time. Draw 1 card. (Deluxe text change: draw 2 cards if you have 3+ characters in Inner Circle.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_group_military_cadre",
+                            "title":  "Military Cadre",
+                            "text":  "Rotate this Group during any Military conflict. Add 2 to your Military total. (Deluxe text change: bonus increased to +3.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_group_military_telepaths",
+                            "title":  "Military Telepaths",
+                            "text":  "Rotate this Group during any Psi conflict. Add 3 to your Psi total. (Deluxe text change: also adds +1 to Intrigue conflicts.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_group_observers",
+                            "title":  "Observers",
+                            "text":  "Rotate this Group after any conflict. Look at all players\u0027 hands simultaneously. (Deluxe text change: may also discard 1 card from any one hand.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_group_ranger_strike_team",
+                            "title":  "Ranger Strike Team",
+                            "text":  "Rotate this Group during any Military or Intrigue conflict. Add 2 to your total. (Deluxe text change: bonus increased to +3.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_group_rangers_surveillance",
+                            "title":  "Rangers Surveillance",
+                            "text":  "Rotate this Group any time. Look at the top 3 cards of any player\u0027s draw pile and rearrange them. (Deluxe text change: may look at top 5 cards instead.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_group_secret_police",
+                            "title":  "Secret Police",
+                            "text":  "Rotate this Group during any Intrigue conflict. Add 2 to your Intrigue total. If you win, the loser must also rotate one character. (Deluxe text change: bonus increased to +3.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_group_war_college",
+                            "title":  "War College",
+                            "text":  "Rotate this Group during any Military conflict. Add 2 to your Military total. (Deluxe text change: also draw 1 card after the conflict resolves.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_group_influential_lords",
+                            "title":  "Influential Lords",
+                            "text":  "Centauri only. At the start of each round, gain 1 Influence if you have 3 or more Centauri characters in your Inner Circle. (Deluxe text change: threshold reduced to 2 characters.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_group_wind_swords",
+                            "title":  "Wind Swords",
+                            "text":  "Minbari only. Rotate this Group during any Military conflict. Add 3 to your Military total. (Deluxe text change: bonus increased to +4.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_loc_ragesh_iii",
+                            "title":  "Ragesh III",
+                            "text":  "Centauri agricultural colony. Provides 1 Influence per round. (Deluxe text change: also provides +1 to Centauri Intrigue conflicts at this location.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_loc_proxima_iii",
+                            "title":  "Proxima III",
+                            "text":  "Human colony. Provides 1 Influence per round. Human Military conflicts here gain +1. (Deluxe text change: also gains +1 to Intrigue conflicts.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_loc_quadrant_14",
+                            "title":  "Quadrant 14",
+                            "text":  "Narn border territory. Provides 1 Influence per round. Narn Military conflicts here gain +2. (Deluxe text change: bonus also applies when Narn defends this territory.)",
+                            "status":  "unverified"
+                        },
+                        {
+                            "id":  "de_loc_quadrant_37",
+                            "title":  "Quadrant 37",
+                            "text":  "Narn outer territory. Provides 1 Influence per round. (Deluxe text change: also gain 1 extra Influence when winning a Military conflict while controlling this.)",
+                            "status":  "unverified"
+                        }
+                    ],
+    "variants":  [
+                     {
+                         "id":  "de_char_adira_tyree",
+                         "title":  "Adira Tyree",
+                         "text":  "While Adira Tyree is in your Inner Circle, you may look at one opponent\u0027s hand once per round. (Deluxe: may target any opponent, not just the initiator of the last conflict.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_emperor_turhan",
+                         "title":  "Emperor Turhan",
+                         "text":  "While Emperor Turhan is in your Inner Circle, you may not initiate Military conflicts. At the start of each round, gain 1 Influence. (Deluxe errata: \u0027may not initiate\u0027 applies only to conflicts you would be the sole initiator of.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_londo_mollari",
+                         "title":  "Londo Mollari",
+                         "text":  "Centauri Ambassador. Londo Mollari begins the game in your Ambassador Zone. (Deluxe: redistributed as Fixed in boosters, not starter-only.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_bester",
+                         "title":  "Bester",
+                         "text":  "Psi Corps. When Bester participates in a Psi conflict, add 3 to your total instead of his Psi stat. Bester may not be healed. (Deluxe errata: the +3 bonus replaces his Psi stat, not adds to it.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_frederick_lantz",
+                         "title":  "Frederick Lantz",
+                         "text":  "Human character. While in Inner Circle, gain 1 additional Influence from Diplomacy conflicts. (Deluxe: this bonus applies to conflicts you initiate or join as supporter.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_general_hague",
+                         "title":  "General Hague",
+                         "text":  "While General Hague is in your Inner Circle, you may initiate Military conflicts even when another player has declared a blockade. (Deluxe: clarified to apply only to Blockade conflict cards, not all blockade effects.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_jeffrey_sinclair",
+                         "title":  "Jeffrey Sinclair",
+                         "text":  "Human Ambassador. Jeffrey Sinclair begins the game in your Ambassador Zone. He may not be removed from play by card effects. (Deluxe: now available in boosters as Fixed.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_john_sheridan",
+                         "title":  "John Sheridan",
+                         "text":  "When John Sheridan participates in a Military conflict, add 2 to your fleet\u0027s Military total. (Deluxe: art change; Sheridan may now also use Leadership instead of any stat in Diplomacy conflicts.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_luis_santiago",
+                         "title":  "Luis Santiago",
+                         "text":  "While Luis Santiago is in your Ambassador Zone (not Inner Circle), gain 2 Influence at the start of each round. (Deluxe errata: if Santiago moves to Inner Circle, this effect is suspended, not lost.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_delenn",
+                         "title":  "Delenn",
+                         "text":  "Minbari Ambassador. Delenn begins the game in your Ambassador Zone. (Deluxe: now Fixed in boosters. May be replaced by Delenn Transformed via Chrysalis.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_lovell",
+                         "title":  "Lovell",
+                         "text":  "Minbari character. Once per round, Lovell may add 1 to your Diplomacy conflict total. (Deluxe major change: Lovell now also adds 1 to your Psi total.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_shal_mayan",
+                         "title":  "Shal Mayan",
+                         "text":  "Minbari character. Supporting role only. (Deluxe text change: Shal Mayan now also adds 1 to your Diplomacy when in Supporting Role.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_durog",
+                         "title":  "Du\u0027Rog",
+                         "text":  "Narn character. Supporting role only. Du\u0027Rog may join Intrigue conflicts. (Deluxe text change: Du\u0027Rog may now also join Diplomacy conflicts.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_gkar",
+                         "title":  "G\u0027Kar",
+                         "text":  "Narn Ambassador. G\u0027Kar begins the game in your Ambassador Zone. (Deluxe: redistributed as Fixed in boosters. New text: once per round, G\u0027Kar may spend 1 Influence to add 2 to any Narn conflict total.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_khamak",
+                         "title":  "Kha\u0027Mak",
+                         "text":  "While Kha\u0027Mak is in your Inner Circle, once per round you may cancel one opponent\u0027s Event card by discarding a card. (Deluxe text change: may cancel any non-Aftermath card, not just Events.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_nafar",
+                         "title":  "Na\u0027Far",
+                         "text":  "While Na\u0027Far is in your Inner Circle, you gain 1 extra Influence whenever you win an Intrigue conflict. (Deluxe: now also gain 1 Influence when an opponent loses an Intrigue conflict against you.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_natoth",
+                         "title":  "Na\u0027Toth",
+                         "text":  "While Na\u0027Toth is in your Inner Circle, your Intrigue conflict totals gain +2. (Deluxe: now Fixed in boosters.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_tupari",
+                         "title":  "Tu\u0027Pari",
+                         "text":  "Thenta Makur assassin. When Tu\u0027Pari participates in an Intrigue conflict, if you win, the losing player must discard one character from their Inner Circle. (Deluxe text change: the discarded character may be chosen by the winner, not the loser.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_cynthia_torqueman",
+                         "title":  "Cynthia Torqueman",
+                         "text":  "ISN reporter. While in Inner Circle, once per round you may force one opponent to reveal the top card of their draw pile. (Deluxe text change: also forces opponent to reveal if the card is in their hand.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_disaffected_centauri",
+                         "title":  "Disaffected Centauri",
+                         "text":  "May be recruited by any non-Centauri faction. While in Inner Circle, cancel 1 Influence gain of the Centauri player each round. (Deluxe major change: now also adds +1 Intrigue to your ambassador vs. Centauri.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_disaffected_human",
+                         "title":  "Disaffected Human",
+                         "text":  "May be recruited by any non-Human faction. While in Inner Circle, cancel 1 Influence gain of the Human player each round. (Deluxe major change: art revised; now also +1 Intrigue vs. Human player.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_disaffected_minbari",
+                         "title":  "Disaffected Minbari",
+                         "text":  "May be recruited by any non-Minbari faction. While in Inner Circle, cancel 1 Influence gain of the Minbari player each round. (Deluxe major change: now also adds +1 Psi vs. Minbari.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_disaffected_narn",
+                         "title":  "Disaffected Narn",
+                         "text":  "May be recruited by any non-Narn faction. While in Inner Circle, cancel 1 Influence gain of the Narn player each round. (Deluxe major change: now also adds +1 Military to one fleet vs. Narn.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_elric",
+                         "title":  "Elric",
+                         "text":  "Technomage. May be recruited by any faction. While in Inner Circle, once per game you may return all cards in your discard pile to your draw pile (shuffle). (Deluxe text change: clarified this ability may only trigger once per game even if Elric leaves and returns.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_marcus_cole",
+                         "title":  "Marcus Cole",
+                         "text":  "Ranger. May be recruited by any faction. While in Inner Circle, your Military conflicts gain +2 and your Intrigue conflicts gain +1. (Deluxe text change: Leadership stat increased from 4 to 5.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_mr_adams",
+                         "title":  "Mr. Adams",
+                         "text":  "Neutral character. While in Inner Circle, opponents\u0027 Event cards targeting you cost 1 extra Influence. (Deluxe text change: now also includes Aftermath cards.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_char_kosh_naranek",
+                         "title":  "Kosh Naranek",
+                         "text":  "Vorlon Ambassador. May be recruited by any faction. While in Inner Circle, all your Diplomacy conflicts gain +2. Kosh Naranek cannot be damaged or discarded by card effects. (Deluxe text change: Psi bonus clarified to also apply to Psi conflicts.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_fleet_grey_council_fleet",
+                         "title":  "Grey Council Fleet",
+                         "text":  "Minbari War Cruisers commanded by the Grey Council. This fleet\u0027s Military value cannot be reduced by card effects. (Deluxe text change: also immune to Enhancement cards played by opponents.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_fleet_warleaders_fleet",
+                         "title":  "Warleader\u0027s Fleet",
+                         "text":  "Warleader Shakiri\u0027s personal command. +2 Military when Warleader Shakiri is in play. (Deluxe text change: bonus is now unconditional +3 Military.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_fleet_drazi_sunhawk",
+                         "title":  "Drazi Sunhawk",
+                         "text":  "Drazi warships. May be played by any faction.",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_fleet_ipsha_battleglobe",
+                         "title":  "Ipsha Battleglobe",
+                         "text":  "Ipsha warships. May be played by any faction. May participate in both Military and Diplomacy conflicts. (Deluxe text change: Diplomacy bonus is now +1 instead of +0.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_as_it_was_meant_to_be",
+                         "title":  "As It Was Meant To Be",
+                         "text":  "[WITHDRAWN — not legal for tournament play.] Major Agenda. Win Condition: Reach 20 Influence. Ongoing: Once per round, rotate this Agenda to force all other players to pass their next action.",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_defense_in_depth",
+                         "title":  "Defense in Depth",
+                         "text":  "Win Condition: Reach 20 Influence. Ongoing: When an opponent targets your character with a conflict, you may rotate this Agenda to add 2 to your defense total. (Deluxe text change: bonus increases to 3 when defending your ambassador.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_finish_the_war",
+                         "title":  "Finish the War",
+                         "text":  "Minbari only. Win Condition: Reach 20 Influence. Ongoing: Your Military conflicts against Human players gain +3. (Deluxe text change: now also applies to Military conflicts against Centauri.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_higher_calling",
+                         "title":  "Higher Calling",
+                         "text":  "Major Agenda. Win Condition: Reach 20 Influence. Ongoing: Gain 1 Influence at the start of each round. (Deluxe major change: now explicitly labelled Major Agenda.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_imperialism",
+                         "title":  "Imperialism",
+                         "text":  "Win Condition: Reach 20 Influence. Ongoing: Your Military conflicts reward 1 additional Influence when won. (Deluxe text change: also applies when you support the winner of a Military conflict.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_infiltrate_and_exploit",
+                         "title":  "Infiltrate and Exploit",
+                         "text":  "Win Condition: Reach 20 Influence. Ongoing: Gain 1 Influence whenever an opponent plays an Event card. (Deluxe text change: also triggers when opponent plays an Aftermath card.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_knowledge_is_power",
+                         "title":  "Knowledge is Power",
+                         "text":  "Win Condition: Reach 20 Influence. Ongoing: Once per round, draw 1 extra card. (Deluxe text change: draw 2 extra cards if you have 3 or more characters in Inner Circle.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_leading_the_races",
+                         "title":  "Leading the Races",
+                         "text":  "Human only. Win Condition: Reach 20 Influence. Ongoing: Gain 1 Influence whenever you initiate a conflict that another player joins as a supporter. (Deluxe text change: gain 2 Influence if 2 or more players join.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_maintain_the_peace",
+                         "title":  "Maintain the Peace",
+                         "text":  "Major Agenda. Win Condition: Reach 20 Influence. Ongoing: Gain 2 Influence instead of 1 when you successfully stop a Military conflict as a defender. (Deluxe major change: now explicitly labelled Major Agenda.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_meddling_with_others",
+                         "title":  "Meddling with Others",
+                         "text":  "Win Condition: Reach 20 Influence. Ongoing: When an opponent wins a conflict by more than 3, gain 1 Influence. (Deluxe text change: threshold reduced from 3 to 2.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_peace_in_our_time",
+                         "title":  "Peace In Our Time",
+                         "text":  "Win Condition: Reach 20 Influence. Ongoing: Gain 1 Influence for each round in which no Military conflict occurs. (Deluxe text change: must survive the full round without military conflict, not just your turn.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_seizing_advantage",
+                         "title":  "Seizing Advantage",
+                         "text":  "Major Agenda. Win Condition: Reach 20 Influence. Ongoing: When any player is eliminated from a conflict, gain 1 Influence. (Deluxe major change: now explicitly labelled Major Agenda.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_servants_of_order",
+                         "title":  "Servants of Order",
+                         "text":  "Minbari only. Win Condition: Have the most characters in your Inner Circle. Ongoing: At the start of each round, if you have 3 or more characters in your Inner Circle, gain 1 Influence. (Deluxe text change: threshold reduced to 2 characters.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_strength_in_adversity",
+                         "title":  "Strength in Adversity",
+                         "text":  "Win Condition: Reach 20 Influence. Ongoing: Gain 1 Influence whenever one of your characters is damaged in a conflict. (Deluxe text change: now also triggers when your ambassador is damaged.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_support_of_the_mighty",
+                         "title":  "Support of the Mighty",
+                         "text":  "Win Condition: Reach 20 Influence. Ongoing: When you support another player\u0027s conflict, gain 1 Influence if that player wins. (Deluxe text change: gain 2 Influence if your support was the deciding factor.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_agenda_total_war",
+                         "title":  "Total War",
+                         "text":  "Win Condition: Have strictly more total Military than every other player. Ongoing: Your fleets gain +1 Military. You may not play Diplomacy conflict cards. (Deluxe text change: restriction now also prohibits playing Diplomacy Aftermath cards.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_a_brighter_future",
+                         "title":  "A Brighter Future",
+                         "text":  "If this conflict succeeds by 10 or more, this card becomes a Babylon 5 enhancement. While it is in play, Babylon 5 gains +1 influence each turn there is no war. If the conflict succeeds by 20 or more, Babylon 5 gains an additional +1 influence each turn no one initiates a military conflict. (Deluxe art change: new artwork.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_alliance",
+                         "title":  "Alliance",
+                         "text":  "Target another race with whom you have a mutual tension of 1 and no Alliance. If successful, there is a state of Alliance between your two races. You each gain +1 influence for each 5 influence your ally has. If your two races ever go to war, the state of Alliance ends and you each lose 1 influence for each 5 influence your ally has. (Deluxe text change: supporter gains 1 Influence regardless of outcome.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_attacking_pawns",
+                         "title":  "Attacking Pawns",
+                         "text":  "Your ambassador gains a Doom Mark. Target another player\u0027s supporting character. If you succeed by 5 or more, discard the target character. If you succeed by 10 or more, gain +1 influence. (Deluxe text change: winner may discard 1 card from the hand they view.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_bio_weapon_discovery",
+                         "title":  "Bio-Weapon Discovery",
+                         "text":  "Target one fleet you control. If you win by 5 or more, this conflict becomes a fleet enhancement for that fleet. During each ready round, place a bio-weapon token on the fleet. The target fleet gains +1 Military for each bio-weapon token to a maximum of +5. If you lose by 5 or more, discard one supporting or non-ambassador Inner Circle character. (Deluxe text change: loser also loses 1 Influence.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_black_market",
+                         "title":  "Black Market",
+                         "text":  "Your ambassador gains a Doom Mark. If successful, this card becomes a faction enhancement which reduces the cost for you to play or sponsor any card by 1 for each Inner Circle character you rotate when playing the card (including the sponsor). (Deluxe text change: winner may instead gain 3 Influence and not draw a card.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_blockade",
+                         "title":  "Blockade",
+                         "text":  "Target one race with whom you have a tension of 4 or 5. If successful, reduce the influence rating of all factions of the target race to the level at which they began the turn (to a minimum of 10). Those factions cannot gain any more influence this turn, and this conflict is returned to your hand. (Deluxe text change: loser\u0027s fleets must also be rotated.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_border_raid",
+                         "title":  "Border Raid",
+                         "text":  "Target another faction. Only the following cards can participate in this conflict: One fleet from you and your target, and leaders for those fleets. If this conflict is uncontested, the target loses 1 influence. If you win by 5 or more, gain +1 influence. Tensions between your two races increase by 1. (Deluxe text change: winner may also seize control of a contested Location card.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_complete_support",
+                         "title":  "Complete Support",
+                         "text":  "Each character of your race gains +1 Diplomacy while this conflict is being resolved. If this conflict succeeds by at least five times your unrest, alter one of your tensions to any level you desire. (Deluxe text change: players who neither support nor oppose lose 1 Influence.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_condemn_deportations",
+                         "title":  "Condemn Deportations",
+                         "text":  "Target another race. If this conflict is successful, the tensions of all races toward the target race increase by 1. If any race was already at 5 tension toward the target race when this tension increase occurred, each faction of the target race loses 1 influence. (Deluxe text change: loser also cannot initiate Diplomacy conflicts next round.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_extreme_sanction",
+                         "title":  "Extreme Sanction",
+                         "text":  "Your ambassador gains a Doom Mark. Target a supporting character of another faction. If successful, apply influence equal to the target character’s cost. Remove the character from play. (If limited, no copy of that character can reenter play). (Deluxe text change: threshold now includes character bonuses from Enhancements.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_gunboat_diplomacy",
+                         "title":  "Gunboat Diplomacy",
+                         "text":  "Target another race. If successful, players of that race lose 1 influence, and you gain +1 influence if you win by 5-9, or +2 influence if you win by 10 or more. If unsuccessful, exchange recipients of these effects. If one or more fleet attacks occur, Babylon 5 loses 1 influence and all players\u0027 tensions grow by 1 toward the race of the fleet that first attacked. (Deluxe text change: now also allows combining half the Leadership value with Military, rounded down.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_hate_crime",
+                         "title":  "Hate Crime",
+                         "text":  "Target another player\u0027s supporting character. For each 5 strength by which this conflict succeeds, Babylon 5 loses 1 influence. If you succeed by 10 or more, discard target supporting character. (Deluxe text change: loser also must discard 1 card.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_humanitarian_aid",
+                         "title":  "Humanitarian Aid",
+                         "text":  "Target a race that was the target of a won war conflict last turn. If successful, Babylon 5 gains +2 influence, and each faction of the target race gains +1 influence. (Deluxe text change: winner may heal up to 2 characters if they won by 5 or more.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_loss_of_support",
+                         "title":  "Loss of Support",
+                         "text":  "Target a player who has an unrest of 3 or more. If successful, the target must discard one group of your choice. (Deluxe text change: loser may not play Event cards until end of round.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_neutrality_treaty",
+                         "title":  "Neutrality Treaty",
+                         "text":  "Target another race with whom you have no state of Neutrality. Characters of your two races apply double diplomacy during resolution. If successful, there is a state of Neutrality between your two races. Characters and fleets of your races cannot attack each other. Any player of your two races may cancel the state of Neutrality during any draw round. (Deluxe text change: loser also cannot play Conflict cards next round.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_non_aggression_pact",
+                         "title":  "Non-Aggression Pact",
+                         "text":  "Target 2 races with mutual tensions of 2 or less not in a state of Non-Aggression. If successful, there is a state of Non-Aggression between the two races, and Babylon 5 gains +1 influence. Factions of the two races cannot target each other with Military conflicts, and fleets of the two races cannot attack each other. The Non-Aggression state ends if either race\u0027s tension toward the other is at 4 or more. (Deluxe text change: pact lasts two rounds instead of one.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_psi_attack",
+                         "title":  "Psi Attack",
+                         "text":  "Target another player\u0027s non-ambassador character. The first character you rotate to support this conflict must have a Psi rating of 5 or higher. If successful, the target character is rotated if ready. You may sustain with your initial character. If you do so, the target cannot ready while you sustain. (Deluxe major change: winner may also look at the loser\u0027s hand.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_raid_shipping",
+                         "title":  "Raid Shipping",
+                         "text":  "Babylon 5 loses 1 influence. Target one race toward whom you have a tension of at least 3. If successful, factions of the target race lose 1 influence. There is an additional Intrigue conflict. If you do not succeed at the Intrigue conflict, all players\u0027 tensions toward your race increase by 1. (Deluxe text change: steal 2 Influence if winner\u0027s Military exceeded loser\u0027s by 4 or more.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_sabotage",
+                         "title":  "Sabotage",
+                         "text":  "Target a fleet controlled by another player. The fleet\u0027s Military during resolution is applied as opposition to this conflict. If successful, the fleet takes damage equal to the amount by which you succeeded. (Deluxe text change: loser must rotate all fleets if they lost by 5 or more.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_shadow_assault",
+                         "title":  "Shadow Assault",
+                         "text":  "Requires three Shadow Marks to play. Target a location controlled by a player of another race. Shadows support the conflict with strength equal to Shadow influence. If successful, you may discard the location, or you may rotate one fleet to start a war against the location\u0027s owner and you capture the location. (Deluxe text change: bonus reduced to +2 but now applies to all your fleets, not just one.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_sponsor_rebels",
+                         "title":  "Sponsor Rebels",
+                         "text":  "Target one location. Apply the location\u0027s Military divided by 5 as opposition. If successful, the location is neutralized, and takes severe damage equal to the amount by which the conflict succeeded. The location heals as an Inner Circle character until unneutralized. If you fail, your ambassador gains 2 Doom Marks. (Deluxe text change: loser also loses 1 Influence for each Group card in play.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_stop_hostilities",
+                         "title":  "Stop Hostilities",
+                         "text":  "Target two players at war. If this conflict succeeds, hold a Babylon 5 vote. If the vote passes, and if each player\u0027s influence is lower than Babylon 5\u0027s influence, the war ends. If the conflict succeeds by 10 or more, the players\u0027 tensions toward each other drop by 1. (Deluxe art change: new artwork.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_technological_espionage",
+                         "title":  "Technological Espionage",
+                         "text":  "Target one race. If successful, this card becomes a faction enhancement for you. This enhancement causes each of your races to inflict +1 damage when attacking or being attacked by fleets of the target race. You may have one Technological Espionage enhancement for each race. In addition, if you win by 10 or more, gain +1 influence. (Deluxe art/text change: winner may also draw 1 card.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_telepathic_scan",
+                         "title":  "Telepathic Scan",
+                         "text":  "Target another player. If successful, the target player must show you a number of random cards from his hand equal to the base Psi score of the character you first rotated to support the conflict (up to his entire hand). Select and discard one of the cards. (Deluxe text change: winner may also discard 1 card from the viewed hand.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_test_their_mettle",
+                         "title":  "Test Their Mettle",
+                         "text":  "Target a faction of another race. Characters of your two races apply double Diplomacy during resolution. Your target may choose (at initiation) to allow Military to support and oppose this conflict. If successful, gain +1 influence, and if you win by 5 or more your target loses 1 influence. If unsuccessful, exchange recipients of these effects. (Deluxe text change: loser also loses 1 Influence.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_conf_trade_pact",
+                         "title":  "Trade Pact",
+                         "text":  "Target another race with whom you have a mutual tension of 3 or less and no Free Trade state. Characters of your two races apply double Diplomacy during resolution. If successful, there exists a state of Free Trade between your two races. While this state is in effect, factions of your two races each have +1 influence rating. (Deluxe text change: winner may also look at one opponent\u0027s hand.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_babylon5_unrest",
+                         "title":  "Babylon 5 Unrest",
+                         "text":  "Ongoing. All players\u0027 Influence costs for playing cards increase by 1. Discard at end of round. (Deluxe: also increases conflict initiation cost by 1.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_concealed_weapon",
+                         "title":  "Concealed Weapon",
+                         "text":  "Attach to a Character. Once per conflict, rotate this Enhancement to add 2 to your Intrigue total. (Deluxe text change: may now be used in Psi conflicts as well.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_covert_allies",
+                         "title":  "Covert Allies",
+                         "text":  "Attach to a Character. That character gains +2 to all stats. (Deluxe text change: character also cannot be targeted by Aftermath cards.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_latent_telepath",
+                         "title":  "Latent Telepath",
+                         "text":  "Attach to a Character. That character gains +2 Psi and may participate in Psi conflicts. (Deluxe text change: Psi bonus increased from +2 to +3.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_luxuries_of_homeworld",
+                         "title":  "Luxuries of Homeworld",
+                         "text":  "Attach to a Character. That character gains +2 Diplomacy. Once per round, you may spend 1 Influence to prevent this character from being rotated. (Deluxe text change: cost reduced to 0 Influence once per game.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_overworked",
+                         "title":  "Overworked",
+                         "text":  "Attach to an opponent\u0027s Character. That character is rotated at the start of each round. The opponent must spend 1 extra Influence to unrotate it. (Deluxe text change: character also loses 1 from all stats while this Enhancement is attached.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_power_posturing",
+                         "title":  "Power Posturing",
+                         "text":  "Attach to a Character. That character gains +3 Leadership. While this Enhancement is in play, your Military conflicts gain +1. (Deluxe text change: Military bonus increased to +2.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_prophecy",
+                         "title":  "Prophecy",
+                         "text":  "Attach to a Character. Once per game, rotate this Enhancement to look at the top 5 cards of any draw pile and rearrange them in any order. That character also gains +1 Psi.",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_pulling_strings",
+                         "title":  "Pulling Strings",
+                         "text":  "Attach to a Character. That character gains +1 to all stats. (Deluxe text change: character also draws 1 card when this Enhancement first enters play.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_vorlon_enhancement",
+                         "title":  "Vorlon Enhancement",
+                         "text":  "Attach to a Character. That character gains +2 to all stats and the ability to participate in any conflict type. (Deluxe art change: new artwork.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_working_relationship",
+                         "title":  "Working Relationship",
+                         "text":  "Attach to a Character. That character gains +2 Diplomacy. Once per round you may use this character\u0027s Diplomacy to support another player\u0027s Diplomacy conflict. (Deluxe text change: may now also use their Intrigue in Intrigue conflicts.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_isolationism",
+                         "title":  "Isolationism",
+                         "text":  "Faction Enhancement. Your characters cannot be targeted by Psi conflicts. Your Psi conflicts gain -1. (Deluxe text change: -1 penalty is removed; now only grants immunity.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_vital_interests",
+                         "title":  "Vital Interests",
+                         "text":  "Faction Enhancement. Once per round, you may spend 2 Influence to force all other players to support or oppose a conflict you initiate. (Deluxe text change: cost reduced to 1 Influence.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_mass_drivers",
+                         "title":  "Mass Drivers",
+                         "text":  "Attach to a Fleet. That fleet gains +3 Military. If you win a Military conflict with this fleet, the loser also loses 1 additional Influence. (Deluxe text change: loser also loses a Location if they control one.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_commerce_raiding",
+                         "title":  "Commerce Raiding",
+                         "text":  "Global Enhancement. At the start of each round, each player with no Location cards in play loses 1 Influence. (Deluxe text change: players with exactly one Location lose 0; players with none lose 2.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_enh_salvage_yard",
+                         "title":  "Salvage Yard",
+                         "text":  "Attach to a Location card. Once per round, you may take a Fleet card from your discard pile and put it into play at half its Military value (rounded down). (Deluxe text change: may now bring back any fleet at full value once per game.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_armistice",
+                         "title":  "Armistice",
+                         "text":  "Play before a conflict resolves. Cancel one Military conflict. No Aftermath cards may be played. (Deluxe text change: the player who played Armistice gains 1 Influence.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_carpe_diem",
+                         "title":  "Carpe Diem",
+                         "text":  "Play during your Action Phase. Take one additional action this round. (Deluxe major change: may now be played during any player\u0027s turn, not just your own.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_change_of_plans",
+                         "title":  "Change of Plans",
+                         "text":  "Play before a conflict is initiated. Change the conflict type to a different type of your choice. (Deluxe art/text change: also gain 1 Influence when changing type.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_concentrated_effort",
+                         "title":  "Concentrated Effort",
+                         "text":  "Play before you initiate a conflict. Gain +3 to that conflict\u0027s total. (Deluxe art/text change: bonus increased to +4.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_coordinated_fire",
+                         "title":  "Coordinated Fire",
+                         "text":  "Play during a Military conflict you are involved in. Add 2 to your fleet Military total for each fleet you have committed to this conflict. (Deluxe text change: minimum bonus is now 2 even with one fleet.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_defame_ambassador",
+                         "title":  "Defame Ambassador",
+                         "text":  "Play any time. One opponent\u0027s ambassador loses 2 Diplomacy until the end of the round. (Deluxe text change: target also loses 1 Influence.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_destiny_fulfilled",
+                         "title":  "Destiny Fulfilled",
+                         "text":  "Play any time. Gain 2 Influence. You may not initiate conflicts this round. (Deluxe art/text change: may now also be played at the end of a round you did not initiate any conflict in for 3 Influence.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_diplomatic_blunder",
+                         "title":  "Diplomatic Blunder",
+                         "text":  "Play after an opponent wins a Diplomacy conflict. That player loses 1 Influence. (Deluxe art/text change: may now be played after any conflict type.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_early_warning",
+                         "title":  "Early Warning",
+                         "text":  "Play when an opponent initiates a conflict against you. You may look at their hand before the conflict resolves. (Deluxe text change: you may also discard 1 card from their hand.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_for_my_people",
+                         "title":  "For My People",
+                         "text":  "Play any time. One of your faction characters who is in Supporting Role immediately moves to Inner Circle for free. (Deluxe text change: also draw 1 card when this effect triggers.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_knowledge_of_shadows",
+                         "title":  "Knowledge of Shadows",
+                         "text":  "Play any time. Look at one opponent\u0027s entire hand. If they have Morden, gain 1 Influence. (Deluxe text change: may look at 2 opponents\u0027 hands if you have Morden in play.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_lack_of_subtlety",
+                         "title":  "Lack of Subtlety",
+                         "text":  "Play after an opponent plays an Event card. Cancel that card\u0027s effect. (Deluxe text change: you also gain 1 Influence when cancelling.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_medical_assistance",
+                         "title":  "Medical Assistance",
+                         "text":  "Play any time. Heal one face-down character in your Inner Circle. (Deluxe text change: may now heal up to 2 characters if you have Stephen Franklin in your Inner Circle — even though Franklin is not in Deluxe starters, he is accessible through other means.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_news_of_galactic_import",
+                         "title":  "News of Galactic Import",
+                         "text":  "Play any time. All players draw 1 card. (Deluxe text change: if you have the most characters in Inner Circle, draw 2 instead.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_not_meant_to_be",
+                         "title":  "Not Meant to Be",
+                         "text":  "Play after a conflict resolves. Negate the winner\u0027s Influence gain from that conflict. (Deluxe text change: the initiator may not re-initiate that conflict for two rounds.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_prolonged_talks",
+                         "title":  "Prolonged Talks",
+                         "text":  "Play before a Diplomacy conflict. That conflict\u0027s Influence reward is doubled. All participants must commit their ambassador. (Deluxe text change: both participants draw 1 card after resolution.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_sortie",
+                         "title":  "Sortie",
+                         "text":  "Play during a Military conflict. Your fleets gain +1 Military for each fleet you have committed to this conflict. (Deluxe text change: minimum +2 regardless of fleet count.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_the_opposition_rises",
+                         "title":  "The Opposition Rises",
+                         "text":  "Play during a conflict. All players not currently involved must either support or oppose this conflict. (Deluxe art/text change: players who abstain lose 1 Influence.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_trade_windfall",
+                         "title":  "Trade Windfall",
+                         "text":  "Play any time. Gain 1 Influence for each Location card you have in play. (Deluxe text change: gain 2 Influence per Location if you control 3 or more.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_event_vorlon_rescue",
+                         "title":  "Vorlon Rescue",
+                         "text":  "Play when one of your Inner Circle characters would be discarded. That character is moved to Supporting Role instead of discarded. (Deluxe text change: character is also healed when moved.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_casualty_reports",
+                         "title":  "Casualty Reports",
+                         "text":  "Play after a Military conflict. Each player who participated must rotate one fleet. Gain 1 Influence. (Deluxe text change: winner may exempt one fleet from rotation.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_crisis_of_self",
+                         "title":  "Crisis of Self",
+                         "text":  "Play on an opponent after they lose a conflict. That opponent must discard 2 cards. (Deluxe type change: now also valid after a Participant loss, not just a clear loss.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_grievance",
+                         "title":  "Grievance",
+                         "text":  "Play after winning any conflict. One opponent must discard 1 card. (Deluxe text change: you may also look at their hand before they discard.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_harvest_souls",
+                         "title":  "Harvest Souls",
+                         "text":  "Play after any conflict. Take 2 cards at random from the losing player\u0027s hand. (Deluxe text change: take 1 card from each other participant who lost.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_hidden_agent",
+                         "title":  "Hidden Agent",
+                         "text":  "Play after winning an Intrigue conflict. Look at one opponent\u0027s hand and take 1 card of your choice. (Deluxe text change: may now take from any participant, not just the loser.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_in_the_line_of_duty",
+                         "title":  "In the Line of Duty",
+                         "text":  "Play after any conflict in which your ambassador participated. Heal your ambassador if damaged. (Deluxe text change: also heal one other Inner Circle character.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_inevitable_destiny",
+                         "title":  "Inevitable Destiny",
+                         "text":  "Play after any conflict. Gain 1 Influence for each character you had participating. (Deluxe text change: minimum 1 Influence even with no characters.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_intolerable_interference",
+                         "title":  "Intolerable Interference",
+                         "text":  "Play after losing any conflict. Gain 1 Influence. The winner may not initiate a conflict against you next round. (Deluxe text change: also prevents the winner from supporting conflicts against you.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_it_will_be_his_undoing",
+                         "title":  "It Will Be His Undoing",
+                         "text":  "Play after losing any conflict. That opponent\u0027s ambassador loses 2 from all stats until end of round. (Deluxe text change: effect lasts until end of next round instead.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_loss_of_face",
+                         "title":  "Loss of Face",
+                         "text":  "Play on an opponent after they lose any conflict. That opponent loses 1 Influence. (Deluxe text change: opponent also loses 1 from their ambassador\u0027s primary stat until healed.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_martyr",
+                         "title":  "Martyr",
+                         "text":  "Play after any conflict in which one of your characters was discarded. Gain 3 Influence. (Deluxe text change: gain 4 Influence if it was your ambassador.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_negotiated_surrender",
+                         "title":  "Negotiated Surrender",
+                         "text":  "Play after a Military conflict. The loser may keep one fleet from being rotated. Gain 1 Influence. (Deluxe text change: loser also draws 1 card.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_no_escape",
+                         "title":  "No Escape",
+                         "text":  "Play after a Military conflict. The loser may not withdraw any fleets; all committed fleets are rotated. (Deluxe text change: loser also loses 1 Influence.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_paying_for_sins",
+                         "title":  "Paying for Sins",
+                         "text":  "Play on an opponent after they lose an Intrigue conflict. That opponent must rotate their highest-Intrigue character. (Deluxe text change: opponent also loses 1 Influence.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_personal_involvement",
+                         "title":  "Personal Involvement",
+                         "text":  "Play after losing any conflict. Draw 1 card. (Deluxe text change: draw 2 cards instead if your ambassador was in the conflict.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_public_apology",
+                         "title":  "Public Apology",
+                         "text":  "Play on an opponent after they lose a Military conflict. That opponent loses 2 Influence. (Deluxe text change: opponent also cannot initiate Military conflicts next round.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_racial_hatred",
+                         "title":  "Racial Hatred",
+                         "text":  "Play on an opponent after they lose any conflict. All conflicts between you and that player gain +1 for the rest of the game. (Deluxe art change.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_refugees",
+                         "title":  "Refugees",
+                         "text":  "Play after winning a Military conflict. Gain 1 Influence for each Location card you have in play. (Deluxe text change: minimum 1 Influence even with no Locations.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_repairing_the_past",
+                         "title":  "Repairing the Past",
+                         "text":  "Play after winning any conflict. Heal one face-down character in your Inner Circle. (Deluxe text change: also draw 1 card.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_rescue",
+                         "title":  "Rescue",
+                         "text":  "Play after a Military conflict. Return one rotated fleet to unrotated state. (Deluxe text change: may now also heal one damaged character.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_retribution",
+                         "title":  "Retribution",
+                         "text":  "Play after winning any conflict. The loser must rotate one of their Inner Circle characters. (Deluxe text change: winner chooses which character is rotated.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_reverse_advances",
+                         "title":  "Reverse Advances",
+                         "text":  "Play after losing a Diplomacy or Intrigue conflict. Negate the winner\u0027s Influence gain. (Deluxe text change: you also gain 1 Influence when this negation occurs.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_rivalry",
+                         "title":  "Rivalry",
+                         "text":  "Play after participating in a Diplomacy conflict. Gain 1 Influence if you were the initiator or if you supported the winner. (Deluxe text change: gain 2 Influence if both conditions are true.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_secondary_experience",
+                         "title":  "Secondary Experience",
+                         "text":  "Play after any conflict in which you participated as a supporter and the initiator won. Gain 1 Influence. (Deluxe type change: now classified as Aftermath - Won rather than Aftermath - Won Participant.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_wear_and_tear",
+                         "title":  "Wear and Tear",
+                         "text":  "Play after a Military conflict. All fleets that participated are rotated. (Deluxe art/text change: winner may exempt one of their own fleets from rotation.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_am_wounded",
+                         "title":  "Wounded",
+                         "text":  "Play on an opponent after they lose an Intrigue or Military conflict. One of their Inner Circle characters is damaged. (Deluxe text change: you choose which character is damaged.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_commercial_telepaths",
+                         "title":  "Commercial Telepaths",
+                         "text":  "Rotate this Group and choose a Character. For as long as this Group stays rotated, that Character adds half its Psi (rounded up) to its Diplomacy. (Deluxe rules change: may choose any Character, including opponents\u0027.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_damage_control_team",
+                         "title":  "Damage Control Team",
+                         "text":  "Rotate this Group after any Military conflict. Unrotate one of your fleets. (Deluxe art change: new artwork.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_diplomatic_corps",
+                         "title":  "Diplomatic Corps",
+                         "text":  "Rotate this Group during any Diplomacy conflict. Add 2 to your Diplomacy total. (Deluxe text change: if you win, draw 1 card.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_extended_contacts",
+                         "title":  "Extended Contacts",
+                         "text":  "Rotate this Group any time. Draw 1 card. (Deluxe text change: draw 2 cards if you have 3+ characters in Inner Circle.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_military_cadre",
+                         "title":  "Military Cadre",
+                         "text":  "Rotate this Group during any Military conflict. Add 2 to your Military total. (Deluxe text change: bonus increased to +3.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_military_telepaths",
+                         "title":  "Military Telepaths",
+                         "text":  "Rotate this Group during any Psi conflict. Add 3 to your Psi total. (Deluxe text change: also adds +1 to Intrigue conflicts.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_observers",
+                         "title":  "Observers",
+                         "text":  "Rotate this Group after any conflict. Look at all players\u0027 hands simultaneously. (Deluxe text change: may also discard 1 card from any one hand.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_ranger_strike_team",
+                         "title":  "Ranger Strike Team",
+                         "text":  "Rotate this Group during any Military or Intrigue conflict. Add 2 to your total. (Deluxe text change: bonus increased to +3.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_rangers_surveillance",
+                         "title":  "Rangers Surveillance",
+                         "text":  "Rotate this Group any time. Look at the top 3 cards of any player\u0027s draw pile and rearrange them. (Deluxe text change: may look at top 5 cards instead.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_secret_police",
+                         "title":  "Secret Police",
+                         "text":  "Rotate this Group during any Intrigue conflict. Add 2 to your Intrigue total. If you win, the loser must also rotate one character. (Deluxe text change: bonus increased to +3.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_spin_doctors",
+                         "title":  "Spin Doctors",
+                         "text":  "Rotate this Group after any conflict. Change the perceived winner of a Diplomacy conflict for Influence gain purposes.",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_war_college",
+                         "title":  "War College",
+                         "text":  "Rotate this Group during any Military conflict. Add 2 to your Military total. (Deluxe text change: also draw 1 card after the conflict resolves.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_influential_lords",
+                         "title":  "Influential Lords",
+                         "text":  "Centauri only. At the start of each round, gain 1 Influence if you have 3 or more Centauri characters in your Inner Circle. (Deluxe text change: threshold reduced to 2 characters.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_group_wind_swords",
+                         "title":  "Wind Swords",
+                         "text":  "Minbari only. Rotate this Group during any Military conflict. Add 3 to your Military total. (Deluxe text change: bonus increased to +4.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_loc_ragesh_iii",
+                         "title":  "Ragesh III",
+                         "text":  "Centauri agricultural colony. Provides 1 Influence per round. (Deluxe text change: also provides +1 to Centauri Intrigue conflicts at this location.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_loc_proxima_iii",
+                         "title":  "Proxima III",
+                         "text":  "Human colony. Provides 1 Influence per round. Human Military conflicts here gain +1. (Deluxe text change: also gains +1 to Intrigue conflicts.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_loc_quadrant_14",
+                         "title":  "Quadrant 14",
+                         "text":  "Narn border territory. Provides 1 Influence per round. Narn Military conflicts here gain +2. (Deluxe text change: bonus also applies when Narn defends this territory.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_loc_quadrant_37",
+                         "title":  "Quadrant 37",
+                         "text":  "Narn outer territory. Provides 1 Influence per round. (Deluxe text change: also gain 1 extra Influence when winning a Military conflict while controlling this.)",
+                         "status":  "unverified"
+                     },
+                     {
+                         "id":  "de_loc_sleeping_zhadum",
+                         "title":  "Sleeping Z\u0027ha\u0027dum",
+                         "text":  "Shadow homeworld. Any faction. Provides 2 Influence per round. While in play, all Intrigue conflicts gain +1. Cannot be seized by Diplomacy conflicts. (Deluxe major change: now also cannot be seized by Psi conflicts.)",
+                         "status":  "unverified"
+                     }
+                 ]
+}

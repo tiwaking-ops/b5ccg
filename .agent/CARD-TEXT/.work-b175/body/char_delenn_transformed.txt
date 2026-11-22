@@ -1,0 +1,18 @@
+TITLE: Delenn Transformed
+TYPE_LINE: Minbari Character
+BADGES: top-left-ramp-upper,two-glyph,07 ; top-left-ramp-lower,two-glyph,04
+IDENTITY-UNRESOLVED: ramps not labelled; digits recorded as printed. NO bottom-right orb observed on this printing.
+TRAITS: none printed
+RULES_TEXT:
+Religious Caste.
+You may sponsor characters
+from other races at -2 cost.
+The Chrysalis event is required
+to bring Delenn Transformed into play.
+
+FLAVOUR_TEXT:
+"My heart has not changed."
+   --Delenn
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible. Icons bottom-left (flowers and triangles) noted, not transcribed.

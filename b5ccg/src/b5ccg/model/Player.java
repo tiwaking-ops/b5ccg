@@ -107,11 +107,28 @@ public class Player {
     public boolean applyInfluence(int n) {
         if (n < 0 || appliedPool < n) return false;
         appliedPool -= n;
+        // B5-0270: every influence this faction applies is counted, so a
+        // printed "for every 2 influence you apply" clause has a number to read.
+        // The counter is per-turn and reset by restoreAppliedPool / the round
+        // sweep, matching what "this turn" means in the printed text.
+        influenceAppliedThisTurn += n;
         return true;
     }
     /** Compatibility name; spending always consumes the per-turn pool. */
     public boolean spendInfluence(int n) { return applyInfluence(n); }
     public void restoreAppliedPool() { appliedPool = influence; }
+
+    // ── B5-0270: per-turn applied-influence accumulator ──────────────────────
+    // Miagi Hidoshi: "For every 2 influence you apply, Miagi Hidoshi gains +1
+    // Diplomacy for the rest of the turn, up to a maximum ability of 10." The
+    // engine had no record of how much influence a faction had applied, so this
+    // counter exists to answer exactly that question. It is deliberately a
+    // counter and not a derived value: applied influence is spent down from the
+    // pool, so the pool alone cannot recover the total applied.
+    private int influenceAppliedThisTurn = 0;
+    public int  getInfluenceAppliedThisTurn() { return influenceAppliedThisTurn; }
+    /** Resets the per-turn accumulator. Called at the turn/round boundary. */
+    public void resetInfluenceAppliedThisTurn() { influenceAppliedThisTurn = 0; }
 
     // ── Identity ─────────────────────────────────────────────────────────────
     public String  getName()    { return name; }

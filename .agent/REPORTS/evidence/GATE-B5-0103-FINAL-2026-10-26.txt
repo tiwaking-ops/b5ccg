@@ -1,0 +1,112 @@
+=== B5 CCG Build ===
+Source: /c/temp/projects/b5ccg/b5ccg/src
+Output: /c/temp/projects/b5ccg/b5ccg/out
+Compiling 243 source files…
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: src\b5ccg\ui\MainWindow.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+3 warnings
+Copying resources…
+
+✓ Build successful. Run with: ./run.sh
+
+=== Verification (RUN_TESTS=1) ===
+Running 41 gate classes (run-all-and-collect; a failure no longer hides later classes).
+Source count: 243  |  Compiled class count: 679
+
+CODE   TIME     RESULT     CLASS
+----------------------------------------------------------------------------
+0      13513ms  PASS       b5ccg.engine.HeadlessConformanceTest
+0      3677ms   PASS       b5ccg.engine.HeadlessFixedSetupTest
+0      1481ms   PASS       b5ccg.engine.HeadlessDrawCadenceTest
+0      8695ms   PASS       b5ccg.engine.HeadlessSmokeTest
+0      7777ms   PASS       b5ccg.engine.B52481HumanPassRoundProbe
+0      2155ms   PASS       b5ccg.engine.HeadlessDoubleRunProbe
+0      186124ms PASS       b5ccg.engine.HeadlessHumanSeatProbe
+0      274ms    PASS       b5ccg.engine.HeadlessAIDifficultyContractTest
+0      407ms    PASS       b5ccg.ai.HeadlessAIScoreFloorTest
+0      1299ms   PASS       b5ccg.engine.HeadlessConflictResolutionProbe
+0      399ms    PASS       b5ccg.engine.HeadlessDrawRoundProbe
+0      395ms    PASS       b5ccg.engine.HeadlessJoinTimingProbe
+0      371ms    PASS       b5ccg.engine.HeadlessHumanConflictAttackWindowTest
+0      255ms    PASS       b5ccg.engine.HeadlessLeadFleetScenarioProbe
+0      556ms    PASS       b5ccg.engine.HeadlessParticipationGatesProbe
+0      754ms    PASS       b5ccg.engine.HeadlessStationVictoryTest
+0      734ms    PASS       b5ccg.engine.HeadlessWarConflictProbe
+0      116079ms PASS       b5ccg.engine.HeadlessRaceStateProbe
+0      241ms    PASS       b5ccg.engine.HeadlessBonusFloorProbe
+0      304ms    PASS       b5ccg.engine.HeadlessTieBreakProbe
+0      433ms    PASS       b5ccg.engine.HeadlessCardIdNamespaceProbe
+0      437ms    PASS       b5ccg.engine.CardSetManifestChecker
+0      389ms    PASS       b5ccg.engine.CardSetManifestCrossCheck
+0      477ms    PASS       b5ccg.engine.HeadlessCanonicalParityProbe
+0      248ms    PASS       b5ccg.engine.HeadlessSortedOutputProbe
+0      438ms    PASS       b5ccg.engine.HeadlessUnimplementedTextTripwire
+0      263ms    PASS       b5ccg.engine.HeadlessInvariantCheckerSelfTest
+0      239ms    PASS       b5ccg.engine.HeadlessVictoryRulesGoldenMaster
+0      260ms    PASS       b5ccg.engine.HeadlessMarkCostRulesProbe
+0      534ms    PASS       b5ccg.engine.HeadlessEffectSchemaProbe
+0      669ms    PASS       b5ccg.engine.HeadlessGroupEffectProbe
+0      211ms    PASS       b5ccg.engine.HeadlessPrintingDiffTriageProbe
+0      445ms    PASS       b5ccg.model.EffectCensusChecker
+0      394ms    PASS       b5ccg.engine.HeadlessRulebookPinProbe
+0      228ms    PASS       b5ccg.model.HeadlessAftermathDetachProbe
+0      2049ms   PASS       b5ccg.ui.GameBoardAgendaBandTest
+0      1872ms   PASS       b5ccg.ui.TrackerColumnFitTest
+0      3991ms   PASS       b5ccg.ui.MainWindowToolbarLayoutTest
+0      2278ms   PASS       b5ccg.ui.MainWindowLeadFleetControlTest
+0      3141ms   PASS       b5ccg.ui.MainWindowAgendaLifecycleControlTest
+0      2823ms   PASS       b5ccg.ui.MainWindowConflictInitiateControlTest
+----------------------------------------------------------------------------
+Summary: 41 passed, 0 failed (of 41 gate classes run)
+Total gate time: 367309ms
+Per-class logs: out_gate/
+✓ Verification passed (all 41 gate classes).
+
+=== Tooling probes (B5-0044) ===
+1      8887ms   FAIL       test-param-guard
+1      12469ms  FAIL       test-flip-ledger
+0      3188ms   PASS       test-effect-schema
+0      10669ms  PASS       test-process-tax-measurement
+0      7522ms   PASS       test-boot-files
+Tooling probes: 3 passed, 2 failed
+
+FAILING TOOLING PROBES:
+  - test-param-guard
+----- tail of test-param-guard (out_gate/test-param-guard.log) -----
+FAIL: 1 problem(s)
+  - ledger-query: valid invocation printed no ledger row. It is supposed to list OPEN rows.
+----- end test-param-guard -----
+  - test-flip-ledger
+----- tail of test-flip-ledger (out_gate/test-flip-ledger.log) -----
+=== flip-ledger acceptance (sandboxed) ===
+  [PASS] case 1
+  [PASS] case 2
+  [PASS] case 3
+  [PASS] case 4
+  [PASS] case 5
+  [PASS] case 6
+  [PASS] case 7
+  [PASS] case 8
+  [PASS] case 9
+  [PASS] case 10
+  [PASS] case 11
+  [PASS] case 12
+  [PASS] case 13
+  [FAIL] case 14
+  [FAIL] case 15
+  [FAIL] case 16
+
+FAIL: 4 of 16 case(s) failed
+  - case 14: a freeze-window row did not block the unblocking flip (exit=-1073741502, status=BLOCKED, backups=0)
+  - case 15: closing the freeze row did not lift the freeze (done exit=-1073741502, reopen exit=-1073741502, statuses OPEN/BLOCKED)
+  - case 16a: new-claim did not refuse the frozen scope (exit=-1073741502, claimWritten=False)
+  - case 16b: the freeze row itself was not claimable (exit=-1073741502, claimWritten=False)
+----- end test-flip-ledger -----
+
+ERROR: 2 tooling probe(s) failed. Exit non-zero.

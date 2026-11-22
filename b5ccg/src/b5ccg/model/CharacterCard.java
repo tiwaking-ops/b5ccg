@@ -87,7 +87,9 @@ public class CharacterCard extends Card {
         if (isFaceDown()) return 0;
         int bonus = (assistantBonus && !isFaceDown()) ? 1 : 0;
         switch (type) {
-            case DIPLOMACY:  return Math.max(0, effective(diplomacy, StatKey.DIPLOMACY) + bonus - getDamageTokens());
+            case DIPLOMACY:  return Math.max(0, effective(diplomacy, StatKey.DIPLOMACY)
+                                        + bonus + printedClauseBonus(StatKey.DIPLOMACY)
+                                        - getDamageTokens());
             case INTRIGUE:   return Math.max(0, effective(intrigue, StatKey.INTRIGUE) + bonus - getDamageTokens());
             case PSI:        return Math.max(0, effective(psi, StatKey.PSI) - getDamageTokens());
             case MILITARY:   return Math.max(0, effective(leadership, StatKey.LEADERSHIP) + bonus - getDamageTokens());
@@ -99,6 +101,26 @@ public class CharacterCard extends Card {
     private int effective(int printed, StatKey stat) {
         if (owner == null) return printed;
         return owner.effectiveStat(getId(), stat, printed, true);
+    }
+
+    /**
+     * B5-0270: the first live consumer of a BEHAVIOUR_CLAUSES clause on a
+     * character's own stat line. Miagi Hidoshi scales with influence applied
+     * this turn, so his Diplomacy is not a constant and cannot live in the
+     * printed field. Returns 0 for every other card.
+     *
+     * Routed through the engine rather than computed here so the clause text and
+     * its cap stay owned by CardEffects.
+     */
+    private int printedClauseBonus(StatKey stat) {
+        if (stat != StatKey.DIPLOMACY) return 0;
+        if (owner == null) return 0;
+        return b5ccg.engine.CardEffects.miagiDiplomacyBonus(
+                owner.getInfluenceAppliedThisTurn()) * (isMiagi() ? 1 : 0);
+    }
+
+    private boolean isMiagi() {
+        return "char_miagi_hidoshi".equals(getId());
     }
 
     /** Printed base plus active bonuses, before rotation or face-down suppression. */

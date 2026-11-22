@@ -17,6 +17,54 @@ param([string]$LedgerPath)
 
 $ErrorActionPreference = 'Stop'
 
+# B5-0288: the permitted character set, MEASURED from the repaired ledger rather
+# than guessed, and written here as a named constant so there is exactly one place
+# to change it.
+#
+# How it was measured (2026-11-22, on the repaired .agent/TASK_LEDGER.md): every
+# distinct code point above 0x7E in the file was enumerated, and exactly those are
+# admitted. Printable ASCII 0x20-0x7E and tab (0x09) are always permitted.
+#
+#   U+00A7  SECTION SIGN            §
+#   U+00D7  MULTIPLICATION SIGN     ×
+#   U+2013  EN DASH                 –
+#   U+2014  EM DASH                 —
+#   U+2192  RIGHTWARDS ARROW        →
+#   U+2248  ALMOST EQUAL TO         ≈
+#
+# Why a closed set. The defect this replaced (B5-0288) is a character
+# substitution that no existing check could see: the em-dash-for-times-sign
+# corruption (12×2 became 12—2) is valid UTF-8 with no mojibake signature, so
+# lint-encoding.ps1 passes it, and test-encoding-guard.ps1 is green on it. A closed
+# permitted set is the only shape that catches a character genuinely outside the
+# vocabulary (U+251C, a C1 control) while still allowing the legitimate six.
+#
+# Note the deliberate consequence: BOTH U+00D7 and U+2014 are permitted, so this
+# check does NOT catch the D6 em-dash-for-times-sign substitution itself. That is
+# required by the row, and it is why the repaired bytes matter - the lint enforces
+# the vocabulary, not the semantics of which member of it a line uses.
+$PermittedNonAscii = @(0x00A7, 0x00D7, 0x2013, 0x2014, 0x2192, 0x2248)
+
+$PermittedNonAsciiSet = New-Object 'System.Collections.Generic.HashSet[int]'
+foreach ($cp in $PermittedNonAscii) { [void]$PermittedNonAsciiSet.Add([int]$cp) }
+
+# Returns the offending code points in one line, or $null when every character is
+# permitted. Applied PER LINE, after the line split, never to the raw file text:
+# the ledger is CRLF and a raw-text scan would flag U+000D on every line.
+function Get-UnpermittedCharacters {
+    param([string]$Line)
+    $bad = New-Object 'System.Collections.Generic.List[string]'
+    for ($i = 0; $i -lt $Line.Length; $i++) {
+        $cp = [int][char]$Line[$i]
+        if ($cp -eq 0x09) { continue }                    # tab
+        if ($cp -ge 0x20 -and $cp -le 0x7E) { continue }  # printable ASCII
+        if ($PermittedNonAsciiSet.Contains($cp)) { continue }
+        $bad.Add(('U+{0:X4}' -f $cp))
+    }
+    if ($bad.Count -eq 0) { return $null }
+    return ($bad | Select-Object -Unique)
+}
+
 # $PSScriptRoot is EMPTY while param defaults are evaluated in an advanced
 # function, which is what [CmdletBinding()] makes this script. A default of
 # (Join-Path (Split-Path -Parent $PSScriptRoot) 'TASK_LEDGER.md') therefore
@@ -47,6 +95,16 @@ $ids = @()
 
 for ($i = 0; $i -lt $lines.Count; $i++) {
     $line = $lines[$i]
+
+    # B5-0288: permitted-character check. Runs on EVERY line, before any of the
+    # table tests below, because those tests `continue` and would otherwise skip
+    # prose lines - and the corruption this replaced was in prose (the reaping
+    # notes), not in a table row.
+    $unpermitted = Get-UnpermittedCharacters -Line $line
+    if ($unpermitted) {
+        Add-Finding ("unpermitted character(s) {0} at line {1}: {2}" -f `
+            ($unpermitted -join ', '), ($i + 1), $line.Trim())
+    }
 
     # Table header opens the region we police.
     if ($line -match '^\|\s*ID\s*\|') { $inTable = $true; $tableClosed = $false; continue }

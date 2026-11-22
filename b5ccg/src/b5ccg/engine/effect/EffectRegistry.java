@@ -6,6 +6,7 @@ import b5ccg.engine.effect.primitives.BespokePrimitives;
 import b5ccg.engine.effect.primitives.ConflictExtraPrimitives;
 import b5ccg.engine.effect.primitives.ConflictPrimitives;
 import b5ccg.engine.effect.primitives.ConvertInfluencePrimitives;
+import b5ccg.engine.effect.primitives.DoublePrimitives;
 import b5ccg.engine.effect.primitives.CostPrimitives;
 import b5ccg.engine.effect.primitives.DamageCombatPrimitives;
 import b5ccg.engine.effect.primitives.DamagePrimitives;
@@ -120,6 +121,7 @@ public final class EffectRegistry {
             reg.addAll(AbilityAsPrimitives.all());
             reg.addAll(GrantPrimitives.all());
             reg.addAll(ConvertInfluencePrimitives.all());
+            reg.addAll(DoublePrimitives.all());
             reg.addAll(VotePrimitives.all());
         } catch (EffectLoadException ele) {
             // Unreachable in practice: the shipped families have distinct

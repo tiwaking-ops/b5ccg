@@ -1,0 +1,10 @@
+{
+    "backup_type": "ledger",
+    "ledger_path": ".agent/TASK_LEDGER.md",
+    "modification_date": "2026-11-08",
+    "modified_by": "opencode-beam-01",
+    "reason": "B5-0211 ledger row BLOCKED→DONE (scan-verification batch char part 2 completed with corrected authoritative data)",
+    "previous_status": "BLOCKED",
+    "new_status": "DONE",
+    "report_file": ".agent/REPORTS/2026-11-08-opencode-nemotron-3-5-super-vl-B5-0211.md"
+}

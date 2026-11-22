@@ -1,0 +1,8 @@
+Title: Sandra Hiroshi
+Cost: 3
+Type: Human Character
+Keywords: (none)
+Text: Events played by you that target Sandra Hiroshi are played at -3 influence cost (minimum cost 0).
+Background: Captain Sandra Hiroshi is the commanding officer of the Omega-Class warship E.A.S. Churchill.
+Loyal to the Earth Alliance Consitution, she is willing to sacrifice her life and her ship if need be.
+Position/Mark: 5

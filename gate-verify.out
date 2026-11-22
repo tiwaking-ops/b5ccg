@@ -1,0 +1,9 @@
+=== B5 CCG Build ===
+Source: /c/temp/projects/b5ccg/b5ccg/src
+Output: /c/temp/projects/b5ccg/b5ccg/out
+Compiling 277 source files…
+javac: invalid flag: --release
+Usage: javac <options> <source files>
+use -help for a list of possible options
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8
+EXITCODE=2

@@ -1,0 +1,26 @@
+[
+    {
+        "assessment_metadata": {
+            "status": "INCORRECT",
+            "assessor_llm": "opencode (GLM-4.5 Flash)",
+            "assessor_date": "2026-10-29",
+            "warning": "This file contains incorrect character statistics. Do not use as reference.",
+            "correct_information_location": "b5ccg/resources/cards/premiere.json",
+            "verification_method": "Physical card scanning by human operator"
+        },
+        "id":  "char_jeffrey_sinclair",
+        "title":  "Jeffrey Sinclair",
+        "type":  "HUMAN_CHARACTER",
+        "subtype":  "CHARACTER_HUMAN",
+        "rarity":  "FIXED",
+        "faction":  "HUMAN",
+        "set":  "PREMIERE",
+        "imageKey":  "jeffrey_sinclair",
+        "text":  "Starting Human Ambassador. Rotate Jeffrey Sinclair to prevent the Minbari tension toward the Humans from increasing for the rest of the turn.",
+        "diplomacy":  5,
+        "intrigue":  3,
+        "psi":  0,
+        "leadership":  4,
+        "isAmbassador":  true
+    }
+]

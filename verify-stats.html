@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B5 CCG Character Stats Verification</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; max-width: 1600px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+    h1 { color: #2c3e50; }
+    h2 { color: #34495e; border-bottom: 2px solid #3498db; padding-bottom: 8px; }
+    .progress { background: #eee; height: 8px; border-radius: 4px; margin-bottom: 20px; overflow: hidden; }
+    .progress-bar { background: #27ae60; height: 100%; transition: width 0.3s; }
+    .progress-text { text-align: right; margin-bottom: 10px; font-size: 14px; color: #666; }
+    
+    .card-row { display: flex; gap: 20px; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin-bottom: 20px; flex-wrap: wrap; }
+    .card-image { flex: 0 0 250px; text-align: center; }
+    .card-image img { max-width: 100%; border: 1px solid #ddd; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+    .card-image .no-image { color: #999; font-style: italic; padding: 50px; border: 2px dashed #ddd; border-radius: 4px; display: inline-block; min-width: 200px; min-height: 280px; }
+    
+    .stats-panel { flex: 1; min-width: 500px; }
+    .stat-row { display: grid; grid-template-columns: 120px 1fr 1fr 1fr 1fr 1fr; gap: 8px; padding: 10px 0; border-bottom: 1px solid #eee; align-items: center; }
+    .stat-row.header { font-weight: bold; color: #2c3e50; background: #f8f9fa; padding: 10px; border-radius: 4px; margin-bottom: 4px; }
+    .stat-label { font-weight: 500; color: #555; }
+    .stat-input { width: 70px; padding: 6px; border: 1px solid #ddd; border-radius: 4px; text-align: center; font-size: 14px; }
+    .stat-input:focus { outline: none; border-color: #3498db; box-shadow: 0 0 0 2px rgba(52,152,219,0.2); }
+    .stat-input.correct { border-color: #27ae60; background: #e8f8f0; }
+    .stat-input.mismatch { border-color: #e74c3c; background: #fdf2f2; }
+    .stat-input.empty { background: #fafafa; color: #999; }
+    .stat-input.changed { border-color: #f39c12; background: #fff8e7; font-weight: bold; }
+    
+    .source-badge { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-weight: bold; margin-left: 4px; }
+    .source-auth { background: #e8f8f0; color: #27ae60; }
+    .source-deployed { background: #e8f0fe; color: #3498db; }
+    .source-proposal { background: #fff3e0; color: #f39c12; }
+    .source-scanned { background: #f3e8ff; color: #9b59b6; }
+    .source-final { background: #e8f8f0; border: 1px solid #27ae60; color: #27ae60; }
+    
+    .actions { display: flex; gap: 10px; margin-top: 20px; padding-top: 20px; border-top: 1px solid #eee; flex-wrap: wrap; }
+    .btn { padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; font-size: 14px; font-weight: 500; transition: all 0.2s; }
+    .btn-primary { background: #27ae60; color: white; }
+    .btn-primary:hover { background: #219a52; }
+    .btn-secondary { background: #3498db; color: white; }
+    .btn-secondary:hover { background: #2980b9; }
+    .btn-danger { background: #e74c3c; color: white; }
+    .btn-danger:hover { background: #c0392b; }
+    .btn-report { background: #9b59b6; color: white; }
+    .btn-report:hover { background: #8e44ad; }
+    
+    .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; flex-wrap: wrap; gap: 10px; }
+    .card-title { font-size: 18px; font-weight: 600; color: #2c3e50; }
+    .card-meta { color: #666; font-size: 13px; }
+    
+    .status-indicator { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 500; }
+    .status-pending { background: #fff3e0; color: #f39c12; }
+    .status-verified { background: #e8f8f0; color: #27ae60; }
+    .status-conflict { background: #fdf2f2; color: #e74c3c; }
+    
+    .legend { display: flex; gap: 20px; margin-bottom: 20px; padding: 15px; background: white; border-radius: 8px; font-size: 13px; flex-wrap: wrap; }
+    .legend-item { display: flex; align-items: center; gap: 6px; }
+    .legend-color { width: 16px; height: 16px; border-radius: 3px; }
+    
+    .nav { position: sticky; top: 0; background: #f5f5f5; padding: 10px 0; z-index: 10; border-bottom: 1px solid #ddd; margin: -20px -20px 20px -20px; }
+    .nav-inner { max-width: 1600px; margin: 0 auto; display: flex; gap: 10px; flex-wrap: wrap; }
+    .nav-btn { padding: 6px 12px; border: 1px solid #ddd; background: white; border-radius: 4px; cursor: pointer; font-size: 12px; }
+    .nav-btn:hover { background: #f0f0f0; }
+    .nav-btn.active { background: #3498db; color: white; border-color: #3498db; }
+    
+    .completed-count { font-weight: bold; color: #27ae60; }
+    
+    /* Report Modal */
+    .modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 1000; justify-content: center; align-items: flex-start; padding: 20px; overflow-y: auto; }
+    .modal-overlay.open { display: flex; }
+    .modal { background: white; border-radius: 8px; max-width: 1200px; width: 100%; max-height: 90vh; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 10px 40px rgba(0,0,0,0.3); }
+    .modal-header { background: #2c3e50; color: white; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+    .modal-header h2 { margin: 0; border: none; color: white; }
+    .modal-close { background: none; border: 1px solid white; color: white; padding: 8px 16px; border-radius: 4px; cursor: pointer; font-size: 14px; }
+    .modal-close:hover { background: white; color: #2c3e50; }
+    .modal-body { padding: 20px; overflow-y: auto; flex: 1; }
+    .modal-tabs { display: flex; gap: 4px; margin-bottom: 20px; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+    .modal-tab { padding: 10px 20px; cursor: pointer; border-radius: 4px 4px 0 0; font-weight: 500; color: #666; border: 1px solid transparent; border-bottom: none; }
+    .modal-tab.active { background: #3498db; color: white; }
+    .modal-tab:hover:not(.active) { background: #f0f0f0; }
+    .modal-panel { display: none; }
+    .modal-panel.active { display: block; animation: fadeIn 0.2s; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    
+    /* Report Tables */
+    .report-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .report-table th, .report-table td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #eee; }
+    .report-table th { background: #f8f9fa; font-weight: 600; color: #2c3e50; position: sticky; top: 0; }
+    .report-table tr:hover { background: #f8f9fa; }
+    .diff-correct { color: #27ae60; font-weight: 500; }
+    .diff-wrong { color: #e74c3c; font-weight: 500; }
+    .diff-changed { color: #f39c12; font-weight: 500; }
+    .diff-missing { color: #999; font-style: italic; }
+    
+    .summary-card { background: white; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+    .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+    .summary-item { text-align: center; padding: 15px; background: #f8f9fa; border-radius: 6px; }
+    .summary-value { font-size: 28px; font-weight: bold; color: #2c3e50; }
+    .summary-label { font-size: 13px; color: #666; margin-top: 4px; }
+    .summary-value.error { color: #e74c3c; }
+    .summary-value.correct { color: #27ae60; }
+    .summary-value.warning { color: #f39c12; }
+    
+    .llm-badge { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-weight: bold; margin: 2px; }
+    .llm-muse { background: #e8f0fe; color: #3498db; }
+    .llm-glm { background: #e8f8f0; color: #27ae60; }
+    .llm-buffy { background: #fff3e0; color: #f39c12; }
+    .llm-nemotron { background: #f3e8ff; color: #9b59b6; }
+    .llm-hermes { background: #e0f2f1; color: #009688; }
+    .llm-unknown { background: #f5f5f5; color: #999; }
+    
+    .text-section { margin-top: 20px; padding: 15px; background: #fafafa; border-radius: 6px; border-left: 4px solid #3498db; }
+    .text-section h4 { margin: 0 0 10px 0; color: #34495e; }
+    .text-diff { font-family: monospace; font-size: 12px; white-space: pre-wrap; }
+    .text-diff .added { background: #e8f8f0; }
+    .text-diff .removed { background: #fdf2f2; text-decoration: line-through; }
+    
+    .faction-filter { display: flex; gap: 8px; margin-bottom: 15px; flex-wrap: wrap; }
+    .faction-btn { padding: 6px 12px; border: 1px solid #ddd; background: white; border-radius: 4px; cursor: pointer; font-size: 12px; }
+    .faction-btn:hover { background: #f0f0f0; }
+    .faction-btn.active { background: #27ae60; color: white; border-color: #27ae60; }
+    .faction-btn.all { background: #3498db; color: white; border-color: #3498db; }
+    
+    .change-log { max-height: 300px; overflow-y: auto; font-family: monospace; font-size: 12px; background: #fafafa; padding: 15px; border-radius: 6px; }
+    .change-entry { padding: 8px; border-bottom: 1px solid #eee; display: flex; gap: 10px; }
+    .change-entry:last-child { border-bottom: none; }
+    .change-time { color: #999; min-width: 120px; }
+    .change-card { font-weight: 500; color: #2c3e50; min-width: 200px; }
+    .change-stat { color: #3498db; min-width: 80px; }
+    .change-from { color: #e74c3c; min-width: 80px; }
+    .change-to { color: #27ae60; min-width: 80px; }
+    .change-source { color: #9b59b6; font-size: 11px; min-width: 100px; }
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <div class="nav-inner">
+      <button class="nav-btn active" onclick="filterCards('all')">All</button>
+      <button class="nav-btn" onclick="filterCards('pending')">Pending</button>
+      <button class="nav-btn" onclick="filterCards('verified')">Verified</button>
+      <button class="nav-btn" onclick="filterCards('conflict')">Conflicts</button>
+      <span style="margin-left: auto; color: #666;">
+        Verified: <span class="completed-count" id="verifiedCount">0</span> / <span id="totalCount">0</span>
+      </span>
+    </div>
+  </div>
+
+  <h1>B5 CCG Character Stats Verification</h1>
+  <p style="color: #666; margin-bottom: 20px;">Review each character's stats across all sources. Edit the "Final" column to confirm or correct. Click <strong>Verify</strong> when done with a card.</p>
+
+  <div class="legend">
+    <div class="legend-item"><span class="legend-color" style="background:#e8f8f0;border:1px solid #27ae60"></span> Authoritative (human-scanned)</div>
+    <div class="legend-item"><span class="legend-color" style="background:#e8f0fe;border:1px solid #3498db"></span> Deployed (premiere.json)</div>
+    <div class="legend-item"><span class="legend-color" style="background:#fff3e0;border:1px solid #f39c12"></span> Proposal (card-pool-corrected)</div>
+    <div class="legend-item"><span class="legend-color" style="background:#f3e8ff;border:1px solid #9b59b6"></span> Printed (Scanned)</div>
+    <div class="legend-item"><span class="legend-color" style="background:#e8f8f0;border:1px solid #27ae60"></span> Final (your verified value)</div>
+  </div>
+
+  <div class="progress"><div class="progress-bar" id="progressBar" style="width: 0%"></div></div>
+  <div class="progress-text"><span id="verifiedCount2">0</span> of <span id="totalCount2">0</span> characters verified</div>
+
+  <div id="debugStatus" style="margin: 10px 0; padding: 8px; background: #f0f0f0; border-radius: 4px; font-size: 12px; font-family: monospace;">
+    <span id="imgMapStatus">Loading image map...</span> | <span id="imgCount">0</span> images mapped
+  </div>
+
+  <div class="faction-filter" id="factionFilter"></div>
+
+  <div id="cardsContainer"></div>
+
+  <div style="margin-top: 30px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+    <button class="btn btn-primary" onclick="saveResults()">Save Verified Results (JSON)</button>
+    <button class="btn btn-secondary" onclick="exportCSV()">Export as CSV</button>
+    <button class="btn btn-secondary" onclick="loadSaved()">Load Previous Save</button>
+    <button class="btn btn-report" onclick="openReportModal()">📊 Generate Comprehensive Report</button>
+    <button class="btn btn-danger" onclick="clearAllVerification()">🗑️ Clear All Verification (Start Fresh)</button>
+  </div>
+
+  <!-- Report Modal -->
+  <div class="modal-overlay" id="reportModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>📊 Comprehensive Verification Report</h2>
+        <button class="modal-close" onclick="closeReportModal()">Close</button>
+      </div>
+      <div class="modal-tabs">
+        <button class="modal-tab active" onclick="showReportTab('summary')">Summary</button>
+        <button class="modal-tab" onclick="showReportTab('perCard')">Per-Card Diff</button>
+        <button class="modal-tab" onclick="showReportTab('sourceAccuracy')">Source Accuracy</button>
+        <button class="modal-tab" onclick="showReportTab('llmAttribution')">LLM Attribution</button>
+        <button class="modal-tab" onclick="showReportTab('changeLog')">Change Log</button>
+        <button class="modal-tab" onclick="showReportTab('textDiff')">Text Diff</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-panel active" id="panel-summary"></div>
+        <div class="modal-panel" id="panel-perCard"></div>
+        <div class="modal-panel" id="panel-sourceAccuracy"></div>
+        <div class="modal-panel" id="panel-llmAttribution"></div>
+        <div class="modal-panel" id="panel-changeLog"></div>
+        <div class="modal-panel" id="panel-textDiff"></div>
+      </div>
+    </div>
+  </div>
+
+<script>
+// ============ LLM ATTRIBUTION MAPPING ============
+const SOURCE_LLM_MAP = {
+  authoritative: {
+    primary: 'GLM-4.5 Flash',
+    verificationAgents: ['Buffy (Freebuff)', 'Nemotron 3.5 Super VL Free', 'hermes-beam-03'],
+    notes: 'Human-scanned physical cards, 10x magnification for badges, cross-verified across 3 agents'
+  },
+  deployed: {
+    primary: 'Multiple (legacy)',
+    verificationAgents: [],
+    notes: 'Current deployed premiere.json - mixed provenance, some stats corrected Oct 2026'
+  },
+  proposal: {
+    primary: 'Muse Spark (Claude v1)',
+    verificationAgents: [],
+    notes: 'docs/proposals/card-pool-corrected-premiere-v1.json - candidate tier, known errors (e.g., Sinclair Intrigue=3)'
+  },
+  printed: {
+    primary: 'Multiple (Nemotron 3.5 Super VL, Buffy/Freebuff, hermes-beam-03, GLM 5.3 Flash)',
+    verificationAgents: [],
+    notes: 'Extracted from scan-attempt-inventory-report.md — 92 character scan attempts from .agent/CARD-TEXT/ with badge readings, rules text, flavor text, traits. Various model families across multiple sessions.'
+  }
+};
+
+function getLLMBadge(sourceKey) {
+  const map = SOURCE_LLM_MAP[sourceKey];
+  if (!map) return '<span class="llm-badge llm-unknown">Unknown</span>';
+  let html = `<span class="llm-badge llm-${map.primary.toLowerCase().replace(/[^a-z]/g,'')}">${map.primary}</span>`;
+  for (const agent of map.verificationAgents) {
+    const cls = agent.toLowerCase().includes('buffy') ? 'buffy' : 
+                agent.toLowerCase().includes('nemotron') ? 'nemotron' :
+                agent.toLowerCase().includes('hermes') ? 'hermes' : 'unknown';
+    html += `<span class="llm-badge llm-${cls}">${agent}</span>`;
+  }
+  return html;
+}
+
+// ============ DATA LOADING ============
+const sources = { printed: null, deployed: null, proposal: null, authoritative: null };
+const statFields = ['diplomacy', 'intrigue', 'psi', 'leadership', 'cost'];
+const textFields = ['text', 'flavorText'];
+let allCharacters = [];
+let verificationState = {}; // { cardId: { verified: bool, stats: {}, textChanges: {} } }
+let imageMap = {};
+let changeLog = []; // [{time, cardId, cardTitle, stat, from, to, source}]
+
+async function loadAllSources() {
+  try {
+    const imgResp = await fetch('verify-images/image-map.json');
+    imageMap = await imgResp.json();
+    document.getElementById('imgMapStatus').textContent = 'Image map loaded ✓';
+    document.getElementById('imgCount').textContent = Object.keys(imageMap).length;
+
+    // Load PRINTED (scanned) data from scan-attempt-inventory-report.md extraction
+    const printedResp = await fetch('scan-data.json');
+    const printedData = await printedResp.json();
+    sources.printed = printedData; // Already keyed by cardId
+
+    // Load deployed (current premiere.json)
+    const depResp = await fetch('b5ccg/resources/cards/premiere.json');
+    const depData = await depResp.json();
+    sources.deployed = {};
+    for (const c of depData.cards) if (c.type === 'CHARACTER') sources.deployed[c.id] = c;
+
+    // Load proposal (corrected database)
+    const propResp = await fetch('docs/proposals/card-pool-corrected-premiere-v1.json');
+    const propData = await propResp.json();
+    sources.proposal = {};
+    const propCards = propData.cards || propData;
+    for (const c of propCards) if (c.type === 'CHARACTER') sources.proposal[c.id] = c;
+
+    // Load authoritative (4 starting ambassadors only)
+    const authResp = await fetch('authoritative-character-data.json');
+    const authData = await authResp.json();
+    sources.authoritative = {};
+    for (const c of authData.characters) sources.authoritative[c.id] = c;
+
+    // Load Tiwa's verified stats
+    try {
+      const verifiedResp = await fetch('verified-character-stats-tiwa.json');
+      if (verifiedResp.ok) {
+        const verifiedData = await verifiedResp.json();
+        // Handle both {verified: {...}} and {...} formats
+        const dataToLoad = verifiedData.verified || verifiedData;
+        for (const [id, v] of Object.entries(dataToLoad)) {
+          verificationState[id] = { 
+            verified: v.verified !== false, 
+            stats: v.stats || {}, 
+            textChanges: v.textChanges || {} 
+          };
+        }
+        if (verifiedData.changes) changeLog = verifiedData.changes;
+        console.log('Loaded Tiwa verified stats:', Object.keys(dataToLoad).length, 'cards');
+      }
+    } catch (e) {
+      console.log('Could not load verified-character-stats-tiwa.json:', e.message);
+    }
+
+    // Build character list from printed data (all scanned cards)
+    allCharacters = Object.values(sources.deployed).filter(c => c.type === 'CHARACTER');
+    allCharacters.sort((a, b) => a.title.localeCompare(b.title));
+    
+    renderFactionFilter();
+    renderAllCards();
+    updateProgress();
+  } catch (e) {
+    console.error('Failed to load sources:', e);
+    document.getElementById('cardsContainer').innerHTML = '<p style="color:red; padding:20px">Error loading data: ' + e.message + '</p>';
+  }
+}
+
+function renderFactionFilter() {
+  const factions = [...new Set(allCharacters.map(c => c.faction))].sort();
+  const container = document.getElementById('factionFilter');
+  container.innerHTML = '<button class="faction-btn all active" onclick="filterFaction(\'all\')">All Factions</button>';
+  for (const f of factions) {
+    container.innerHTML += `<button class="faction-btn" onclick="filterFaction('${f}')">${f}</button>`;
+  }
+}
+
+let currentFactionFilter = 'all';
+function filterFaction(faction) {
+  currentFactionFilter = faction;
+  document.querySelectorAll('.faction-btn').forEach(b => b.classList.toggle('active', b.textContent === (faction === 'all' ? 'All Factions' : faction)));
+  filterCards(document.querySelector('.nav-btn.active')?.dataset.filter || 'all');
+}
+
+// ============ RENDERING ============
+function renderAllCards() {
+  const container = document.getElementById('cardsContainer');
+  container.innerHTML = '';
+  for (const char of allCharacters) {
+    if (currentFactionFilter !== 'all' && char.faction !== currentFactionFilter) continue;
+    container.appendChild(createCardElement(char));
+  }
+  document.getElementById('totalCount').textContent = allCharacters.filter(c => currentFactionFilter === 'all' || c.faction === currentFactionFilter).length;
+  document.getElementById('totalCount2').textContent = allCharacters.length;
+}
+
+function createCardElement(char) {
+  const div = document.createElement('div');
+  div.className = 'card-row';
+  div.dataset.cardId = char.id;
+  div.dataset.faction = char.faction;
+  
+  const state = verificationState[char.id] || { verified: false, stats: {}, textChanges: {} };
+  const hasConflict = checkConflict(char);
+  
+  const imageFile = imageMap[char.imageKey];
+  // Add cache-busting timestamp to force fresh image loads
+  const cacheBust = '?v=' + Date.now();
+  const imagePath = imageFile ? `verify-images/${imageFile}${cacheBust}` : '';
+  
+  div.innerHTML = `
+    <div class="card-image">
+      <img src="${imagePath}" alt="${char.title}" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+      <div class="no-image" style="display:none">No image found<br><small>${char.imageKey}</small></div>
+      <div style="margin-top: 10px; font-size: 12px; color: #666;">${char.faction} • ${char.rarity}</div>
+    </div>
+    <div class="stats-panel">
+      <div class="card-header">
+        <div>
+          <div class="card-title">${char.title}</div>
+          <div class="card-meta">ID: ${char.id} | Subtype: ${char.subtype}</div>
+        </div>
+        <span class="status-indicator ${state.verified ? 'status-verified' : (hasConflict ? 'status-conflict' : 'status-pending')}" id="status-${char.id}">
+          ${state.verified ? '✓ Verified' : (hasConflict ? '⚠ Conflicts' : '○ Pending')}
+        </span>
+      </div>
+      
+      <div class="stat-row header">
+        <div class="stat-label">Stat</div>
+        <div><span class="source-badge source-auth">Authoritative</span>${getLLMBadge('authoritative')}</div>
+        <div><span class="source-badge source-deployed">Deployed</span>${getLLMBadge('deployed')}</div>
+        <div><span class="source-badge source-proposal">Proposal</span>${getLLMBadge('proposal')}</div>
+        <div><span class="source-badge source-scanned">Printed (Scanned)</span>${getLLMBadge('printed')}</div>
+        <div><span class="source-badge source-final">Final</span></div>
+      </div>
+      
+      ${statFields.map(stat => `
+      <div class="stat-row" data-stat="${stat}">
+        <div class="stat-label">${stat.charAt(0).toUpperCase() + stat.slice(1)}</div>
+        <div>${getStat(sources.authoritative, char.id, stat)}</div>
+        <div>${getStat(sources.deployed, char.id, stat)}</div>
+        <div>${getStat(sources.proposal, char.id, stat)}</div>
+        <div>${getStat(sources.printed, char.id, stat)}</div>
+        <div><input type="number" class="stat-input" data-stat="${stat}" value="${getFinalStat(char, stat, state)}" min="0" max="99" onchange="updateStat(this, '${char.id}', '${stat}')"></div>
+      </div>
+      `).join('')}
+      
+      <div class="text-section" style="margin-top: 20px; padding: 15px; background: #fafafa; border-radius: 6px; border-left: 4px solid #3498db;">
+        <h4 style="margin: 0 0 10px 0; color: #34495e;">Card Text (Game Effect)</h4>
+        <div style="display: grid; grid-template-columns: 120px 1fr 1fr 1fr 1fr; gap: 8px; margin-bottom: 10px; font-size: 12px; color: #666;">
+          <div>Source</div>
+          <div>Authoritative</div>
+          <div>Deployed</div>
+          <div>Proposal</div>
+          <div>Printed (Scanned)</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 120px 1fr 1fr 1fr 1fr; gap: 8px; align-items: start;">
+          <div style="font-weight: 500; color: #555;">Authoritative</div>
+          <div style="font-size: 13px; white-space: pre-wrap; max-height: 100px; overflow-y: auto;">${escapeHtml(getStatText(sources.authoritative, char.id)) || '—'}</div>
+          <div style="font-size: 13px; white-space: pre-wrap; max-height: 100px; overflow-y: auto;">${escapeHtml(getStatText(sources.deployed, char.id)) || '—'}</div>
+          <div style="font-size: 13px; white-space: pre-wrap; max-height: 100px; overflow-y: auto;">${escapeHtml(getStatText(sources.proposal, char.id)) || '—'}</div>
+          <div style="font-size: 13px; white-space: pre-wrap; max-height: 100px; overflow-y: auto;">${escapeHtml(getStatText(sources.printed, char.id)) || '—'}</div>
+        </div>
+        <div style="margin-top: 10px;">
+          <label style="display: block; font-weight: 500; margin-bottom: 5px;">Final Card Text (editable):</label>
+          <textarea class="stat-input" data-stat="text" style="width: 100%; min-height: 80px; padding: 8px; font-family: inherit; font-size: 13px; border: 1px solid #ddd; border-radius: 4px; resize: vertical;" onchange="updateText(this, '${char.id}')">${getFinalText(char, state)}</textarea>
+        </div>
+      </div>
+      
+      <div class="text-section" style="margin-top: 15px; padding: 15px; background: #fafafa; border-radius: 6px; border-left: 4px solid #9b59b6;">
+        <h4 style="margin: 0 0 10px 0; color: #34495e;">Flavour Text (Background/Lore)</h4>
+        <div style="display: grid; grid-template-columns: 120px 1fr 1fr 1fr 1fr; gap: 8px; margin-bottom: 10px; font-size: 12px; color: #666;">
+          <div>Source</div>
+          <div>Authoritative</div>
+          <div>Deployed</div>
+          <div>Proposal</div>
+          <div>Printed (Scanned)</div>
+        </div>
+        <div style="display: grid; grid-template-columns: 120px 1fr 1fr 1fr 1fr; gap: 8px; align-items: start;">
+          <div style="font-weight: 500; color: #555;">Authoritative</div>
+          <div style="font-size: 13px; white-space: pre-wrap; max-height: 100px; overflow-y: auto;">${escapeHtml(getFlavorText(sources.authoritative, char.id)) || '—'}</div>
+          <div style="font-size: 13px; white-space: pre-wrap; max-height: 100px; overflow-y: auto;">${escapeHtml(getFlavorText(sources.deployed, char.id)) || '—'}</div>
+          <div style="font-size: 13px; white-space: pre-wrap; max-height: 100px; overflow-y: auto;">${escapeHtml(getFlavorText(sources.proposal, char.id)) || '—'}</div>
+          <div style="font-size: 13px; white-space: pre-wrap; max-height: 100px; overflow-y: auto;">${escapeHtml(getFlavorText(sources.printed, char.id)) || '—'}</div>
+        </div>
+        <div style="margin-top: 10px;">
+          <label style="display: block; font-weight: 500; margin-bottom: 5px;">Final Flavour Text (editable):</label>
+          <textarea class="stat-input" data-stat="flavorText" style="width: 100%; min-height: 80px; padding: 8px; font-family: inherit; font-size: 13px; border: 1px solid #ddd; border-radius: 4px; resize: vertical;" onchange="updateFlavorText(this, '${char.id}')">${getFinalFlavorText(char, state)}</textarea>
+        </div>
+      </div>
+      
+      <div class="actions">
+        <button class="btn btn-primary" onclick="verifyCard('${char.id}')">✓ Verify This Card</button>
+        <button class="btn btn-secondary" onclick="autoFill('${char.id}', 'printed')">Use Printed (Scanned)</button>
+        <button class="btn btn-secondary" onclick="autoFill('${char.id}', 'authoritative')">Use Authoritative</button>
+        <button class="btn btn-secondary" onclick="autoFill('${char.id}', 'deployed')">Use Deployed</button>
+        <button class="btn btn-secondary" onclick="autoFill('${char.id}', 'proposal')">Use Proposal</button>
+        <button class="btn btn-danger" onclick="resetCard('${char.id}')">Reset</button>
+      </div>
+    </div>
+  `;
+  
+  setTimeout(() => highlightMismatches(div), 0);
+  return div;
+}
+
+function getStat(source, cardId, stat) {
+  if (!source || !source[cardId]) return '<span class="empty">—</span>';
+  
+  // Printed source has badges object
+  if (source === sources.printed && source[cardId]?.badges) {
+    const val = source[cardId].badges[stat];
+    return val !== undefined && val !== null ? val : '<span class="empty">—</span>';
+  }
+  
+  // Other sources have direct stat fields
+  const val = source[cardId]?.[stat];
+  return val !== undefined && val !== null ? val : '<span class="empty">—</span>';
+}
+
+function getFinalStat(char, stat, state) {
+  if (state.stats && state.stats[stat] !== undefined) return state.stats[stat];
+  // Default to Printed (Scanned) data ONLY - no fallback to Deployed
+  const printed = sources.printed?.[char.id];
+  if (printed?.badges?.[stat] !== undefined) return printed.badges[stat];
+  if (printed?.[stat] !== undefined) return printed[stat];
+  // No fallback to deployed - show empty if Printed has no value
+  return '';
+}
+
+function getStatText(source, cardId) {
+  if (!source || !source[cardId]) return '';
+  // Printed source has rulesText
+  if (source === sources.printed) return source[cardId]?.rulesText || '';
+  return source[cardId]?.text || '';
+}
+
+function getFlavorText(source, cardId) {
+  if (!source || !source[cardId]) return '';
+  // Printed source has flavorText
+  if (source === sources.printed) return source[cardId]?.flavorText || '';
+  return source[cardId]?.flavorText || source[cardId]?.flavourText || source[cardId]?.loreText || '';
+}
+
+function getFinalText(char, state) {
+  if (state.textChanges && state.textChanges.final !== undefined) return state.textChanges.final;
+  // Default to Printed (Scanned) data ONLY - no fallback to Deployed
+  const printed = sources.printed?.[char.id];
+  if (printed?.rulesText !== undefined) return printed.rulesText;
+  return '';
+}
+
+function getFinalFlavorText(char, state) {
+  if (state.textChanges && state.textChanges.flavorText !== undefined) return state.textChanges.flavorText;
+  // Default to Printed (Scanned) data ONLY - no fallback to Deployed
+  const printed = sources.printed?.[char.id];
+  if (printed?.flavorText !== undefined) return printed.flavorText;
+  return '';
+}
+
+function escapeHtml(text) {
+  if (!text) return '';
+  return text.replace(/&/g, '&').replace(/</g, '<').replace(/>/g, '>').replace(/"/g, '"').replace(/'/g, '&#039;');
+}
+
+function updateText(textarea, cardId) {
+  if (!verificationState[cardId]) verificationState[cardId] = { verified: false, stats: {}, textChanges: {} };
+  if (!verificationState[cardId].textChanges) verificationState[cardId].textChanges = {};
+  verificationState[cardId].textChanges.final = textarea.value;
+  
+  // Track text change
+  const char = sources.deployed[cardId];
+  const oldText = verificationState[cardId].textChanges.previous || char?.text || '';
+  if (oldText !== textarea.value) {
+    changeLog.push({
+      time: new Date().toISOString(),
+      cardId,
+      cardTitle: char?.title || cardId,
+      stat: 'text',
+      from: oldText.substring(0, 100) + (oldText.length > 100 ? '...' : ''),
+      to: textarea.value.substring(0, 100) + (textarea.value.length > 100 ? '...' : ''),
+      source: 'manual',
+      sourceValues: {
+        authoritative: getStatText(sources.authoritative, cardId),
+        deployed: getStatText(sources.deployed, cardId),
+        proposal: getStatText(sources.proposal, cardId),
+        printed: getStatText(sources.printed, cardId)
+      }
+    });
+    verificationState[cardId].textChanges.previous = textarea.value;
+  }
+}
+
+function updateFlavorText(textarea, cardId) {
+  if (!verificationState[cardId]) verificationState[cardId] = { verified: false, stats: {}, textChanges: {} };
+  if (!verificationState[cardId].textChanges) verificationState[cardId].textChanges = {};
+  verificationState[cardId].textChanges.flavorText = textarea.value;
+  
+  // Track flavor text change
+  const char = sources.deployed[cardId];
+  const oldText = verificationState[cardId].textChanges.flavorPrevious || char?.flavorText || char?.flavourText || char?.loreText || '';
+  if (oldText !== textarea.value) {
+    changeLog.push({
+      time: new Date().toISOString(),
+      cardId,
+      cardTitle: char?.title || cardId,
+      stat: 'flavorText',
+      from: oldText.substring(0, 100) + (oldText.length > 100 ? '...' : ''),
+      to: textarea.value.substring(0, 100) + (textarea.value.length > 100 ? '...' : ''),
+      source: 'manual',
+      sourceValues: {
+        authoritative: getFlavorText(sources.authoritative, cardId),
+        deployed: getFlavorText(sources.deployed, cardId),
+        proposal: getFlavorText(sources.proposal, cardId),
+        printed: getFlavorText(sources.printed, cardId)
+      }
+    });
+    verificationState[cardId].textChanges.flavorPrevious = textarea.value;
+  }
+}
+
+function clearAllVerification() {
+  if (!confirm('This will unverify ALL cards and reset all stats/text to original values. Continue?')) return;
+  verificationState = {};
+  changeLog = [];
+  localStorage.removeItem('b5ccg-verified-stats');
+  localStorage.removeItem('b5ccg-change-log');
+  renderAllCards();
+  updateProgress();
+  alert('All verification cleared. Starting fresh.');
+}
+
+function checkConflict(char) {
+  const auth = sources.authoritative[char.id];
+  const dep = sources.deployed[char.id];
+  const prop = sources.proposal[char.id];
+  const printed = sources.printed[char.id];
+  for (const stat of statFields) {
+    // For printed source, check badges object
+    let printedVal = printed?.[stat];
+    if (printed?.badges) printedVal = printed.badges[stat];
+    const vals = [auth?.[stat], dep?.[stat], prop?.[stat], printedVal].filter(v => v !== undefined && v !== null);
+    if (new Set(vals).size > 1) return true;
+  }
+  return false;
+}
+
+function highlightMismatches(cardDiv) {
+  const inputs = cardDiv.querySelectorAll('.stat-input');
+  inputs.forEach(input => {
+    const stat = input.dataset.stat;
+    const row = input.closest('.stat-row');
+    const sourceVals = row.querySelectorAll('div:nth-child(2), div:nth-child(3), div:nth-child(4), div:nth-child(5)');
+    const vals = Array.from(sourceVals).map(d => d.textContent.trim()).filter(v => v !== '—' && v !== '');
+    const unique = new Set(vals);
+    input.classList.remove('correct', 'mismatch', 'empty', 'changed');
+    if (unique.size > 1) input.classList.add('mismatch');
+    else if (vals.length > 0) input.classList.add('correct');
+    else input.classList.add('empty');
+  });
+}
+
+function updateStat(input, cardId, stat) {
+  const oldVal = verificationState[cardId]?.stats?.[stat];
+  const newVal = input.value === '' ? undefined : parseInt(input.value);
+  
+  if (!verificationState[cardId]) verificationState[cardId] = { verified: false, stats: {}, textChanges: {} };
+  verificationState[cardId].stats[stat] = newVal;
+  
+  // Track change if value actually changed
+  if (oldVal !== newVal) {
+    const char = sources.deployed[cardId];
+    const sources_val = {
+      authoritative: sources.authoritative[cardId]?.[stat],
+      deployed: sources.deployed[cardId]?.[stat],
+      proposal: sources.proposal[cardId]?.[stat],
+      printed: sources.printed[cardId]?.badges?.[stat] ?? sources.printed[cardId]?.[stat]
+    };
+    // Determine which source this matches (if any)
+    let matchedSource = 'manual';
+    for (const [src, val] of Object.entries(sources_val)) {
+      if (val === newVal) { matchedSource = src; break; }
+    }
+    changeLog.push({
+      time: new Date().toISOString(),
+      cardId,
+      cardTitle: char?.title || cardId,
+      stat,
+      from: oldVal,
+      to: newVal,
+      source: matchedSource,
+      sourceValues: sources_val
+    });
+  }
+  
+  // Update mismatch highlighting
+  const cardDiv = document.querySelector(`[data-card-id="${cardId}"]`);
+  if (cardDiv) highlightMismatches(cardDiv);
+}
+
+function verifyCard(cardId) {
+  const state = verificationState[cardId] || { verified: false, stats: {}, textChanges: {} };
+  state.verified = true;
+  verificationState[cardId] = state;
+  
+  const cardDiv = document.querySelector(`[data-card-id="${cardId}"]`);
+  if (cardDiv) {
+    const statusEl = cardDiv.querySelector('.status-indicator');
+    statusEl.className = 'status-indicator status-verified';
+    statusEl.textContent = '✓ Verified';
+  }
+  updateProgress();
+}
+
+function autoFill(cardId, sourceKey) {
+  const src = sources[sourceKey];
+  if (!src || !src[cardId]) return alert(`No ${sourceKey} data for this card`);
+  
+  const state = verificationState[cardId] || { verified: false, stats: {}, textChanges: {} };
+  
+  // Handle printed source which has badges object
+  if (sourceKey === 'printed' && src[cardId]?.badges) {
+    for (const stat of statFields) {
+      if (src[cardId].badges[stat] !== undefined) state.stats[stat] = src[cardId].badges[stat];
+    }
+  } else {
+    for (const stat of statFields) {
+      if (src[cardId][stat] !== undefined) state.stats[stat] = src[cardId][stat];
+    }
+  }
+  
+  // Also fill text (printed has rulesText, others have text)
+  if (sourceKey === 'printed') {
+    if (src[cardId].rulesText !== undefined) {
+      state.textChanges = state.textChanges || {};
+      state.textChanges.final = src[cardId].rulesText;
+    }
+    if (src[cardId].flavorText !== undefined) {
+      state.textChanges = state.textChanges || {};
+      state.textChanges.flavorText = src[cardId].flavorText;
+    }
+  } else {
+    if (src[cardId].text !== undefined) {
+      state.textChanges = state.textChanges || {};
+      state.textChanges.final = src[cardId].text;
+    }
+  }
+  verificationState[cardId] = state;
+  renderAllCards();
+}
+
+function resetCard(cardId) {
+  delete verificationState[cardId];
+  renderAllCards();
+}
+
+function filterCards(filter) {
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  const btn = document.querySelector(`.nav-btn[onclick*="${filter}"]`);
+  if (btn) btn.classList.add('active');
+  
+  const cards = document.querySelectorAll('.card-row');
+  cards.forEach(card => {
+    if (currentFactionFilter !== 'all' && card.dataset.faction !== currentFactionFilter) {
+      card.style.display = 'none'; return;
+    }
+    const cardId = card.dataset.cardId;
+    const state = verificationState[cardId] || { verified: false, stats: {} };
+    const hasConflict = checkConflict(sources.deployed[cardId]);
+    
+    let show = false;
+    if (filter === 'all') show = true;
+    else if (filter === 'pending') show = !state.verified && !hasConflict;
+    else if (filter === 'verified') show = state.verified;
+    else if (filter === 'conflict') show = hasConflict && !state.verified;
+    
+    card.style.display = show ? 'flex' : 'none';
+  });
+}
+
+function updateProgress() {
+  let verified = 0;
+  for (const card of allCharacters) {
+    if (verificationState[card.id]?.verified) verified++;
+  }
+  const pct = allCharacters.length ? Math.round(verified / allCharacters.length * 100) : 0;
+  document.getElementById('progressBar').style.width = pct + '%';
+  document.getElementById('verifiedCount').textContent = verified;
+  document.getElementById('verifiedCount2').textContent = verified;
+}
+
+// ============ SAVE/LOAD ============
+function saveResults() {
+  const output = { verified: {}, stats: {}, text: {}, changes: changeLog };
+  for (const card of allCharacters) {
+    const state = verificationState[card.id];
+    if (state?.verified && state.stats) {
+      output.verified[card.id] = { title: card.title, faction: card.faction, stats: state.stats };
+      output.stats[card.id] = state.stats;
+      if (state.textChanges?.final) output.text[card.id] = state.textChanges.final;
+    }
+  }
+  const blob = new Blob([JSON.stringify(output, null, 2)], {type: 'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = 'verified-character-stats.json'; a.click();
+  URL.revokeObjectURL(url);
+}
+
+function exportCSV() {
+  let csv = 'Card ID,Title,Faction,Diplomacy,Intrigue,Psi,Leadership,Cost,Verified\n';
+  for (const card of allCharacters) {
+    const state = verificationState[card.id];
+    const stats = state?.stats || {};
+    csv += `${card.id},${card.title},${card.faction},${stats.diplomacy||''},${stats.intrigue||''},${stats.psi||''},${stats.leadership||''},${stats.cost||''},${state?.verified ? 'Yes' : 'No'}\n`;
+  }
+  const blob = new Blob([csv], {type: 'text/csv'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a'); a.href = url; a.download = 'verified-character-stats.csv'; a.click();
+  URL.revokeObjectURL(url);
+}
+
+function loadSaved() {
+  const input = document.createElement('input');
+  input.type = 'file'; input.accept = '.json';
+  input.onchange = (e) => {
+    const file = e.target.files[0]; if (!file) return;
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      try {
+        const data = JSON.parse(e.target.result);
+        verificationState = {};
+        for (const [id, v] of Object.entries(data.verified || data)) {
+          verificationState[id] = { verified: v.verified, stats: v.stats, textChanges: v.textChanges || {} };
+        }
+        if (data.changes) changeLog = data.changes;
+        renderAllCards(); updateProgress();
+        alert('Loaded ' + Object.keys(data.verified || data).length + ' verified cards');
+      } catch (err) { alert('Failed to load: ' + err.message); }
+    };
+    reader.readAsText(file);
+  };
+  input.click();
+}
+
+function loadFromLocalStorage() {
+  const saved = localStorage.getItem('b5ccg-verified-stats');
+  if (saved) { try { verificationState = JSON.parse(saved); } catch (e) {} }
+  const savedLog = localStorage.getItem('b5ccg-change-log');
+  if (savedLog) { try { changeLog = JSON.parse(savedLog); } catch (e) {} }
+}
+
+window.addEventListener('beforeunload', () => {
+  localStorage.setItem('b5ccg-verified-stats', JSON.stringify(verificationState));
+  localStorage.setItem('b5ccg-change-log', JSON.stringify(changeLog));
+});
+
+// ============ REPORT GENERATION ============
+function openReportModal() {
+  generateAllReports();
+  document.getElementById('reportModal').classList.add('open');
+}
+function closeReportModal() { document.getElementById('reportModal').classList.remove('open'); }
+function showReportTab(tab) {
+  document.querySelectorAll('.modal-tab').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.modal-panel').forEach(p => p.classList.remove('active'));
+  document.querySelector(`.modal-tab[onclick*="${tab}"]`)?.classList.add('active');
+  document.getElementById(`panel-${tab}`)?.classList.add('active');
+}
+
+function generateAllReports() {
+  generateSummaryReport();
+  generatePerCardReport();
+  generateSourceAccuracyReport();
+  generateLLMAttributionReport();
+  generateChangeLogReport();
+  generateTextDiffReport();
+}
+
+function generateSummaryReport() {
+  const panel = document.getElementById('panel-summary');
+  const verified = allCharacters.filter(c => verificationState[c.id]?.verified);
+  const total = allCharacters.length;
+  const withConflicts = allCharacters.filter(c => checkConflict(c)).length;
+  const totalStats = total * statFields.length;
+  let correctStats = 0, wrongStats = 0, missingStats = 0;
+  
+  for (const card of allCharacters) {
+    const state = verificationState[card.id];
+    for (const stat of statFields) {
+      const finalVal = state?.stats?.[stat] ?? card[stat];
+      const authVal = sources.authoritative[card.id]?.[stat];
+      const depVal = sources.deployed[card.id]?.[stat];
+      const propVal = sources.proposal[card.id]?.[stat];
+      const printedVal = sources.printed[card.id]?.badges?.[stat] ?? sources.printed[card.id]?.[stat];
+      
+      if (finalVal === undefined || finalVal === null) { missingStats++; continue; }
+      // Check against authoritative if available
+      if (authVal !== undefined) {
+        if (finalVal === authVal) correctStats++;
+        else wrongStats++;
+      } else {
+        correctStats++; // no authoritative to compare, assume verified is correct
+      }
+    }
+  }
+  
+  panel.innerHTML = `
+    <div class="summary-card">
+      <h3>Verification Progress</h3>
+      <div class="summary-grid">
+        <div class="summary-item"><div class="summary-value">${verified.length}</div><div class="summary-label">Cards Verified</div></div>
+        <div class="summary-item"><div class="summary-value">${total - verified.length}</div><div class="summary-label">Cards Remaining</div></div>
+        <div class="summary-item"><div class="summary-value">${withConflicts}</div><div class="summary-label">Cards with Conflicts</div></div>
+        <div class="summary-item"><div class="summary-value">${Math.round(verified.length/total*100)}%</div><div class="summary-label">Completion</div></div>
+      </div>
+    </div>
+    <div class="summary-card">
+      <h3>Stat Accuracy (vs Authoritative)</h3>
+      <div class="summary-grid">
+        <div class="summary-item"><div class="summary-value correct">${correctStats}</div><div class="summary-label">Matching Authoritative</div></div>
+        <div class="summary-item"><div class="summary-value error">${wrongStats}</div><div class="summary-label">Differing from Authoritative</div></div>
+        <div class="summary-item"><div class="summary-value warning">${missingStats}</div><div class="summary-label">Missing Final Values</div></div>
+        <div class="summary-item"><div class="summary-value">${totalStats}</div><div class="summary-label">Total Stat Fields</div></div>
+      </div>
+    </div>
+    <div class="summary-card">
+      <h3>Change Log Summary</h3>
+      <div class="summary-grid">
+        <div class="summary-item"><div class="summary-value">${changeLog.length}</div><div class="summary-label">Total Changes Made</div></div>
+        <div class="summary-item"><div class="summary-value">${new Set(changeLog.map(c => c.cardId)).size}</div><div class="summary-label">Cards Modified</div></div>
+        <div class="summary-item"><div class="summary-value">${new Set(changeLog.map(c => c.stat)).size}</div><div class="summary-label">Stat Types Changed</div></div>
+        <div class="summary-item"><div class="summary-value">${changeLog.filter(c => c.source !== 'manual').length}</div><div class="summary-label">Auto-filled from Sources</div></div>
+      </div>
+    </div>
+  `;
+}
+
+function generatePerCardReport() {
+  const panel = document.getElementById('panel-perCard');
+  let html = '<table class="report-table"><thead><tr><th>Card</th><th>Faction</th>';
+  for (const stat of statFields) {
+    html += `<th colspan="5">${stat.charAt(0).toUpperCase() + stat.slice(1)}</th>`;
+  }
+  html += '</tr><tr><th>ID</th><th></th>';
+  for (let i=0;i<4;i++) html += '<th>Auth</th><th>Deploy</th><th>Prop</th><th>Print</th><th>Final</th>';
+  html += '</tr></thead><tbody>';
+  
+  for (const card of allCharacters) {
+    const state = verificationState[card.id] || { stats: {} };
+    const auth = sources.authoritative[card.id];
+    const dep = sources.deployed[card.id];
+    const prop = sources.proposal[card.id];
+    const printed = sources.printed[card.id];
+    
+    html += `<tr><td>${card.id}</td><td>${card.faction}</td>`;
+    for (const stat of statFields) {
+      const finalVal = state.stats[stat] ?? card[stat];
+      const authVal = auth?.[stat]; const depVal = dep?.[stat]; 
+      const propVal = prop?.[stat]; const printedVal = printed?.badges?.[stat] ?? printed?.[stat];
+      
+      const authClass = authVal !== undefined && authVal === finalVal ? 'diff-correct' : 
+                        authVal !== undefined ? 'diff-wrong' : 'diff-missing';
+      const depClass = depVal !== undefined && depVal === finalVal ? 'diff-correct' : 
+                       depVal !== undefined ? 'diff-wrong' : 'diff-missing';
+      const propClass = propVal !== undefined && propVal === finalVal ? 'diff-correct' : 
+                        propVal !== undefined ? 'diff-wrong' : 'diff-missing';
+      const printClass = printedVal !== undefined && printedVal === finalVal ? 'diff-correct' : 
+                         printedVal !== undefined ? 'diff-wrong' : 'diff-missing';
+      const finalClass = finalVal !== undefined ? 'diff-changed' : 'diff-missing';
+      
+      html += `<td class="${authClass}">${authVal !== undefined ? authVal : '—'}</td>`;
+      html += `<td class="${depClass}">${depVal !== undefined ? depVal : '—'}</td>`;
+      html += `<td class="${propClass}">${propVal !== undefined ? propVal : '—'}</td>`;
+      html += `<td class="${printClass}">${printedVal !== undefined ? printedVal : '—'}</td>`;
+      html += `<td class="${finalClass}">${finalVal !== undefined ? finalVal : '—'}</td>`;
+    }
+    html += '</tr>';
+  }
+  html += '</tbody></table>';
+  panel.innerHTML = html;
+}
+
+function generateSourceAccuracyReport() {
+  const panel = document.getElementById('panel-sourceAccuracy');
+  const sourceKeys = ['authoritative', 'deployed', 'proposal', 'printed'];
+  const sourceLabels = { authoritative: 'Authoritative', deployed: 'Deployed', proposal: 'Proposal', printed: 'Printed (Scanned)' };
+  
+  let html = '<h3>Source Accuracy vs Verified Final Values</h3>';
+  html += '<table class="report-table"><thead><tr><th>Source</th><th>LLM</th><th>Total Comparisons</th><th>Matches</th><th>Mismatches</th><th>Missing in Source</th><th>Accuracy</th></tr></thead><tbody>';
+  
+  for (const srcKey of sourceKeys) {
+    let matches = 0, mismatches = 0, missing = 0, total = 0;
+    for (const card of allCharacters) {
+      const state = verificationState[card.id];
+      for (const stat of statFields) {
+        const finalVal = state?.stats?.[stat] ?? card[stat];
+        const srcVal = sources[srcKey][card.id]?.[stat];
+        if (srcVal === undefined) { missing++; continue; }
+        if (finalVal === undefined) continue;
+        total++;
+        if (srcVal === finalVal) matches++; else mismatches++;
+      }
+    }
+    const accuracy = total ? Math.round(matches / total * 100) : 0;
+    html += `<tr><td>${sourceLabels[srcKey]}</td><td>${getLLMBadge(srcKey)}</td><td>${total}</td><td class="diff-correct">${matches}</td><td class="diff-wrong">${mismatches}</td><td class="diff-missing">${missing}</td><td>${accuracy}%</td></tr>`;
+  }
+  html += '</tbody></table>';
+  
+  // Per-stat breakdown
+  html += '<h3 style="margin-top:30px">Per-Stat Accuracy</h3>';
+  for (const stat of statFields) {
+    html += `<h4>${stat.charAt(0).toUpperCase() + stat.slice(1)}</h4>`;
+    html += '<table class="report-table"><thead><tr><th>Source</th><th>Matches</th><th>Mismatches</th><th>Accuracy</th></tr></thead><tbody>';
+    for (const srcKey of sourceKeys) {
+      let matches = 0, mismatches = 0, total = 0;
+      for (const card of allCharacters) {
+        const state = verificationState[card.id];
+        const finalVal = state?.stats?.[stat] ?? card[stat];
+        const srcVal = sources[srcKey][card.id]?.[stat];
+        if (srcVal === undefined || finalVal === undefined) continue;
+        total++; if (srcVal === finalVal) matches++; else mismatches++;
+      }
+      const acc = total ? Math.round(matches/total*100) : 0;
+      html += `<tr><td>${sourceLabels[srcKey]}</td><td class="diff-correct">${matches}</td><td class="diff-wrong">${mismatches}</td><td>${acc}%</td></tr>`;
+    }
+    html += '</tbody></table>';
+  }
+  panel.innerHTML = html;
+}
+
+function generateLLMAttributionReport() {
+  const panel = document.getElementById('panel-llmAttribution');
+  let html = '<h3>LLM Attribution by Source</h3>';
+  html += '<table class="report-table"><thead><tr><th>Source File</th><th>Primary LLM</th><th>Verification Agents</th><th>Notes</th></tr></thead><tbody>';
+  for (const [key, info] of Object.entries(SOURCE_LLM_MAP)) {
+    html += `<tr><td>${key}</td><td>${info.primary}</td><td>${info.verificationAgents.join(', ') || 'None'}</td><td>${info.notes}</td></tr>`;
+  }
+  html += '</tbody></table>';
+  
+  html += '<h3 style="margin-top:30px">Error Attribution by LLM</h3>';
+  html += '<table class="report-table"><thead><tr><th>LLM</th><th>Source(s)</th><th>Total Errors</th><th>Error Rate</th></tr></thead><tbody>';
+  const llmErrors = {};
+  for (const [srcKey, info] of Object.entries(SOURCE_LLM_MAP)) {
+    let errors = 0, total = 0;
+    for (const card of allCharacters) {
+      const state = verificationState[card.id];
+      for (const stat of statFields) {
+        const finalVal = state?.stats?.[stat] ?? card[stat];
+        const srcVal = sources[srcKey][card.id]?.[stat];
+        if (srcVal === undefined || finalVal === undefined) continue;
+        total++; if (srcVal !== finalVal) errors++;
+      }
+    }
+    const llm = info.primary;
+    if (!llmErrors[llm]) llmErrors[llm] = { errors: 0, total: 0, sources: [] };
+    llmErrors[llm].errors += errors;
+    llmErrors[llm].total += total;
+    llmErrors[llm].sources.push(srcKey);
+  }
+  for (const [llm, data] of Object.entries(llmErrors)) {
+    const rate = data.total ? Math.round(data.errors/data.total*100) : 0;
+    html += `<tr><td>${llm}</td><td>${data.sources.join(', ')}</td><td class="diff-wrong">${data.errors}</td><td>${rate}%</td></tr>`;
+  }
+  html += '</tbody></table>';
+  panel.innerHTML = html;
+}
+
+function generateChangeLogReport() {
+  const panel = document.getElementById('panel-changeLog');
+  let html = '<div class="change-log">';
+  for (const entry of changeLog) {
+    html += `<div class="change-entry">
+      <span class="change-time">${new Date(entry.time).toLocaleString()}</span>
+      <span class="change-card">${entry.cardTitle} (${entry.cardId})</span>
+      <span class="change-stat">${entry.stat}</span>
+      <span class="change-from">${entry.from !== undefined ? entry.from : '—'}</span>
+      <span class="change-to">${entry.to !== undefined ? entry.to : '—'}</span>
+      <span class="change-source">source: ${entry.source}</span>
+    </div>`;
+  }
+  html += '</div>';
+  panel.innerHTML = html;
+}
+
+function generateTextDiffReport() {
+  const panel = document.getElementById('panel-textDiff');
+  let html = '<h3>Card Text Comparison (Deployed vs Proposal vs Printed)</h3>';
+  html += '<p style="color:#666">Red = removed, Green = added. Authoritative text not available separately.</p>';
+  
+  for (const card of allCharacters) {
+    const depText = sources.deployed[card.id]?.text || '';
+    const propText = sources.proposal[card.id]?.text || '';
+    const printedText = sources.printed[card.id]?.rulesText || '';
+    
+    if (!depText && !propText && !printedText) continue;
+    
+    html += `<div class="text-section">`;
+    html += `<h4>${card.title} (${card.id})</h4>`;
+    html += `<div class="text-diff"><strong>Deployed:</strong> ${depText || '—'}</div>`;
+    html += `<div class="text-diff"><strong>Proposal:</strong> ${propText || '—'}</div>`;
+    html += `<div class="text-diff"><strong>Printed:</strong> ${printedText || '—'}</div>`;
+    html += `</div>`;
+  }
+  panel.innerHTML = html;
+}
+
+// Init
+loadAllSources();
+</script>
+</body>
+</html>

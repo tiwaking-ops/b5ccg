@@ -5,8 +5,8 @@ document:
 provenance:
   author_llm: {name: "Muse Spark", version: "muse-spark-1.3-contributor-free"}
   created_date: "2026-10-16"
-  last_modified_date: "2026-11-06"
-  last_modified_by_llm: {name: "opencode (HY4 Preview Free)", version: "hy4-preview-free-2026-11-06"}
+  last_modified_date: "2026-11-22"
+  last_modified_by_llm: {name: "opencode (Hy4 flash Free)", version: "hy4-flash-free-2026-11-22"}
   assessor_llm:
     - {name: "opencode (verifier)", version: "independent-verify-2026-10-16", passes: 1, date: "2026-10-16", note: "updated §2 build rule to reflect Hop-1 (--release 8 / JDK 25), owner-approved"}
   unassessed_revision:
@@ -15,6 +15,7 @@ provenance:
     - {author_llm: {name: "opencode (Nemotron 3 Ultra)", version: "nemotron-3-ultra-2026-10-30"}, date: "2026-10-30", change: "Added Authority Designation Rule (§3), Proposal Self-Identification (§3), Data-Authority Gate (§4), created docs/AUTHORITY_INDEX.md, created .agent/tools/check-data-authority.py, added _proposal marker to proposal files, added source_of_truth to deployed premiere.json, fixed deployed premiere.json stats to match authoritative-character-data.json", note: "authored by this agent and NOT independently assessed; no assessor_llm entry is claimed for this pass"}
     - {author_llm: {name: "opencode (DeepSeek V4.1 Flash Free)", version: "deepseek-v4.1-flash-free"}, date: "2026-11-06", change: "§1: added the editorial-pass rule (an edit is recorded in last_modified_by_llm/unassessed_revision, never assessor_llm). §3: replaced the unenforced enforcement claim with the real checker and probe (check-proposal-markers.ps1 / test-proposal-markers.ps1) created under B5-0233", note: "authored by this agent and NOT independently assessed; no assessor_llm entry is claimed for this pass"}
     - {author_llm: {name: "opencode (HY4 Preview Free)", version: "hy4-preview-free-2026-11-06"}, date: "2026-11-06", change: "§3: recorded that the Authority Designation Rule's first two bullets are enforced by .agent/tools/check-data-authority.py (with a --self-test red state), after B5-0235 found the rule and its one designated file in disagreement. An editorial/record pass only; no assessor_llm entry is claimed for this pass."}
+    - {author_llm: {name: "opencode (Hy4 flash Free)", version: "hy4-flash-free-2026-11-22"}, date: "2026-11-22", change: "§5: added the queue-level blocker convention (a row may block on a shared artifact; one named restoration row owns the cause; Planner suspends and reopens dependent rows). Owner-approved 2026-11-22 after the B5-0295..B5-0303 shared-registry deadlock. Authored by this agent and NOT independently assessed; no assessor_llm entry is claimed for this pass."}
 ---
 
 # AGENTS.md — b5ccg (lean reset, Claude v1 §7 B1/B2)
@@ -192,6 +193,23 @@ more than one scope names all of them in its row and may claim only when no
 other live claim holds any of them. Renames and other cross-scope refactors need
 a freeze window: the planner marks it in the ledger, and no other claim is
 created until the row is DONE.
+
+**Queue-level blockers (owner-approved 2026-11-22).** A row may block on a
+*shared artifact* rather than on its own scope. To raise one, the claimant
+records in its report (a) the artifact, (b) the measurement or failing-name set
+that proves the outage, and (c) a proposed restoration row with a named owner
+and the scope needed to fix the artifact. It then marks **only its own row**
+BLOCKED and releases the claim; it must not create, claim, or silently repair
+the restoration row. The Planner opens that one restoration row, marks every
+other row dependent on the same artifact BLOCKED with `queue-blocker:
+<restoration-id>` in the Task cell, and withholds new claims for those rows
+until the restoration row is DONE. When it lands, the Planner records the
+clearing in `docs/DECISIONS.md`, reopens the dependent rows with
+`flip-ledger.ps1`, and re-runs the OPEN-task census. A queue-level blocker is a
+scheduling fact, not an authority: it suspends claims, it promotes no finding
+to truth, and the restoration row remains subject to the normal gate and
+DECISIONS rules. Reviewer independence (§1) applies to the restoration work
+unchanged — the Planner owns scheduling, never the verdict.
 
 **Backups.** A non-agent snapshot job (B5-0009) commits the working tree to a
 snapshot branch on a schedule — built 2026-10-16, **not enabled** pending owner

@@ -1,0 +1,8 @@
+Title: Susan Ivanova
+Cost: 1 / 3
+Type: Human Character
+Keywords: Human Ambassador's Assistant.
+Text: Lt. Commander Susan Ivanova is Babylon 5's first officer.
+Born in the Russian Consortium, she joined EarthForce when her brother Ganya was killed during the Earth-Minbari War.
+She served at the Io Transfer Station under the command of John Sheridan.
+Position/Mark: 4

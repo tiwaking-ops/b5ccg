@@ -1,0 +1,22 @@
+TITLE: Jason Ironheart
+TYPE_LINE: Neutral Character
+BADGES: top-left-ramp-upper,psi-glyph+two-glyph,P10 ; top-left-ramp-lower,two-glyph,04 ; bottom-right,orange,10
+IDENTITY-UNRESOLVED: ramps/orb not labelled; digits recorded as printed. Upper ramp carries a small "P" (psi sigil) before the digits - recorded as printed.
+TRAITS: Unique
+RULES_TEXT:
+Unique.
+Jason Ironheart gains +2 Psi during each ready round.
+If Jason Ironheart's Psi is 20 or higher
+during the resolution round, discard him.
+Jason Ironheart cannot
+become an Inner Circle character.
+
+FLAVOUR_TEXT:
+Jason Ironheart was once a P-10 telepath.
+Altered by a military experiment intended to increase his powers,
+Ironheart went on the run from the Psi Corps.
+He is evolving into a higher life form,
+with powers far beyond those of Humans.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

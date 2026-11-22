@@ -1,0 +1,21 @@
+TITLE: Kha'Mak
+TYPE_LINE: Narn Character
+BADGES: top-left-ramp,two-glyph,08 ; bottom-right,orange,11
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Representative of the Kha'Ri.
+Cannot become an Inner Circle character.
+Rotate to reduce the cost of the next
+Narn character you sponsor this turn by 2.
+Your influence rating is increased
+by +1 while you control Kha Mak.
+
+FLAVOUR_TEXT:
+Kha Mak is a liasion for the Kha'Ri, the Narn ruling council.
+He is a contact G'Kar may use to gain
+the Kha'Ri's approval for drastic actions, such as
+the attempted assassination of the Centauri emperor.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible. Note: flavour word printed "liasion" (card typo for "liaison"); recorded verbatim.

@@ -1,0 +1,326 @@
+=== B5 CCG Build ===
+Source: C:/temp/projects/b5ccg/b5ccg/src
+Output: C:/temp/projects/b5ccg/b5ccg/out
+Compiling 253 source files…
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: src\b5ccg\ui\MainWindow.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+3 warnings
+Copying resources…
+
+✓ Build successful. Run with: ./run.sh
+
+=== Verification (RUN_TESTS=1) ===
+Running 42 gate classes (run-all-and-collect; a failure no longer hides later classes).
+Source count: 253  |  Compiled class count: 712
+
+CODE   TIME     RESULT     CLASS
+----------------------------------------------------------------------------
+1      13512ms  FAIL       b5ccg.engine.HeadlessConformanceTest
+1      831ms    FAIL       b5ccg.engine.HeadlessFixedSetupTest
+1      2333ms   FAIL       b5ccg.engine.HeadlessDrawCadenceTest
+1      3052ms   FAIL       b5ccg.engine.HeadlessSmokeTest
+0      7943ms   PASS       b5ccg.engine.B52481HumanPassRoundProbe
+1      1680ms   FAIL       b5ccg.engine.HeadlessDoubleRunProbe
+1      772ms    FAIL       b5ccg.engine.HeadlessHumanSeatProbe
+0      398ms    PASS       b5ccg.engine.HeadlessAIDifficultyContractTest
+0      505ms    PASS       b5ccg.ai.HeadlessAIScoreFloorTest
+0      319ms    PASS       b5ccg.engine.HeadlessConflictResolutionProbe
+0      272ms    PASS       b5ccg.engine.HeadlessDrawRoundProbe
+0      307ms    PASS       b5ccg.engine.HeadlessJoinTimingProbe
+0      384ms    PASS       b5ccg.engine.HeadlessHumanConflictAttackWindowTest
+0      287ms    PASS       b5ccg.engine.HeadlessLeadFleetScenarioProbe
+0      757ms    PASS       b5ccg.engine.HeadlessParticipationGatesProbe
+0      364ms    PASS       b5ccg.engine.HeadlessStationVictoryTest
+0      652ms    PASS       b5ccg.engine.HeadlessWarConflictProbe
+0      718ms    PASS       b5ccg.engine.HeadlessRaceStateProbe
+0      210ms    PASS       b5ccg.engine.HeadlessBonusFloorProbe
+0      257ms    PASS       b5ccg.engine.HeadlessTieBreakProbe
+0      421ms    PASS       b5ccg.engine.HeadlessCardIdNamespaceProbe
+0      400ms    PASS       b5ccg.engine.CardSetManifestChecker
+0      364ms    PASS       b5ccg.engine.CardSetManifestCrossCheck
+0      398ms    PASS       b5ccg.engine.HeadlessCanonicalParityProbe
+0      233ms    PASS       b5ccg.engine.HeadlessSortedOutputProbe
+0      477ms    PASS       b5ccg.engine.HeadlessUnimplementedTextTripwire
+0      276ms    PASS       b5ccg.engine.HeadlessInvariantCheckerSelfTest
+0      255ms    PASS       b5ccg.engine.HeadlessVictoryRulesGoldenMaster
+0      236ms    PASS       b5ccg.engine.HeadlessMarkCostRulesProbe
+0      509ms    PASS       b5ccg.engine.HeadlessEffectSchemaProbe
+1      843ms    FAIL       b5ccg.engine.HeadlessGroupEffectProbe
+1      806ms    FAIL       b5ccg.engine.HeadlessEnhancementEffectProbe
+0      306ms    PASS       b5ccg.engine.HeadlessPrintingDiffTriageProbe
+1      579ms    FAIL       b5ccg.model.EffectCensusChecker
+0      621ms    PASS       b5ccg.engine.HeadlessRulebookPinProbe
+0      233ms    PASS       b5ccg.model.HeadlessAftermathDetachProbe
+0      1960ms   PASS       b5ccg.ui.GameBoardAgendaBandTest
+0      1842ms   PASS       b5ccg.ui.TrackerColumnFitTest
+0      5527ms   PASS       b5ccg.ui.MainWindowToolbarLayoutTest
+0      3154ms   PASS       b5ccg.ui.MainWindowLeadFleetControlTest
+0      3146ms   PASS       b5ccg.ui.MainWindowAgendaLifecycleControlTest
+0      2473ms   PASS       b5ccg.ui.MainWindowConflictInitiateControlTest
+----------------------------------------------------------------------------
+Summary: 33 passed, 9 failed (of 42 gate classes run)
+Total gate time: 60612ms
+Per-class logs: out_gate/
+
+FAILING-NAME SET (compare by name, never by count):
+  - b5ccg.engine.HeadlessConformanceTest
+  - b5ccg.engine.HeadlessFixedSetupTest
+  - b5ccg.engine.HeadlessDrawCadenceTest
+  - b5ccg.engine.HeadlessSmokeTest
+  - b5ccg.engine.HeadlessDoubleRunProbe
+  - b5ccg.engine.HeadlessHumanSeatProbe
+  - b5ccg.engine.HeadlessGroupEffectProbe
+  - b5ccg.engine.HeadlessEnhancementEffectProbe
+  - b5ccg.model.EffectCensusChecker
+
+----- tail of b5ccg.engine.HeadlessConformanceTest (out_gate/HeadlessConformanceTest.log) -----
+UNKNOWN FIELD: type on card loc_minbari_protectorate
+UNKNOWN FIELD: id on card loc_narn_homeworld
+UNKNOWN FIELD: title on card loc_narn_homeworld
+UNKNOWN FIELD: type on card loc_narn_homeworld
+UNKNOWN FIELD: id on card loc_quadrant_14
+UNKNOWN FIELD: title on card loc_quadrant_14
+UNKNOWN FIELD: type on card loc_quadrant_14
+UNKNOWN FIELD: id on card loc_quadrant_37
+UNKNOWN FIELD: title on card loc_quadrant_37
+UNKNOWN FIELD: type on card loc_quadrant_37
+UNKNOWN FIELD: id on card loc_sleeping_zhadum
+UNKNOWN FIELD: title on card loc_sleeping_zhadum
+UNKNOWN FIELD: type on card loc_sleeping_zhadum
+
+CONFORMANCE SUITE FAILED - unexpected exception:
+java.lang.IllegalStateException: Fixed setup: AMB-HUMAN (HUMAN) starter id 'conf_affirmation_of_peace' could not be resolved in the loaded card pool, so the printed deck cannot be built. No substitute was used.
+	at b5ccg.engine.FixedGameSetup.buildFixedDeck(FixedGameSetup.java:547)
+	at b5ccg.engine.FixedGameSetup.setupPlayer(FixedGameSetup.java:213)
+	at b5ccg.engine.FixedGameSetup.setupPlayers(FixedGameSetup.java:164)
+	at b5ccg.engine.GameController.setupGame(GameController.java:272)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at b5ccg.engine.HeadlessConformanceTest.invokeSetup(HeadlessConformanceTest.java:8568)
+	at b5ccg.engine.HeadlessConformanceTest.testStartingAmbassadorSetup(HeadlessConformanceTest.java:8433)
+	at b5ccg.engine.HeadlessConformanceTest.main(HeadlessConformanceTest.java:8920)
+----- end b5ccg.engine.HeadlessConformanceTest -----
+----- tail of b5ccg.engine.HeadlessFixedSetupTest (out_gate/HeadlessFixedSetupTest.log) -----
+UNKNOWN FIELD: title on card loc_quadrant_37
+UNKNOWN FIELD: type on card loc_quadrant_37
+UNKNOWN FIELD: id on card loc_sleeping_zhadum
+UNKNOWN FIELD: title on card loc_sleeping_zhadum
+UNKNOWN FIELD: type on card loc_sleeping_zhadum
+THREW  uncaught java.lang.RuntimeException: could not drive the real setupGame
+java.lang.RuntimeException: could not drive the real setupGame
+	at b5ccg.engine.HeadlessFixedSetupTest.seatedTable(HeadlessFixedSetupTest.java:263)
+	at b5ccg.engine.HeadlessFixedSetupTest.t1AmbassadorAndHandMatchTable(HeadlessFixedSetupTest.java:73)
+	at b5ccg.engine.HeadlessFixedSetupTest.main(HeadlessFixedSetupTest.java:49)
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:119)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at b5ccg.engine.HeadlessFixedSetupTest.seatedTable(HeadlessFixedSetupTest.java:261)
+	... 2 more
+Caused by: java.lang.IllegalStateException: Fixed setup: You (HUMAN) starter id 'conf_affirmation_of_peace' could not be resolved in the loaded card pool, so the printed deck cannot be built. No substitute was used.
+	at b5ccg.engine.FixedGameSetup.buildFixedDeck(FixedGameSetup.java:547)
+	at b5ccg.engine.FixedGameSetup.setupPlayer(FixedGameSetup.java:213)
+	at b5ccg.engine.FixedGameSetup.setupPlayers(FixedGameSetup.java:164)
+	at b5ccg.engine.GameController.setupGame(GameController.java:272)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	... 4 more
+
+  0 passed, 1 failed
+FAIL
+----- end b5ccg.engine.HeadlessFixedSetupTest -----
+----- tail of b5ccg.engine.HeadlessDrawCadenceTest (out_gate/HeadlessDrawCadenceTest.log) -----
+UNKNOWN FIELD: title on card loc_quadrant_37
+UNKNOWN FIELD: type on card loc_quadrant_37
+UNKNOWN FIELD: id on card loc_sleeping_zhadum
+UNKNOWN FIELD: title on card loc_sleeping_zhadum
+UNKNOWN FIELD: type on card loc_sleeping_zhadum
+THREW  uncaught java.lang.RuntimeException: could not drive the real setupGame
+java.lang.RuntimeException: could not drive the real setupGame
+	at b5ccg.engine.HeadlessDrawCadenceTest.seatedTable(HeadlessDrawCadenceTest.java:121)
+	at b5ccg.engine.HeadlessDrawCadenceTest.t1OneTurnAddsExactlyOneCard(HeadlessDrawCadenceTest.java:65)
+	at b5ccg.engine.HeadlessDrawCadenceTest.main(HeadlessDrawCadenceTest.java:45)
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:119)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at b5ccg.engine.HeadlessDrawCadenceTest.seatedTable(HeadlessDrawCadenceTest.java:119)
+	... 2 more
+Caused by: java.lang.IllegalStateException: Fixed setup: P0-HUMAN (HUMAN) starter id 'conf_affirmation_of_peace' could not be resolved in the loaded card pool, so the printed deck cannot be built. No substitute was used.
+	at b5ccg.engine.FixedGameSetup.buildFixedDeck(FixedGameSetup.java:547)
+	at b5ccg.engine.FixedGameSetup.setupPlayer(FixedGameSetup.java:213)
+	at b5ccg.engine.FixedGameSetup.setupPlayers(FixedGameSetup.java:164)
+	at b5ccg.engine.GameController.setupGame(GameController.java:272)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	... 4 more
+
+  0 passed, 1 failed
+FAIL
+----- end b5ccg.engine.HeadlessDrawCadenceTest -----
+----- tail of b5ccg.engine.HeadlessSmokeTest (out_gate/HeadlessSmokeTest.log) -----
+UNKNOWN FIELD: title on card loc_minbari_protectorate
+UNKNOWN FIELD: type on card loc_minbari_protectorate
+UNKNOWN FIELD: id on card loc_narn_homeworld
+UNKNOWN FIELD: title on card loc_narn_homeworld
+UNKNOWN FIELD: type on card loc_narn_homeworld
+UNKNOWN FIELD: id on card loc_quadrant_14
+UNKNOWN FIELD: title on card loc_quadrant_14
+UNKNOWN FIELD: type on card loc_quadrant_14
+UNKNOWN FIELD: id on card loc_quadrant_37
+UNKNOWN FIELD: title on card loc_quadrant_37
+UNKNOWN FIELD: type on card loc_quadrant_37
+UNKNOWN FIELD: id on card loc_sleeping_zhadum
+UNKNOWN FIELD: title on card loc_sleeping_zhadum
+UNKNOWN FIELD: type on card loc_sleeping_zhadum
+      game loop threw after 1055 ms
+java.lang.IllegalStateException: Fixed setup: Alpha (HUMAN) starter id 'conf_affirmation_of_peace' could not be resolved in the loaded card pool, so the printed deck cannot be built. No substitute was used.
+	at b5ccg.engine.FixedGameSetup.buildFixedDeck(FixedGameSetup.java:547)
+	at b5ccg.engine.FixedGameSetup.setupPlayer(FixedGameSetup.java:213)
+	at b5ccg.engine.FixedGameSetup.setupPlayers(FixedGameSetup.java:164)
+	at b5ccg.engine.GameController.setupGame(GameController.java:272)
+	at b5ccg.engine.GameController.runGame(GameController.java:186)
+	at b5ccg.engine.HeadlessSmokeTest$2.run(HeadlessSmokeTest.java:233)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+SMOKE TEST FAILED: GameController.runGame() raised an exception
+----- end b5ccg.engine.HeadlessSmokeTest -----
+----- tail of b5ccg.engine.HeadlessDoubleRunProbe (out_gate/HeadlessDoubleRunProbe.log) -----
+UNKNOWN FIELD: title on card de_loc_transfer_point_io
+UNKNOWN FIELD: type on card de_loc_transfer_point_io
+UNKNOWN FIELD: id on card de_loc_minbari_protectorate
+UNKNOWN FIELD: title on card de_loc_minbari_protectorate
+UNKNOWN FIELD: type on card de_loc_minbari_protectorate
+UNKNOWN FIELD: id on card de_loc_quadrant_14
+UNKNOWN FIELD: title on card de_loc_quadrant_14
+UNKNOWN FIELD: type on card de_loc_quadrant_14
+UNKNOWN FIELD: id on card de_loc_quadrant_37
+UNKNOWN FIELD: title on card de_loc_quadrant_37
+UNKNOWN FIELD: type on card de_loc_quadrant_37
+UNKNOWN FIELD: id on card de_loc_sleeping_zhadum
+UNKNOWN FIELD: title on card de_loc_sleeping_zhadum
+UNKNOWN FIELD: type on card de_loc_sleeping_zhadum
+run A: TIMEOUT in 611 ms (0 samples)
+run B: TIMEOUT in 262 ms (0 samples)
+  [DRP] identical end condition (TIMEOUT vs TIMEOUT): PASS
+  [DRP] identical per-boundary state-hash sequence: PASS
+  [DRP] quiescent-hash comparison skipped (not both game-over): PASS
+  [DRP] replay files exist: PASS
+  [DRP] replays byte-identical modulo writtenUtc: PASS
+  [DRP] replay A header seed equals run seed (0): FAIL
+  [DRP] replay A schema version still 1: FAIL
+
+DOUBLE-RUN: FAIL (5/7 checks passed)
+----- end b5ccg.engine.HeadlessDoubleRunProbe -----
+----- tail of b5ccg.engine.HeadlessHumanSeatProbe (out_gate/HeadlessHumanSeatProbe.log) -----
+UNKNOWN FIELD: type on card loc_transfer_point_io
+UNKNOWN FIELD: id on card loc_minbar
+UNKNOWN FIELD: title on card loc_minbar
+UNKNOWN FIELD: type on card loc_minbar
+UNKNOWN FIELD: id on card loc_minbari_protectorate
+UNKNOWN FIELD: title on card loc_minbari_protectorate
+UNKNOWN FIELD: type on card loc_minbari_protectorate
+UNKNOWN FIELD: id on card loc_narn_homeworld
+UNKNOWN FIELD: title on card loc_narn_homeworld
+UNKNOWN FIELD: type on card loc_narn_homeworld
+UNKNOWN FIELD: id on card loc_quadrant_14
+UNKNOWN FIELD: title on card loc_quadrant_14
+UNKNOWN FIELD: type on card loc_quadrant_14
+UNKNOWN FIELD: id on card loc_quadrant_37
+UNKNOWN FIELD: title on card loc_quadrant_37
+UNKNOWN FIELD: type on card loc_quadrant_37
+UNKNOWN FIELD: id on card loc_sleeping_zhadum
+UNKNOWN FIELD: title on card loc_sleeping_zhadum
+UNKNOWN FIELD: type on card loc_sleeping_zhadum
+StarterDeckBuilder: HUMAN fixed ids missing from pool: [conf_affirmation_of_peace, conf_affirmation_of_power, aftermath_assigning_blame, conf_border_raid, fleet_colonial_human, fleet_deep_space_human, fleet_expeditionary_human, char_frederick_lantz, char_general_hague, fleet_homeworld_human, char_human_agent, char_human_aide, char_human_captain, char_jeffrey_sinclair, char_lyta_alexander, char_miagi_hidoshi, char_michael_garibaldi, fleet_picket_human, enh_psi_bodyguard, aftermath_secondary_experience, char_stephen_franklin, conf_stop_hostilities, char_susan_ivanova, char_talia_winters, conf_telepathic_scan, conf_test_their_mettle, conf_trade_pact]
+StarterDeckBuilder: HUMAN fixed count=23 (expected 50)
+Exception in thread "main" java.lang.IllegalStateException: StarterDeckBuilder: invalid HUMAN starter deck: [size 33 < minimum 60, faction ambassador missing]
+	at b5ccg.engine.StarterDeckBuilder.validateDeck(StarterDeckBuilder.java:540)
+	at b5ccg.engine.StarterDeckBuilder.build(StarterDeckBuilder.java:458)
+	at b5ccg.engine.HeadlessHumanSeatProbe.main(HeadlessHumanSeatProbe.java:121)
+----- end b5ccg.engine.HeadlessHumanSeatProbe -----
+----- tail of b5ccg.engine.HeadlessGroupEffectProbe (out_gate/HeadlessGroupEffectProbe.log) -----
+PASS  the loader refuses an operation whose primitive does not allow the entry's kind
+--- the renderer ---
+PASS  the whole pilot document renders
+PASS  the render is stable across two runs
+PASS  the render has one line per entry
+PASS  a known group entry renders to its golden line
+PASS  an entry with an optional operation renders to its second golden line
+--- the schema and the engine agree ---
+PASS  the JSON Schema was read
+PASS  the schema and the engine agree on effectKind
+PASS  the schema and the engine agree on effectWindow
+PASS  the schema and the engine agree on effectTrigger
+PASS  the schema and the engine agree on effectDuration
+PASS  the schema and the engine agree on effectStacking
+PASS  the schema and the engine agree on effectProtection
+PASS  the schema and the engine agree on effectPrecedence
+PASS  the schema and the engine agree on effectSourceBinding
+PASS  the schema and the engine agree on requirement.type
+PASS  the schema and the engine agree on condition.type
+PASS  the schema and the engine agree on target.cardTypes
+PASS  the schema and the engine agree on target.races
+PASS  the schema and the engine agree on target.status
+PASS  the schema and the engine agree on target.traits
+PASS  the schema allows the operation's optional flag
+RESULT: FAIL (51 checks, 1 failures)
+----- end b5ccg.engine.HeadlessGroupEffectProbe -----
+----- tail of b5ccg.engine.HeadlessEnhancementEffectProbe (out_gate/HeadlessEnhancementEffectProbe.log) -----
+  PASS  entry renders: enh_the_eye
+  PASS  entry renders: enh_book_of_gquan
+  PASS  entry renders: enh_triluminary
+  PASS  entry renders: enh_covert_allies
+  PASS  entry renders: enh_power_posturing
+  PASS  entry renders: enh_psi_bodyguard
+  PASS  entry renders: enh_latent_telepath
+  PASS  entry renders: enh_working_relationship
+  PASS  entry renders: enh_shunned
+  PASS  entry renders: enh_crystal_cities
+  PASS  entry renders: enh_fleet_support_base
+  PASS  entry renders: enh_luxuries_of_homeworld
+  PASS  entry renders: enh_armed_resistance
+  PASS  entry renders: enh_assault_troops
+  PASS  entry renders: enh_backroom_dealing
+  PASS  entry renders: enh_energy_mines
+  PASS  entry renders: enh_exploitation
+  PASS  entry renders: enh_mass_drivers
+  PASS  entry renders: enh_pulling_strings
+  PASS  entry renders: enh_pulling_strings
+  PASS  entry renders: enh_security_training
+  PASS  entry renders: enh_stealth_technology
+--- the schema and the engine agree ---
+  PASS  JSON Schema validation delegated to EffectSchemaProbe
+RESULT: FAIL (64 checks, 1 failures)
+----- end b5ccg.engine.HeadlessEnhancementEffectProbe -----
+----- tail of b5ccg.model.EffectCensusChecker (out_gate/EffectCensusChecker.log) -----
+  starter titles:   146
+[B5-0005] fixture exemption still referenced: enh_mines_rt: PASS
+[B5-0005] fixture exemption still referenced: mer_metric_fixture: PASS
+[B5-0005] fixture exemption still referenced: probe_multi_side_conflict: PASS
+[B5-0005] every live behaviour literal names a pool title: PASS
+[B5-0005] covered flags equal the live behaviour-reference title set: PASS
+  covered titles:   57
+  ── class table ──
+  AGENDA_WIN      26
+  BESPOKE         6
+  CONFLICT_VARIANT59
+  COST_MODIFIER   7
+  DECK_HAND       33
+  ONE_SHOT        93
+  RESTRICTION     30
+  STAT_MODIFIER   63
+  TRAIT_ONLY      19
+  TRIGGERED       67
+  VANILLA         43
+[B5-0005] class counts sum to 446: PASS
+[B5-0005] mutation 1: a dropped title is detected as unclassified: PASS
+[B5-0005] mutation 2: an unknown class is outside the taxonomy: PASS
+[B5-0005] mutation 3: a wrong starter flag is detected: PASS
+EffectCensusChecker: 24/25 checks passed
+EffectCensusChecker: FAILED (1)
+----- end b5ccg.model.EffectCensusChecker -----
+
+ERROR: 9 gate class(es) failed. Exit non-zero.

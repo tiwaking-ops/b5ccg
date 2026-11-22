@@ -1,0 +1,16 @@
+TITLE: Ko'Dath
+TYPE_LINE: Narn Character
+BADGES: top-left-ramp,two-glyph,01 ; bottom-right,orange,2
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Narn Ambassador's Assistant.
+
+FLAVOUR_TEXT:
+Ko'Dath is G'Kar's first ambassadorial aide on Babylon 5.
+She is ill-tempered even for a Narn, and seems
+to have little interest in anything other than work.
+She should be careful around airlocks ...
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

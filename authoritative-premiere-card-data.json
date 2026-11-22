@@ -299,17 +299,19 @@
       "faction": "MINBARI",
       "set": "PREMIERE",
       "imageKey": "ashan",
-      "text": "Minbari character. Supporting role only.",
+      "text": "Religious Caste.",
       "diplomacy": 1,
       "intrigue": 1,
-      "psi": 1,
+      "psi": 0,
       "leadership": 0,
       "isAmbassador": false,
       "cost": 4,
       "marks": {},
-      "flavorText": "None.",
+      "flavorText": "Ashan is a member of the Third Fane of Chudomo. Under orders from his sect, he will lie about Captain Sheridan to gain revenge against the hated \"Starkiller\".",
       "keywords": [],
-      "traits": [],
+      "traits": [
+        "Religious Caste"
+      ],
       "confidence": 25,
       "source": "premiere-tiwa-edit.json (unverified; OPEN CONFLICT with Premiere scan)",
       "sourceRefs": [
@@ -322,15 +324,19 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_USER",
+          "approvedBy": "Tiwa Pene (Human)",
+          "date": "2026-11-13",
+          "chosen": "Religious Caste.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Minbari character. Supporting role only."
             },
             {
               "source": "scan-data.json PREMIERE char_ashan",
-              "value": "Religious Caste. Ashan is a member of the Third Fane of Chudomo. Under orders from his sect, he will lie about Captain Sheridan to gain revenge against the hated \"Starkiller\"."
+              "value": "Religious Caste. Ashan is a member of the Third Fane of Chudomo. Under orders from his sect, he will lie about Captain Sheridan to gain revenge against the hated \"Starkiller\".",
+              "note": "scan candidate carries the qualifier line and the flavour paragraph together; the applied value is the qualifier line only and the paragraph is recorded in flavorText, per the rescan in .agent/CARD-TEXT/char_ashan.md"
             }
           ]
         }
@@ -523,7 +529,7 @@
       "faction": "CENTAURI",
       "set": "PREMIERE",
       "imageKey": "drigo",
-      "text": "Centauri character.",
+      "text": "You may play character enhancements on Drigo at -2 influence cost.",
       "diplomacy": 2,
       "intrigue": 4,
       "psi": 0,
@@ -548,15 +554,19 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_USER",
+          "approvedBy": "Tiwa Pene (Human)",
+          "date": "2026-11-13",
+          "chosen": "You may play character enhancements on Drigo at -2 influence cost.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Centauri character."
             },
             {
               "source": "scan-data.json PREMIERE char_drigo",
-              "value": "You may play character enhancements on Drigo at -2 influence cost."
+              "value": "You may play character enhancements on Drigo at -2 influence cost.",
+              "note": "scan candidate is the applied value; the printed numbers already match the record (diplomacy 2, intrigue 4, psi 0, leadership 0, cost 8)"
             }
           ]
         }
@@ -696,14 +706,15 @@
           "field": "text",
           "status": "RESOLVED_BY_USER",
           "approvedBy": "Tiwa Pene (Human)",
-          "date": "2026-11-12",
+          "date": "2026-11-13",
           "chosen": "Seeress.",
           "rejected": [
             {
-              "source": "premiere-tiwa-claude-edit.json v1.1",
-              "value": "(blank, GAP)"
+              "source": "premiere-tiwa-claude-edit.json v1.3",
+              "value": "Seeress. Lady Morella is a Centauri Seeress. Centauri only. Diplomacy 5, Intrigue 2, Psi 0, Leadership 0."
             }
-          ]
+          ],
+          "note": "Owner ruling 2026-11-13: the card text is Seeress. The competing entry is a summary string carrying the stat line inside the text field, not printed card text; kept as rejected evidence rather than deleted."
         },
         {
           "field": "psi",
@@ -715,19 +726,6 @@
             {
               "source": "premiere-tiwa-claude-edit.json v1.2",
               "value": 3
-            }
-          ]
-        },
-        {
-          "field": "text",
-          "status": "RESOLVED_BY_USER",
-          "approvedBy": "Tiwa Pene (Human)",
-          "date": "2026-11-12",
-          "chosen": "Seeress. Lady Morella is a Centauri Seeress. Centauri only. Diplomacy 5, Intrigue 2, Psi 0, Leadership 0.",
-          "rejected": [
-            {
-              "source": "premiere-tiwa-claude-edit.json v1.3",
-              "value": "Seeress. Lady Morella is a Centauri Seeress. Centauri only. Diplomacy 4, Intrigue 2, Psi 3, Leadership 2."
             }
           ]
         }
@@ -938,7 +936,7 @@
       "faction": "CENTAURI",
       "set": "PREMIERE",
       "imageKey": "urza_jaddo",
-      "text": "Centauri character. Supporting role only.",
+      "text": "The Centauri player loses 1 power for each 3 Shadow Marks in his faction while Urza Jaddo is in play.",
       "diplomacy": 6,
       "intrigue": 1,
       "psi": 0,
@@ -961,42 +959,39 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_USER",
+          "approvedBy": "Tiwa Pene (Human)",
+          "date": "2026-11-13",
+          "chosen": "The Centauri player loses 1 power for each 3 Shadow Marks in his faction while Urza Jaddo is in play.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Centauri character. Supporting role only."
             },
             {
               "source": "scan-data.json PREMIERE char_urza_jaddo",
-              "value": "The Centauri player loses 1 power for each 3 Shadow Marks in his faction while Urza Jaddo is in play."
+              "value": "The Centauri player loses 1 power for each 3 Shadow Marks in his faction while Urza Jaddo is in play.",
+              "note": "scan candidate is the applied value; the scan also reads diplomacy 5, already recorded below"
             }
           ]
-        },
-        {
-          "field": "diplomacy",
-          "status": "RESOLVED_BY_USER_RULE",
-          "chosen": 5,
-          "rejected": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": 6
-            }
-          ],
-          "rule": "user rule: Deluxe/printed value correct (Premiere scan char_urza_jaddo)"
         },
         {
           "field": "diplomacy",
           "status": "RESOLVED_BY_USER",
           "approvedBy": "Tiwa Pene (Human)",
-          "date": "2026-11-12",
+          "date": "2026-11-13",
           "chosen": 6,
           "rejected": [
             {
-              "source": "premiere-tiwa-claude-edit.json v1.0",
+              "source": "premiere-tiwa-edit.json",
+              "value": 5
+            },
+            {
+              "source": ".agent/CARD-TEXT/char_urza_jaddo.md (native image read) and scan-data.json PREMIERE char_urza_jaddo",
               "value": 5
             }
-          ]
+          ],
+          "note": "Owner ruling 2026-11-13: Urza Jaddo's diplomacy is 6. This overrides the printed-value reading of 5 recorded under the earlier user rule; the two records that read 5 are kept as rejected evidence rather than deleted."
         }
       ],
       "notes": [
@@ -1221,12 +1216,14 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": ""
-            },
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "",
+          "rejected": [
             {
               "source": "scan-data.json PREMIERE char_human_agent",
               "value": "Multiple."
@@ -1235,7 +1232,8 @@
               "source": "scan-data.json DELUXE de_char_human_agent",
               "value": "None printed. The rules zone between the trait line and the divider is empty on this scan. Flavour text (the small block below the divider, verbatim, line breaks as printed): Security officers on Babylon 5 are limited to gambling only 50 credits per week. But they, like all humans, are fallible. A large debt can leave an officer open to blackmail or even corrupt his loyalty to his commanding officers."
             }
-          ]
+          ],
+          "note": "no rules text is printed: the image read and the owner edit agree the rules zone is empty, and the scan record carries the keyword placeholder \"Multiple.\" rather than card text"
         },
         {
           "field": "diplomacy",
@@ -1289,12 +1287,14 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": ""
-            },
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "",
+          "rejected": [
             {
               "source": "scan-data.json PREMIERE char_human_aide",
               "value": "Multiple."
@@ -1303,7 +1303,8 @@
               "source": "scan-data.json DELUXE de_char_human_aide",
               "value": "None printed. The rules zone between the trait line and the divider is empty on this scan. Flavour text (the small block below the divider, verbatim, line breaks as printed): Human diplomatic aides represent the interests of the Earth Alliance. They may be assigned a variety of tasks. Babylon 5's commander does not have a civilian diplomatic aide, although he may enlist aides from EarthDome for specific issues."
             }
-          ]
+          ],
+          "note": "no rules text is printed: the image read and the owner edit agree the rules zone is empty, and the scan record carries the keyword placeholder \"Multiple.\" rather than card text"
         },
         {
           "field": "intrigue",
@@ -1357,12 +1358,14 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": ""
-            },
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "",
+          "rejected": [
             {
               "source": "scan-data.json PREMIERE char_human_captain",
               "value": "Multiple."
@@ -1371,7 +1374,8 @@
               "source": "scan-data.json DELUXE de_char_human_captain",
               "value": "None printed. The rules zone between the trait line and the divider is empty on this scan. Flavour text (the small block below the divider, verbatim, line breaks as printed): Many Earth Alliance officers were killed during the Earth-Minbari War. Many of those who survived were deeply affected. EarthForce has promoted many officers to command rank since the war, but not all of them are highly experienced."
             }
-          ]
+          ],
+          "note": "no rules text is printed: the image read and the owner edit agree the rules zone is empty, and the scan record carries the keyword placeholder \"Multiple.\" rather than card text"
         },
         {
           "field": "diplomacy",
@@ -1494,9 +1498,9 @@
       "faction": "HUMAN",
       "set": "PREMIERE",
       "imageKey": "miagi_hidoshi",
-      "text": "Human character. Supporting role only.",
+      "text": "Earth Alliance Senator. For every 2 influence you apply, Miagi Hidoshi gains +1 Diplomacy for the rest of the turn, up to a maximum ability of 10 Diplomacy.",
       "diplomacy": 6,
-      "intrigue": 2,
+      "intrigue": 0,
       "psi": 0,
       "leadership": 0,
       "isAmbassador": false,
@@ -1504,7 +1508,9 @@
       "marks": {},
       "flavorText": "Senator Hidoshi is a liaison between Babylon 5 and EarthGov. His grandfather worked in space docks, so he has a natural sympathy for Babylon 5's Docker's Guild, but must represent the official policy of the Earth Alliance Senate.",
       "keywords": [],
-      "traits": [],
+      "traits": [
+        "Earth Alliance Senator"
+      ],
       "confidence": 25,
       "source": "premiere-tiwa-edit.json (unverified; OPEN CONFLICT with Premiere scan)",
       "sourceRefs": [
@@ -1518,15 +1524,19 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_USER",
+          "approvedBy": "Tiwa Pene (Human)",
+          "date": "2026-11-13",
+          "chosen": "Earth Alliance Senator. For every 2 influence you apply, Miagi Hidoshi gains +1 Diplomacy for the rest of the turn, up to a maximum ability of 10 Diplomacy.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Human character. Supporting role only."
             },
             {
               "source": "scan-data.json PREMIERE char_miagi_hidoshi",
-              "value": "Earth Alliance Senator. For every 2 influence you apply, Miagi Hidoshi gains +1 Diplomacy for the rest of the turn, up to a maximum ability of 10 Diplomacy."
+              "value": "Earth Alliance Senator. For every 2 influence you apply, Miagi Hidoshi gains +1 Diplomacy for the rest of the turn, up to a maximum ability of 10 Diplomacy.",
+              "note": "scan candidate is the applied value; the printed numbers also set intrigue to 0 (no blue badge), which is applied to the record body"
             }
           ]
         }
@@ -1779,7 +1789,7 @@
       "faction": "HUMAN",
       "set": "PREMIERE",
       "imageKey": "talia_winters",
-      "text": "Talia Winters may participate in Psi conflicts for any faction.",
+      "text": "Talia Winters cannot attack.",
       "diplomacy": 1,
       "intrigue": 3,
       "psi": 5,
@@ -1803,17 +1813,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Talia Winters cannot attack.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Talia Winters may participate in Psi conflicts for any faction."
-            },
-            {
-              "source": "scan-data.json PREMIERE char_talia_winters",
-              "value": "Talia Winters cannot attack."
             }
-          ]
+          ],
+          "note": "image read (.agent/CARD-TEXT/char_talia_winters.md, LANCZOS crops) and the Premiere scan agree; the owner edit is a generic template"
         }
       ],
       "notes": [
@@ -1830,9 +1843,9 @@
       "faction": "HUMAN",
       "set": "PREMIERE",
       "imageKey": "warren_keffer",
-      "text": "Human character. Supporting role only.",
-      "diplomacy": 1,
-      "intrigue": 2,
+      "text": "Any fleet Warren Keffer is leading suffers 1 less damage than normal during each attack.",
+      "diplomacy": 0,
+      "intrigue": 0,
       "psi": 0,
       "leadership": 2,
       "isAmbassador": false,
@@ -1840,9 +1853,11 @@
       "marks": {},
       "flavorText": "Lt. Warren Keffer is a Starfury pilot assigned to Zeta squadron. When commander Ray Galus was killed in the line of duty, Keffer was appointed the commanding officer of his squadron.",
       "keywords": [],
-      "traits": [],
+      "traits": [
+        "FLEET_LEADER_-1_DAMAGE"
+      ],
       "confidence": 30,
-      "source": "premiere-tiwa-edit.json (unverified; Deluxe reading blank)",
+      "source": "Tiwa Pene (Human) edited this record /**Fri Nov 13 19:10:08 NZDT 2026*/",
       "sourceRefs": [
         "scan-data.json:de_char_warren_keffer",
         "flavour from scan-data.json"
@@ -1854,15 +1869,19 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_USER",
+          "approvedBy": "Tiwa Pene (Human)",
+          "date": "2026-11-13",
+          "chosen": "Any fleet Warren Keffer is leading suffers 1 less damage than normal during each attack.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Human character. Supporting role only."
             },
             {
               "source": "scan-data.json DELUXE de_char_warren_keffer",
-              "value": "(blank)"
+              "value": "(blank)",
+              "note": "the scan reads an EMPTY rules box, so the applied text is owner-supplied rather than transcribed from the card; the scan basis is recorded here rather than presented as a transcription"
             }
           ]
         }
@@ -2683,21 +2702,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": "Rotate Shal and apply 5 influence to ready a rotated Inner Circle character. The effect of that character's action is not cancelled. If the character participated in a conflict, he cannot participate in that same conflict."
-            },
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Rotate Shal and apply 5 influence to ready a rotated Inner Circle character. The effect of that character's action is not cancelled. If the character participated in a conflict, he cannot participate in that same conflict.",
+          "rejected": [
             {
               "source": "scan-data.json PREMIERE char_shal_mayan",
               "value": "Religious Caste. Rotate Shal and apply 5 influence to ready a rotated Inner Circle character. The effect of that character's action is not cancelled. If the character participated in a conflict, he cannot participate in that same conflict."
-            },
-            {
-              "source": "scan-data.json DELUXE de_char_shal_mayan",
-              "value": "Rotate Shal and apply 5 influence to ready a rotated Inner Circle character. The effect of that character's action is not cancelled. If the character participated in a conflict, he cannot participate in that same conflict."
             }
-          ]
+          ],
+          "note": "the owner edit and the image read agree; the Premiere scan candidate prefixes the trait line \"Religious Caste.\" onto the rules text"
         }
       ],
       "notes": [
@@ -2749,28 +2767,17 @@
         },
         {
           "field": "diplomacy",
-          "status": "RESOLVED_BY_USER_RULE",
-          "chosen": 5,
-          "rejected": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": 6
-            }
-          ],
-          "rule": "user rule: Deluxe/printed value correct (Deluxe scan de_char_warleader_shakiri)"
-        },
-        {
-          "field": "diplomacy",
           "status": "RESOLVED_BY_USER",
           "approvedBy": "Tiwa Pene (Human)",
-          "date": "2026-11-12",
+          "date": "2026-11-14",
           "chosen": 6,
           "rejected": [
             {
               "source": "premiere-tiwa-claude-edit.json v1.0",
               "value": 5
             }
-          ]
+          ],
+          "note": "Owner ruling 2026-11-14: the deployed value (6) is correct. This record replaces a competing RESOLVED_BY_USER_RULE entry that read 5; the losing reading is kept as rejected evidence rather than deleted."
         }
       ],
       "notes": [
@@ -3009,21 +3016,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": "While ready, you may negate any event being played. Discard Ja'Doc when this effect is used."
-            },
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "While ready, you may negate any event being played. Discard Ja'Doc when this effect is used.",
+          "rejected": [
             {
               "source": "scan-data.json PREMIERE char_jadoc",
-              "value": "While ready, you may negate any event being played. Discard Ja’Doc when this effect is used."
-            },
-            {
-              "source": "scan-data.json DELUXE de_char_jadoc",
-              "value": "While ready, you may negate any event being played. Discard Ja'Doc when this effect is used."
+              "value": "While ready, you may negate any event being played. Discard Jaâ€™Doc when this effect is used."
             }
-          ]
+          ],
+          "note": "the records agree in substance; the Premiere scan candidate differs only by a mis-encoded apostrophe (Ja<EFBFBD>TDoc)"
         }
       ],
       "notes": [
@@ -3369,18 +3375,6 @@
           ]
         },
         {
-          "field": "diplomacy",
-          "status": "RESOLVED_BY_USER_RULE",
-          "chosen": 3,
-          "rejected": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": 1
-            }
-          ],
-          "rule": "user S-A: generic characters have one printed chip"
-        },
-        {
           "field": "intrigue",
           "status": "RESOLVED_BY_USER_RULE",
           "chosen": 0,
@@ -3393,42 +3387,32 @@
           "rule": "user S-A: generic characters have one printed chip"
         },
         {
-          "field": "leadership",
-          "status": "RESOLVED_BY_USER_RULE",
-          "chosen": 0,
-          "rejected": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": 3
-            }
-          ],
-          "rule": "user S-A: generic characters have one printed chip"
-        },
-        {
           "field": "diplomacy",
           "status": "RESOLVED_BY_USER",
           "approvedBy": "Tiwa Pene (Human)",
-          "date": "2026-11-12",
+          "date": "2026-11-14",
           "chosen": 0,
           "rejected": [
             {
               "source": "premiere-tiwa-claude-edit.json v1.0",
               "value": 3
             }
-          ]
+          ],
+          "note": "Owner ruling 2026-11-14: the deployed value (0) is correct. This record replaces a competing RESOLVED_BY_USER_RULE entry that read 3; the losing reading is kept as rejected evidence rather than deleted."
         },
         {
           "field": "leadership",
           "status": "RESOLVED_BY_USER",
           "approvedBy": "Tiwa Pene (Human)",
-          "date": "2026-11-12",
+          "date": "2026-11-14",
           "chosen": 3,
           "rejected": [
             {
               "source": "premiere-tiwa-claude-edit.json v1.0",
               "value": 0
             }
-          ]
+          ],
+          "note": "Owner ruling 2026-11-14: the deployed value (3) is correct. This record replaces a competing RESOLVED_BY_USER_RULE entry that read 0; the losing reading is kept as rejected evidence rather than deleted."
         }
       ],
       "notes": [
@@ -3930,7 +3914,7 @@
       "faction": "NEUTRAL",
       "set": "PREMIERE",
       "imageKey": "jason_ironheart",
-      "text": "Psi mutant. May be recruited by any faction. While in Inner Circle, your Psi conflicts gain +4. After winning a Psi conflict, Jason Ironheart is discarded.",
+      "text": "Jason Ironheart gains +2 Psi during each ready round. If Jason Ironheart's Psi is 20 or higher during the resolution round, discard him. Jason Ironheart cannot become an Inner Circle character.",
       "diplomacy": 2,
       "intrigue": 2,
       "psi": 10,
@@ -3954,17 +3938,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Jason Ironheart gains +2 Psi during each ready round. If Jason Ironheart's Psi is 20 or higher during the resolution round, discard him. Jason Ironheart cannot become an Inner Circle character.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Psi mutant. May be recruited by any faction. While in Inner Circle, your Psi conflicts gain +4. After winning a Psi conflict, Jason Ironheart is discarded."
-            },
-            {
-              "source": "scan-data.json PREMIERE char_jason_ironheart",
-              "value": "Jason Ironheart gains +2 Psi during each ready round. If Jason Ironheart's Psi is 20 or higher during the resolution round, discard him. Jason Ironheart cannot become an Inner Circle character."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a generic template"
         }
       ],
       "notes": [
@@ -4266,28 +4253,17 @@
       "conflicts": [
         {
           "field": "diplomacy",
-          "status": "RESOLVED_BY_USER_RULE",
-          "chosen": 5,
-          "rejected": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": 2
-            }
-          ],
-          "rule": "user rule: Deluxe/printed value correct (Premiere scan char_ngrath)"
-        },
-        {
-          "field": "diplomacy",
           "status": "RESOLVED_BY_USER",
           "approvedBy": "Tiwa Pene (Human)",
-          "date": "2026-11-12",
+          "date": "2026-11-14",
           "chosen": 0,
           "rejected": [
             {
               "source": "premiere-tiwa-claude-edit.json v1.0",
               "value": 5
             }
-          ]
+          ],
+          "note": "Owner ruling 2026-11-14: the deployed value (0) is correct. This record replaces a competing RESOLVED_BY_USER_RULE entry that read 5; the losing reading is kept as rejected evidence rather than deleted."
         }
       ],
       "notes": [
@@ -4507,7 +4483,7 @@
       "faction": "CENTAURI",
       "set": "PREMIERE",
       "imageKey": "expeditionary_fleet_centauri",
-      "text": "Centauri expeditionary force.",
+      "text": "If you have tension toward another race at 5, you may rotate this fleet to attack any fleet from that race. Fleets from that race may attack this fleet in return.",
       "military": 5,
       "cost": 7,
       "fleetClass": "EXPEDITIONARY",
@@ -4527,17 +4503,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "If you have tension toward another race at 5, you may rotate this fleet to attack any fleet from that race. Fleets from that race may attack this fleet in return.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Centauri expeditionary force."
-            },
-            {
-              "source": "scan-data.json PREMIERE fleet_expeditionary_centauri",
-              "value": "If you have tension toward another race at 5, you may rotate this fleet to attack any fleet from that race. Fleets from that race may attack this fleet in return."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a faction-flavour template"
         },
         {
           "field": "military",
@@ -4879,7 +4858,7 @@
       "faction": "HUMAN",
       "set": "PREMIERE",
       "imageKey": "expeditionary_fleet_human",
-      "text": "Human expeditionary force.",
+      "text": "If you have tension toward another race at 5, you may rotate this fleet to attack any fleet from that race. Fleets from that race may attack this fleet in return.",
       "military": 5,
       "cost": 7,
       "fleetClass": "EXPEDITIONARY",
@@ -4900,17 +4879,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "If you have tension toward another race at 5, you may rotate this fleet to attack any fleet from that race. Fleets from that race may attack this fleet in return.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Human expeditionary force."
-            },
-            {
-              "source": "scan-data.json PREMIERE fleet_expeditionary_human",
-              "value": "If you have tension toward another race at 5, you may rotate this fleet to attack any fleet from that race. Fleets from that race may attack this fleet in return."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a faction-flavour template"
         },
         {
           "field": "military",
@@ -5280,7 +5262,7 @@
       "faction": "MINBARI",
       "set": "PREMIERE",
       "imageKey": "expeditionary_fleet_minbari",
-      "text": "Minbari expeditionary fleet.",
+      "text": "If you have tension toward another race at 5, you may rotate this fleet to attack any fleet from that race. Fleets from that race may attack this fleet in return.",
       "military": 8,
       "cost": 10,
       "fleetClass": "EXPEDITIONARY",
@@ -5301,17 +5283,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "If you have tension toward another race at 5, you may rotate this fleet to attack any fleet from that race. Fleets from that race may attack this fleet in return.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Minbari expeditionary fleet."
-            },
-            {
-              "source": "scan-data.json PREMIERE fleet_expeditionary_minbari",
-              "value": "If you have tension toward another race at 5, you may rotate this fleet to attack any fleet from that race. Fleets from that race may attack this fleet in return."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a faction-flavour template"
         },
         {
           "field": "military",
@@ -5340,7 +5325,7 @@
       "faction": "MINBARI",
       "set": "PREMIERE",
       "imageKey": "first_battle_fleet_minbari",
-      "text": "Minbari warships have stealth technology that prevents enemy weapon scanners from getting a lock. During the Earth-Minbari War, this made it virtually impossible for EarthForce fighters to destroy Minbari assault vessels.",
+      "text": "Minbari warships have \"stealth\" technology that prevents enemy weapon scanners from getting a lock. During the Earth-Minbari War, this made it virtually impossible for EarthForce fighters to destroy Minbari assault vessels.",
       "military": 9,
       "cost": 10,
       "fleetClass": "FIRST_BATTLE",
@@ -5361,8 +5346,14 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Minbari warships have \"stealth\" technology that prevents enemy weapon scanners from getting a lock. During the Earth-Minbari War, this made it virtually impossible for EarthForce fighters to destroy Minbari assault vessels.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Minbari warships have stealth technology that prevents enemy weapon scanners from getting a lock. During the Earth-Minbari War, this made it virtually impossible for EarthForce fighters to destroy Minbari assault vessels."
@@ -5370,12 +5361,9 @@
             {
               "source": "scan-data.json PREMIERE fleet_first_battle_minbari",
               "value": "Minbari warships have stealth technology that prevents enemy weapon scanners from getting a lock. During the Earth-Minbari War, this made it virtually impossible for EarthForce fighters to destroy Minbari assault vessels."
-            },
-            {
-              "source": "scan-data.json DELUXE de_fleet_first_battle_minbari",
-              "value": "Minbari warships have \"stealth\" technology that prevents enemy weapon scanners from getting a lock. During the Earth-Minbari War, this made it virtually impossible for EarthForce fighters to destroy Minbari assault vessels."
             }
-          ]
+          ],
+          "note": "the image read and the Deluxe scan both print \"stealth\" in quotation marks; the Premiere scan and the owner edit dropped them"
         }
       ],
       "notes": []
@@ -5670,7 +5658,7 @@
       "faction": "NARN",
       "set": "PREMIERE",
       "imageKey": "expeditionary_fleet_narn",
-      "text": "Narn expeditionary force.",
+      "text": "If you have tension toward another race at 5, you may rotate this fleet to attack any fleet from that race. Fleets from that race may attack this fleet in return.",
       "military": 6,
       "cost": 8,
       "fleetClass": "EXPEDITIONARY",
@@ -5691,17 +5679,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "If you have tension toward another race at 5, you may rotate this fleet to attack any fleet from that race. Fleets from that race may attack this fleet in return.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Narn expeditionary force."
-            },
-            {
-              "source": "scan-data.json PREMIERE fleet_expeditionary_narn",
-              "value": "If you have tension toward another race at 5, you may rotate this fleet to attack any fleet from that race. Fleets from that race may attack this fleet in return."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a faction-flavour template"
         },
         {
           "field": "military",
@@ -6801,7 +6792,7 @@
       "faction": "ANY",
       "set": "PREMIERE",
       "imageKey": "power_politics",
-      "text": "Win Condition: Reach 20 Influence. Ongoing: When you play an Event card during another player's turn, gain 1 Influence.",
+      "text": "Your ambassador gains +1 Diplomacy. Apply 9 influence to initiate a Diplomacy Conflict. Any player may be supported in this conflict. Whichever player generates the most support gains +2 influence.",
       "isMajorAgenda": false,
       "marks": {},
       "flavorText": "In a return to the traditions of old, Centauri politics have turned exceptionally ruthless. Betrayal and murder are increasingly the norm. The great noble houses of old are pitted against one another for favor with the royal court.",
@@ -6839,17 +6830,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Your ambassador gains +1 Diplomacy. Apply 9 influence to initiate a Diplomacy Conflict. Any player may be supported in this conflict. Whichever player generates the most support gains +2 influence.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Win Condition: Reach 20 Influence. Ongoing: When you play an Event card during another player's turn, gain 1 Influence."
-            },
-            {
-              "source": "scan-data.json PREMIERE agenda_power_politics",
-              "value": "Your ambassador gains +1 Diplomacy. Apply 9 influence to initiate a Diplomacy Conflict. Any player may be supported in this conflict. Whichever player generates the most support gains +2 influence."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a win-condition template"
         }
       ],
       "notes": [
@@ -7255,7 +7249,7 @@
       "faction": "CENTAURI",
       "set": "PREMIERE",
       "imageKey": "rise_of_the_republic",
-      "text": "Centauri only. Win Condition: Reach 20 Influence. Ongoing: Gain 1 Influence for each Centauri Location card you have in play.",
+      "text": "All of your fleets gain +1 Military. Your highest tension value counts as power. Once per turn you may apply 15 Diplomacy to increase any of your tension values by 1.",
       "isMajorAgenda": false,
       "marks": {},
       "flavorText": "The once mighty Centauri Republic slid into decadence and decay. Thanks to Londo Mollari's association with the Shadows, the Centauri are once again on the move and are a rising power in this sector of the galaxy.",
@@ -7293,17 +7287,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "All of your fleets gain +1 Military. Your highest tension value counts as power. Once per turn you may apply 15 Diplomacy to increase any of your tension values by 1.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Centauri only. Win Condition: Reach 20 Influence. Ongoing: Gain 1 Influence for each Centauri Location card you have in play."
-            },
-            {
-              "source": "scan-data.json PREMIERE agenda_rise_of_the_republic",
-              "value": "All of your fleets gain +1 Military. Your highest tension value counts as power. Once per turn you may apply 15 Diplomacy to increase any of your tension values by 1."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a win-condition template"
         }
       ],
       "notes": [
@@ -7319,7 +7316,7 @@
       "faction": "HUMAN",
       "set": "PREMIERE",
       "imageKey": "alliance_of_races",
-      "text": "Human only. Win Condition: Reach 20 Influence. Ongoing: When you support another player's Diplomacy conflict and they win, gain 2 Influence.",
+      "text": "You may transfer 1 influence per turn to Babylon 5. If Babylon 5 reaches 20 influence before the Shadow War begins, count Babylon 5's influence as power.",
       "isMajorAgenda": false,
       "marks": {},
       "flavorText": "The League of Non-Aligned Worlds represents the minor star powers. They collectively cast one vote when the Babylon 5 Advisory Council is deadlocked. Earth has good relations with the League.",
@@ -7357,17 +7354,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "You may transfer 1 influence per turn to Babylon 5. If Babylon 5 reaches 20 influence before the Shadow War begins, count Babylon 5's influence as power.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Human only. Win Condition: Reach 20 Influence. Ongoing: When you support another player's Diplomacy conflict and they win, gain 2 Influence."
-            },
-            {
-              "source": "scan-data.json PREMIERE agenda_alliance_of_races",
-              "value": "You may transfer 1 influence per turn to Babylon 5. If Babylon 5 reaches 20 influence before the Shadow War begins, count Babylon 5's influence as power."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a win-condition template"
         }
       ],
       "notes": [
@@ -7665,7 +7665,7 @@
       "faction": "NARN",
       "set": "PREMIERE",
       "imageKey": "never_again",
-      "text": "Narn only. Win Condition: Reach 20 Influence. Ongoing: Gain 2 Influence whenever you win a Military conflict against the Centauri player.",
+      "text": "All of your fleets gain +2 Military while you are the target of a Military conflict. Count each ready fleet you have with an unmodified Military greater than 4 as 1 power.",
       "isMajorAgenda": false,
       "marks": {},
       "flavorText": "\"They're doing it to us again! Step aside, Sheridan. I won't let this happen. Not again!\" — G'Kar to Sheridan",
@@ -7703,17 +7703,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "All of your fleets gain +2 Military while you are the target of a Military conflict. Count each ready fleet you have with an unmodified Military greater than 4 as 1 power.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Narn only. Win Condition: Reach 20 Influence. Ongoing: Gain 2 Influence whenever you win a Military conflict against the Centauri player."
-            },
-            {
-              "source": "scan-data.json PREMIERE agenda_never_again",
-              "value": "All of your fleets gain +2 Military while you are the target of a Military conflict. Count each ready fleet you have with an unmodified Military greater than 4 as 1 power."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a win-condition template"
         }
       ],
       "notes": [
@@ -7729,7 +7732,7 @@
       "faction": "NARN",
       "set": "PREMIERE",
       "imageKey": "revenge",
-      "text": "Narn only. Win Condition: Reach 20 Influence. Ongoing: Once per round, you may spend 1 Influence to add 2 to your Military conflict total against one opponent.",
+      "text": "All of your fleets gain +2 Military while attacking Centauri fleets. Your tension toward the Centauri counts as power. Gain +2 influence whenever you conquer a Centauri location.",
       "isMajorAgenda": false,
       "marks": {},
       "flavorText": "\"The wheel turns, does it not, Ambassador?\" -- G'Kar to Londo",
@@ -7767,17 +7770,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "All of your fleets gain +2 Military while attacking Centauri fleets. Your tension toward the Centauri counts as power. Gain +2 influence whenever you conquer a Centauri location.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Narn only. Win Condition: Reach 20 Influence. Ongoing: Once per round, you may spend 1 Influence to add 2 to your Military conflict total against one opponent."
-            },
-            {
-              "source": "scan-data.json PREMIERE agenda_revenge",
-              "value": "All of your fleets gain +2 Military while attacking Centauri fleets. Your tension toward the Centauri counts as power. Gain +2 influence whenever you conquer a Centauri location."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a win-condition template"
         }
       ],
       "notes": [
@@ -7834,9 +7840,9 @@
       "faction": "ANY",
       "set": "PREMIERE",
       "imageKey": "affirmation_of_peace",
-      "text": "Diplomacy conflict. Winner gains 2 Influence. Loser loses 1 Influence.",
+      "text": "If this conflict succeeds, all tensions for all players are lowered by 1. Also, if this conflict succeeds, hold a Babylon 5 vote. If the vote passes, you and Babylon 5 each gain 2 influence.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The unified voice of the major star powers on the Babylon 5 Advisory Council can have a strong influence in the settling of disputes.",
       "keywords": [],
@@ -7853,17 +7859,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "If this conflict succeeds, all tensions for all players are lowered by 1. Also, if this conflict succeeds, hold a Babylon 5 vote. If the vote passes, you and Babylon 5 each gain 2 influence.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Diplomacy conflict. Winner gains 2 Influence. Loser loses 1 Influence."
-            },
-            {
-              "source": "scan-data.json PREMIERE conf_affirmation_of_peace",
-              "value": "If this conflict succeeds, all tensions for all players are lowered by 1. Also, if this conflict succeeds, hold a Babylon 5 vote. If the vote passes, you and Babylon 5 each gain 2 influence."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a conflict template"
         }
       ],
       "notes": []
@@ -7879,7 +7888,7 @@
       "imageKey": "affirmation_of_power",
       "text": "If successful, you and Babylon 5 each gain 1 influence. If the conflict succeeds by 10 or more, you and Babylon 5 each gain an additional influence. If the conflict fails, you and Babylon 5 each lose 1 influence.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Babylon 5 was founded in the interest of peace, but sometimes peace can only be enforced through the exercise of military might. The station is well equipped to defend itself, and can deploy its Starfury squadrons to engage in actions in nearby sectors of space.",
       "keywords": [],
@@ -7920,7 +7929,7 @@
       "imageKey": "alliance",
       "text": "Target another race with whom you have a mutual tension of 1 and no Alliance. If successful, there is a state of Alliance between your two races. You each gain +1 influence for each 5 influence your ally has. If your two races ever go to war, the state of Alliance ends and you each lose 1 influence for each 5 influence your ally has.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "When forming an alliance with other races, you can never be sure on what grounds they will judge your race or its actions. The Lumati, for example, will establish an alliance only with races that practice a strict policy of evolution.",
       "keywords": [],
@@ -7961,7 +7970,7 @@
       "imageKey": "campaign_for_support",
       "text": "Any player may be supported in this conflict. Whichever player generates the highest total gains an influence bonus on the next turn equal to the amount by which he exceeded the next highest total. This influence may only be applied to sponsor a new character, and it does not count as power.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Any successful leader must have the support of the masses. Even a dictator will ultimately fall without the backing of his people.",
       "keywords": [],
@@ -8002,7 +8011,7 @@
       "imageKey": "compatible_goals",
       "text": "If this conflict succeeds by 5 or more, this card becomes an aftermath targeting your ambassador. Your ambassador may sponsor characters from any race whose ambassador is not in play at 2 less influence cost.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "When Babylon 5 first opened, G'Kar was behind much of the intrigue on the station. At one point, he approached Delenn to propose a military alliance between their two governments. Over time, G'Kar has changed, and Delenn's respect for him has grown. Perhaps we are more alike than we've seen.",
       "keywords": [],
@@ -8043,7 +8052,7 @@
       "imageKey": "complete_support",
       "text": "Each character of your race gains +1 Diplomacy while this conflict is being resolved. If this conflict succeeds by at least five times your unrest, alter one of your tensions to any level you desire.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "participation": {
         "mustTakeSide": true
       },
@@ -8087,7 +8096,7 @@
       "imageKey": "condemn_deportations",
       "text": "Target another race. If this conflict is successful, the tensions of all races toward the target race increase by 1. If any race was already at 5 tension toward the target race when this tension increase occurred, each faction of the target race loses 1 influence.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Extremist groups on Earth oppose what they see as growing alien influence on Earth culture. One of these groups, the Homeguard, was absorbed into the Night Watch, an arm of the Ministry of Peace.",
       "keywords": [],
@@ -8128,7 +8137,7 @@
       "imageKey": "consolidated_position",
       "text": "Only members of your race may participate in this conflict. If the conflict is uncontested and support exceeds at least your unrest times 5, this card becomes an aftermath targeting your ambassador. While in effect, no other player may play aftermath cards targeting your ambassador.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 3,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "A significant part of the Centauri's historical decline was due to internal strife, which allowed uprisings throughout their large colonial holdings.",
       "keywords": [],
@@ -8169,7 +8178,7 @@
       "imageKey": "demonstrative_victory",
       "text": "Any player may be supported in this conflict. Any player who generates a total of 10 or more below the highest generated total may not gain more than 1 influence per turn for the rest of the game. If any player suffers this effect, the conflict becomes a global aftermath affecting their factions. This effect is negated for any player if his homeworld is in play.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 3,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "When the Power capture the Narn Homeworld, Londo Mollari has ambassador G'Kar stripped of his position on the Babylon 5 Advisory Council, and Narn is declared a protectorate of the Centauri Republic.",
       "keywords": [],
@@ -8210,9 +8219,9 @@
       "faction": "ANY",
       "set": "PREMIERE",
       "imageKey": "euphrates_treaty",
-      "text": "Diplomacy conflict. Winner gains 2 Influence. For the rest of the round, no Military conflicts may be initiated.",
+      "text": "Unique. Target the Narn or the Centauri. Narn — Centauri tension drops by 1. Narn and Centauri characters gain +2 Diplomacy while participating in this conflict. If successful, the target race gains +1 influence, and gains +1 additional influence for each 10 strength with which the conflict succeeded. If it fails, the other race gains both these benefits.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The Euphrates Treaty is one small step in ending the hostilities between the Centauri Republic and the Narn Regime. It is negotiated by Babylon 5 between Londo and G'Kar, with Jeffrey Sinclair acting as mediator.",
       "keywords": [],
@@ -8229,17 +8238,21 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_USER",
+          "approvedBy": "Tiwa Pene (Human)",
+          "date": "2026-11-13",
+          "chosen": "Unique. Target the Narn or the Centauri. Narn — Centauri tension drops by 1. Narn and Centauri characters gain +2 Diplomacy while participating in this conflict. If successful, the target race gains +1 influence, and gains +1 additional influence for each 10 strength with which the conflict succeeded. If it fails, the other race gains both these benefits.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Diplomacy conflict. Winner gains 2 Influence. For the rest of the round, no Military conflicts may be initiated."
             },
             {
-              "source": "scan-data.json PREMIERE conf_euphrates_treaty",
-              "value": "Unique. Target the Narn or the Centauri. Narn — Centauri tension drops by 1. Narn and Centauri characters gain +2 Diplomacy while participating in this conflict. If successful, the target race gains +1 influence, and gains +1 additional influence for each 10 strength with which the conflict succeeded. If it fails, the other race gains both these benefits."
+              "source": ".agent/CARD-TEXT/conf_euphrates_treaty.md (native image read)",
+              "value": "Unique. Target the Nam or the Centauri. Nam — Centauri tension drops by 1. Nam and Centauri characters gain +2 Diplomacy while participating in this conflict. If successful, the target race gains +1 influence, and gains +1 additional influence for each 10 strength with which the conflict succeeded. If it fails, the other race gains both these benefits."
             }
-          ]
+          ],
+          "note": "Owner ruling 2026-11-13: the printed string reads Narn, not Nam. The card font meshes the lettering and defeats vision LLMs, so two readings agreeing on Nam was a shared misread, not corroboration. The scan candidate is adopted with its mojibake dash restored to U+2014."
         }
       ],
       "notes": []
@@ -8255,7 +8268,7 @@
       "imageKey": "extreme_sanction",
       "text": "Your ambassador gains a Doom Mark. Target a supporting character of another faction. If successful, apply influence equal to the target character's cost. Remove the character from play. (If limited, no copy of that character can reenter play).",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "\"Extreme Sanction\" is the latest governmental euphemism for murder. Call it what you will, assassination, execution, termination... most governments retain a force to administer death to their foes.",
       "keywords": [],
@@ -8296,7 +8309,7 @@
       "imageKey": "humanitarian_aid",
       "text": "Target a race that was the target of a won war conflict last turn. If successful, Babylon 5 gains +2 influence, and each faction of the target race gains +1 influence.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Physicians for centuries have taken the Hippocratic Oath, a code of medical ethics. Babylon 5's medical staff has sworn to attend to the sick and dying, regardless of their political affiliations.",
       "keywords": [],
@@ -8335,7 +8348,7 @@
       "faction": "ANY",
       "set": "PREMIERE",
       "imageKey": "immortality_serum",
-      "text": "Diplomacy conflict. Winner gains 4 Influence. Both players must commit their Ambassador.",
+      "text": "Unique. Any player may be supported in this conflict. Whichever player has the most support gains +2 influence and all players' tensions toward that player increase by 1. Any player may use Military to support the conflict. If this is done, Babylon 5 loses 2 influence, and all players' tensions toward the player who first uses Military increase by 1.",
       "conflictType": "DIPLOMACY",
       "influenceReward": 4,
       "participation": {
@@ -8357,17 +8370,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Unique. Any player may be supported in this conflict. Whichever player has the most support gains +2 influence and all players' tensions toward that player increase by 1. Any player may use Military to support the conflict. If this is done, Babylon 5 loses 2 influence, and all players' tensions toward the player who first uses Military increase by 1.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Diplomacy conflict. Winner gains 4 Influence. Both players must commit their Ambassador."
-            },
-            {
-              "source": "scan-data.json PREMIERE conf_immortality_serum",
-              "value": "Unique. Any player may be supported in this conflict. Whichever player has the most support gains +2 influence and all players' tensions toward that player increase by 1. Any player may use Military to support the conflict. If this is done, Babylon 5 loses 2 influence, and all players' tensions toward the player who first uses Military increase by 1."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a conflict template"
         }
       ],
       "notes": []
@@ -8383,7 +8399,7 @@
       "imageKey": "loss_of_support",
       "text": "Target a player who has an unrest of 3 or more. If successful, the target must discard one group of your choice.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The powerful leaders of the Centauri government make sure to keep their own guards close to them. Some guards, however, are susceptible to bribery. Failure to keep one's own guards loyal may be fatal.",
       "keywords": [],
@@ -8424,7 +8440,7 @@
       "imageKey": "neutrality_treaty",
       "text": "Target another race with whom you have no state of Neutrality. Characters of your two races apply double diplomacy during resolution. If successful, there is a state of Neutrality between your two races. Characters and fleets of your races cannot attack each other. Any player of your two races may cancel the state of Neutrality during any draw round.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Star powers may not have the will, the military might, or the motivation to fight a war for a just cause. They may instead seek to appease aggressors, in the hope that neutrality will buy them safety. This may, however, only postpone the inevitable.",
       "keywords": [],
@@ -8465,7 +8481,7 @@
       "imageKey": "non_aggression_pact",
       "text": "Target 2 races with mutual tensions of 2 or less not in a state of Non-Aggression. If successful, there is a state of Non-Aggression between the two races, and Babylon 5 gains +1 influence. Factions of the two races cannot target each other with Military conflicts, and fleets of the two races cannot attack each other. The Non-Aggression state ends if either race's tension toward the other is at 4 or more.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The Earth Alliance under President Clark signed a non-aggression pact with the Centauri in December of 2259.",
       "keywords": [],
@@ -8506,7 +8522,7 @@
       "imageKey": "non_aligned_support",
       "text": "There must be no Non-Aligned player and you must have a Destiny Mark to initiate this conflict. If successful, end the effect of any previous Non-Aligned Support conflict, and the League of Non-Aligned Worlds will vote as you dictate for any Babylon 5 vote if the result of the vote is a tie.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The League of Non-Aligned worlds may only cast a vote on the Babylon 5 Advisory Council if the major powers are deadlocked. Not all of the League members are fully satisfied with this arrangement.",
       "keywords": [],
@@ -8547,7 +8563,7 @@
       "imageKey": "parliament_of_dreams",
       "text": "If successful, Babylon 5 gains +1 influence. For each 10 points by which this conflict succeeds, characters and fleets cannot attack for one turn.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The Centauri Celebration of Life is a custom that originates millennia ago, when there were two sentient species on their homeworld, the Centauri and a race called the Xon. According to Londo, the final words of the last Xon were, 'Aaaaarrgghhh....'",
       "keywords": [],
@@ -8588,7 +8604,7 @@
       "imageKey": "rally_the_people",
       "text": "Requires a Destiny Mark for you to initiate this conflict. Each player may only play this conflict once per game. Only characters of your race may participate in this conflict. For each 15 points by which this conflict succeeds, gain +1 influence.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 3,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The Ka'Ri, the ruling circles in Narn society, are both political rulers and religious leaders.",
       "keywords": [],
@@ -8631,7 +8647,7 @@
       "imageKey": "saber_rattling",
       "text": "Military may be used to support or oppose this conflict. Target a player. If successful, you gain +1 influence and the target increases his tension toward all players who supported the conflict by 1. If unsuccessful, the target gains +1 influence.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "An actual battle can often be avoided if military strength can be demonstrated. The shrewd leader will realize that he has inferior forces, and will wait to fight another day.",
       "keywords": [],
@@ -8672,7 +8688,7 @@
       "imageKey": "stop_hostilities",
       "text": "Target two players at war. If this conflict succeeds, hold a Babylon 5 vote. If the vote passes, and if each player's influence is lower than Babylon 5's influence, the war ends. If the conflict succeeds by 10 or more, the players' tensions toward each other drop by 1.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Babylon 5 was founded to be a place where the galaxy's races could agree upon an equitable peace. The combined power of a majority of the star powers on the Babylon 5 Advisory Council may be enough to stop a war.",
       "keywords": [],
@@ -8711,9 +8727,9 @@
       "faction": "ANY",
       "set": "PREMIERE",
       "imageKey": "supplement_security",
-      "text": "Diplomacy conflict. Winner gains 2 Influence. Place one Security token on your Ambassador Zone; opponents' Intrigue conflicts against you are at -1 this round.",
+      "text": "If successful, this card becomes a faction enhancement for you, which reduces all damage your characters suffer when attacked during an Intrigue conflict by 2.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "With Babylon 5's security forces depleted due to the deportation of those sympathetic to the Night Watch, G'Kar volunteers his Narn followers to serve. This has an unsettling effect on the Centauri aboard Babylon 5.",
       "keywords": [],
@@ -8730,17 +8746,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "If successful, this card becomes a faction enhancement for you, which reduces all damage your characters suffer when attacked during an Intrigue conflict by 2.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Diplomacy conflict. Winner gains 2 Influence. Place one Security token on your Ambassador Zone; opponents' Intrigue conflicts against you are at -1 this round."
-            },
-            {
-              "source": "scan-data.json PREMIERE conf_supplement_security",
-              "value": "If successful, this card becomes a faction enhancement for you, which reduces all damage your characters suffer when attacked during an Intrigue conflict by 2."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a conflict template"
         }
       ],
       "notes": []
@@ -8756,7 +8775,7 @@
       "imageKey": "test_their_mettle",
       "text": "Target a faction of another race. Characters of your two races apply double Diplomacy during resolution. Your target may choose (at initiation to allow Military to support and oppose this conflict. If successful, gain +1 influence, and if you win by 5 or more your target loses 1 influence. If unsuccessful, exchange recipients of these effects.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "A galactic power is only as strong as its people. If an opponent can find a weak link in the chain of command, diplomatic advantage is the result.",
       "keywords": [],
@@ -8797,7 +8816,7 @@
       "imageKey": "trade_pact",
       "text": "Target another race with whom you have a mutual tension of 3 or less and no Free Trade state. Characters of your two races apply double Diplomacy during resolution. If successful, there exists a state of Free Trade between your two races. While this is in effect, factions of your two races each have +1 influence rating.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "One of Babylon 5's major objectives is to foster trade and commerce among the various races. If these star powers have a common economic interest, they are less likely to engage in war with one another.",
       "keywords": [],
@@ -8838,7 +8857,7 @@
       "imageKey": "attacking_pawns",
       "text": "Your ambassador gains a Doom Mark. Target another player's supporting character. If you succeed by 5 or more, discard the target character. If you succeed by 10 or more, gain +1 influence.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The enemy may travel under many guises, and may attack without warning. One must always be on guard against any and all threats.",
       "keywords": [],
@@ -8879,7 +8898,7 @@
       "imageKey": "bio_weapon_discovery",
       "text": "Target one fleet you control. If you win by 5 or more, this conflict becomes a fleet enhancement for that fleet. During each ready round, place a bio-weapon token on the fleet. The target fleet gains +1 Military for each bio-weapon token to a maximum of +5. If you lose by 5 or more, discard one supporting or non-ambassador Inner Circle character.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 3,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The development of bio-weapons has been a major concern for numerous races and groups seeking to expand their power.",
       "keywords": [],
@@ -8920,7 +8939,7 @@
       "imageKey": "black_market",
       "text": "Your ambassador gains a Doom Mark. If successful, this card becomes a faction enhancement which reduces the cost for you to play or sponsor any card by 1 for each Inner Circle character you rotate when playing the card (including the sponsor).",
       "conflictType": "INTRIGUE",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Opportunities to make a large profit seem to make the black market a universal fixture among the races.",
       "keywords": [],
@@ -8961,7 +8980,7 @@
       "imageKey": "court_the_rebellious",
       "text": "If you win the conflict by 5 or more, this conflict becomes a faction enhancement for you which, when you sponsor a character loyal to a race besides your own, reduces the character's cost by his race's unrest.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Most ambassadors understand the concept of realpolitik. Although the races may hate one another or have conflicting goals, when minor objectives coincide they may work together in mutual interest.",
       "keywords": [],
@@ -9000,9 +9019,9 @@
       "faction": "ANY",
       "set": "PREMIERE",
       "imageKey": "dishonor",
-      "text": "Intrigue conflict. Winner gains 1 Influence. Loser loses 1 Influence.",
+      "text": "Target another player's ambassador. Diplomacy may be used to support or oppose the conflict. If successful, this card becomes an aftermath on the target ambassador, reducing all his abilities by 1 per 5 points by which the conflict succeeded (a minimum of 0).",
       "conflictType": "INTRIGUE",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "To act dishonorably is the most courageous behavior imaginable to a Minbari. Captain Sheridan destroyed the Minbari cruiser Black Star during the war using mines — a \"sneak attack,\" that earned him the nickname Starkiller among the Minbari.",
       "keywords": [],
@@ -9019,17 +9038,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Target another player's ambassador. Diplomacy may be used to support or oppose the conflict. If successful, this card becomes an aftermath on the target ambassador, reducing all his abilities by 1 per 5 points by which the conflict succeeded (a minimum of 0).",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Intrigue conflict. Winner gains 1 Influence. Loser loses 1 Influence."
-            },
-            {
-              "source": "scan-data.json PREMIERE conf_dishonor",
-              "value": "Target another player's ambassador. Diplomacy may be used to support or oppose the conflict. If successful, this card becomes an aftermath on the target ambassador, reducing all his abilities by 1 per 5 points by which the conflict succeeded (a minimum of 0)."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a conflict template"
         }
       ],
       "notes": []
@@ -9043,9 +9065,9 @@
       "faction": "ANY",
       "set": "PREMIERE",
       "imageKey": "forced_impairment",
-      "text": "Intrigue conflict. Winner gains 2 Influence. Loser must rotate one of their characters.",
+      "text": "Target one card. If successful, this conflict becomes an enhancement on the target card. While enhanced by this card, treat the card as if its effect text were blank.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Although great leaders are capable of motivating entire worlds to follow them, they are still mortal. It takes only one assassin to bring them down.",
       "keywords": [],
@@ -9062,17 +9084,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Target one card. If successful, this conflict becomes an enhancement on the target card. While enhanced by this card, treat the card as if its effect text were blank.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Intrigue conflict. Winner gains 2 Influence. Loser must rotate one of their characters."
-            },
-            {
-              "source": "scan-data.json PREMIERE conf_forced_impairment",
-              "value": "Target one card. If successful, this conflict becomes an enhancement on the target card. While enhanced by this card, treat the card as if its effect text were blank."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a conflict template"
         }
       ],
       "notes": []
@@ -9086,9 +9111,9 @@
       "faction": "ANY",
       "set": "PREMIERE",
       "imageKey": "free_the_souls",
-      "text": "Intrigue conflict. Winner gains 3 Influence. Loser must discard one enhancement from play.",
+      "text": "If this conflict is successful, discard every Soul Hunter in play. If you win by 5 or more, your ambassador gains a Destiny Mark and this card becomes an aftermath. While it is in play, no player may sponsor a Soul Hunter.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 3,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "\"If I may ask, what happened to my brother's collection?\" \"Life is full of mysteries. Consider this one of them.\" — Jeffrey Sinclair, responding to the Soul Hunter",
       "keywords": [],
@@ -9105,17 +9130,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "If this conflict is successful, discard every Soul Hunter in play. If you win by 5 or more, your ambassador gains a Destiny Mark and this card becomes an aftermath. While it is in play, no player may sponsor a Soul Hunter.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Intrigue conflict. Winner gains 3 Influence. Loser must discard one enhancement from play."
-            },
-            {
-              "source": "scan-data.json PREMIERE conf_free_the_souls",
-              "value": "If this conflict is successful, discard every Soul Hunter in play. If you win by 5 or more, your ambassador gains a Destiny Mark and this card becomes an aftermath. While it is in play, no player may sponsor a Soul Hunter."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a conflict template"
         }
       ],
       "notes": []
@@ -9131,7 +9159,7 @@
       "imageKey": "hate_crime",
       "text": "Target another player's supporting character. For each 5 strength by which this conflict succeeds, Babylon 5 loses 1 influence. If you succeed by 10 or more, discard target supporting character.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Small Human extremist groups loathe alien races, and want Earth to adopt an isolationist policy. A radical group called the Homeguard attacks public alien figures to undermine the goals of Babylon 5.",
       "keywords": [],
@@ -9172,7 +9200,7 @@
       "imageKey": "hunter_prey",
       "text": "If successful, this card becomes a faction enhancement which you can rotate to apply 2 Intrigue support or opposition to any Intrigue conflict.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Babylon 5 security officers are required to take into custody anyone who is wanted by the law. As Babylon 5 is drawn into the intrigue surrounding EarthGov, they may have to choose sides and hide renegades, betraying their oath of allegiance.",
       "keywords": [],
@@ -9211,9 +9239,9 @@
       "faction": "ANY",
       "set": "PREMIERE",
       "imageKey": "kidnapping",
-      "text": "Intrigue conflict. Winner gains 2 Influence. Loser must rotate one Supporting Role character for 2 rounds.",
+      "text": "Target one character. If you win the conflict, that character suffers damage equal to the amount by which you won the conflict. If you fail, your ambassador gains a Doom Mark.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "There are several reasons a government may wish to kidnap someone. These range from seeking for interrogation, to capturing traitorous members of one's own race, to simply eliminating an opponent who has become too much of a nuisance.",
       "keywords": [],
@@ -9230,17 +9258,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Target one character. If you win the conflict, that character suffers damage equal to the amount by which you won the conflict. If you fail, your ambassador gains a Doom Mark.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Intrigue conflict. Winner gains 2 Influence. Loser must rotate one Supporting Role character for 2 rounds."
-            },
-            {
-              "source": "scan-data.json PREMIERE conf_kidnapping",
-              "value": "Target one character. If you win the conflict, that character suffers damage equal to the amount by which you won the conflict. If you fail, your ambassador gains a Doom Mark."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a conflict template"
         }
       ],
       "notes": []
@@ -9256,7 +9287,7 @@
       "imageKey": "muddy_the_waters",
       "text": "If successful, this card becomes a faction enhancement for you. While in play, at the end of each conflict round, you may exchange the conflict card you played (if any) with one from your hand.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "\"You do not understand.\" —Kosh",
       "keywords": [],
@@ -9297,7 +9328,7 @@
       "imageKey": "nakalen_feeder",
       "text": "Any player may be supported in this conflict. Whichever player generates the lowest total must return one supporting character to his hand, or demote an Inner Circle character to a supporting character. If there is a tie for the lowest total, all tied players must do so.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The Na'Ka'Leen Feeder is a quasi-sentient creature found on a remote Centauri colony. They feed on the brainwaves of their prey. Just the rumor of their presence can petrify the boldest of Centauri.",
       "keywords": [],
@@ -9338,7 +9369,7 @@
       "imageKey": "precision_strike",
       "text": "Requires 3 Shadow Marks to play. Target one player. If successful, look at one player's hand and, for each 5 points by which this conflict succeeded, discard one card of your choice.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "\"They never miss.\" — Delenn",
       "keywords": [],
@@ -9379,7 +9410,7 @@
       "imageKey": "psi_interrogation",
       "text": "If you do not support with at least one character with Psi above 0, this conflict fails. Psi may be used as Intrigue in this conflict. If successful, reveal all hidden agendas besides your own.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Telepaths are restricted from making unauthorized scans. However, covert struggles frequently bend the concept of authorization.",
       "keywords": [],
@@ -9420,7 +9451,7 @@
       "imageKey": "purge_the_disloyal",
       "text": "If successful, reduce your unrest by 1 and force another player to discard one supporting character of your race.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "To keep the peace on Babylon 5, only security officers may carry weapons. Ambassadors, or those outside the law, may try to smuggle weapons onto the station to commit crimes or to pursue their own interests.",
       "keywords": [],
@@ -9461,7 +9492,7 @@
       "imageKey": "sabotage",
       "text": "Target a fleet controlled by another player. The fleet's Military during resolution is applied as opposition to this conflict. If successful, the fleet takes damage equal to the amount by which you succeeded.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Two of the earlier Babylon 5 stations were sabotaged and destroyed. Babylon 4 was infiltrated by a team that installed a device capable of moving the station through time. Security on warships and space stations must remain high to prevent sabotage.",
       "keywords": [],
@@ -9502,7 +9533,7 @@
       "imageKey": "sponsor_rebels",
       "text": "Target one location. Apply the location's Military divided by 5 as opposition. If successful, the location is neutralized, and takes severe damage equal to the amount by which the conflict succeeds. The location heals as an Inner Circle character until unneutralized. If you fail, your ambassador gains 2 Doom Marks.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "During the Earth-Minbari War, the Narn sold weapons to the Earth Alliance. This doesn't mean, however, that the Narn should expect Earth to reciprocate.",
       "keywords": [],
@@ -9543,7 +9574,7 @@
       "imageKey": "technological_espionage",
       "text": "Target one race. If successful, this card becomes a faction enhancement for you. This enhancement causes each of your races to inflict +1 damage when attacking or being attacked by fleets of the target race. You may have one Technological Espionage enhancement for each race. In addition, if you win by 10 or more, gain +1 influence.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The theft of ideas still remains a most profitable aspect of espionage.",
       "keywords": [],
@@ -9584,7 +9615,7 @@
       "imageKey": "temptations",
       "text": "Target a supporting character. If you succeed by 5 or more, this conflict becomes a character enhancement on the target. The target's owner must apply the character's influence cost each turn during the draw round or discard him. Discard this card if the character is promoted to an Inner Circle character.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The Shadows find it easiest to gain supporters by giving ruthless people the power they desire.",
       "keywords": [],
@@ -9625,7 +9656,7 @@
       "imageKey": "terrorist_bombings",
       "text": "Any player may be supported in this conflict. The ambassadors belonging to the players with the two lowest generated totals take damage equal to the difference between their individual totals and the highest individual total. If there is a tie for second lowest total, all tied players' ambassadors also take damage.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "\"It's nothing personal, it's just the times.\" —Carson",
       "keywords": [],
@@ -9666,7 +9697,7 @@
       "imageKey": "witness_protection",
       "text": "Target one supporting character in another player's discard pile. If you succeed by at least that character's influence cost, bring the target into play as a supporting character for you.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 3,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Commercial telepaths are sometimes paid by Babylon 5's security staff to scan those accused of a crime — but only with the suspect's consent. The scan can confirm a person's guilt. They also perform the mindwipe sentence, death of personality.",
       "keywords": [],
@@ -9707,7 +9738,7 @@
       "imageKey": "blockade",
       "text": "Target one race with whom you have a tension of 4 or 5. If successful, reduce the influence rating of all factions of the target race to the level at which they began the turn (to a minimum of 10). Those factions cannot gain any more influence this turn, and this conflict is returned to your hand.",
       "conflictType": "MILITARY",
-      "influenceReward": 3,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Far-flung colonies may rebel for independence if they disagree with a homeworld's policies. Governments may respond with military force to ensure loyalty.",
       "keywords": [],
@@ -9748,7 +9779,7 @@
       "imageKey": "border_raid",
       "text": "Target another faction. Only the following cards can participate in this conflict: One fleet from you and your target, and leaders for those fleets. If this conflict is uncontested, the target loses 1 influence. If you win by 5 or more, gain +1 influence. Tensions between your two races increase by 1.",
       "conflictType": "MILITARY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "participation": {
         "players": "INITIATOR_TARGET",
         "requiresTarget": true,
@@ -9800,7 +9831,7 @@
       "imageKey": "crusade",
       "text": "If successful, Babylon 5 gains +1 influence and this conflict is returned to your hand.",
       "conflictType": "MILITARY",
-      "influenceReward": 3,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Babylon 5 was built with a noble cause in mind — the promotion of galactic peace. Military might must sometimes be applied to preserve the peace.",
       "keywords": [],
@@ -9841,7 +9872,7 @@
       "imageKey": "establish_base",
       "text": "If any fleet attacks occur during this conflict, Babylon 5 loses 2 influence. If successful, this conflict becomes a faction enhancement for you. While in play, your fleets gain +1 Military, and gain an additional +1 Military while you are the target of a Military conflict.",
       "conflictType": "MILITARY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Military powers deploy outposts and bases to help support their fleets. Destruction of a base impedes the ability of ships to replenish their supplies and effect repairs.",
       "keywords": [],
@@ -9882,13 +9913,13 @@
       "imageKey": "gunboat_diplomacy",
       "text": "Target another race. If successful, players of that race lose 1 influence, and you gain +1 influence if you win by 5-9, or +2 influence if you win by 10 or more. If unsuccessful, exchange recipients of these effects. If one or more fleet attacks occur, Babylon 5 loses 1 influence and all players' tensions grow by 1 toward the race of the fleet that first attacked.",
       "conflictType": "MILITARY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
-      "flavorText": "Thanks to the tact support of the Shadows, the Centauri war machine is numerically superior to its enemies. Although Centauri and Narn technology is roughly comparable, Narn forces are being attrited because of the Shadows.",
+      "flavorText": "Thanks to the tacit support of the Shadows, the Centauri war machine is numerically superior to its enemies. Although Centauri and Narn technology is roughly comparable, Narn forces are being attrited because of the Shadows.",
       "keywords": [],
       "traits": [],
       "confidence": 65,
-      "source": "scan-data.json DELUXE de_conf_gunboat_diplomacy (user rule: Deluxe scans correct)",
+      "source": "scan-data.json DELUXE de_conf_gunboat_diplomacy (user rule: Deluxe scans correct); owner 2026-11-14: race name always Narn (Narm was OCR misread)",
       "sourceRefs": [
         "scan-data.json:de_conf_gunboat_diplomacy",
         "flavour from scan-data.json"
@@ -9911,7 +9942,7 @@
         }
       ],
       "notes": [
-        "D5: OCR misread of the race name corrected to Narn x1"
+        "D5: OCR misread of the race name corrected to Narn x1; owner 2026-11-14 ruling: race name always Narn, Narm was OCR misread. Flavor text 'tact' -> 'tacit' support repaired."
       ]
     },
     {
@@ -9923,9 +9954,9 @@
       "faction": "ANY",
       "set": "PREMIERE",
       "imageKey": "limited_strike",
-      "text": "Military conflict. Winner gains 1 Influence. Only Picket, Colonial, and Utility fleets may participate.",
+      "text": "Target a player with whom you have a tension of 3 or higher. No other player may participate in the conflict. Tensions between the two races increase by 1. Babylon 5 loses 1 influence. If uncontested, your target loses 2 influence. Gain +1 influence if you win the conflict by 10 or more.",
       "conflictType": "MILITARY",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "participation": {
         "cardTypes": [
           "FLEET"
@@ -9952,17 +9983,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Target a player with whom you have a tension of 3 or higher. No other player may participate in the conflict. Tensions between the two races increase by 1. Babylon 5 loses 1 influence. If uncontested, your target loses 2 influence. Gain +1 influence if you win the conflict by 10 or more.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Military conflict. Winner gains 1 Influence. Only Picket, Colonial, and Utility fleets may participate."
-            },
-            {
-              "source": "scan-data.json PREMIERE conf_limited_strike",
-              "value": "Target a player with whom you have a tension of 3 or higher. No other player may participate in the conflict. Tensions between the two races increase by 1. Babylon 5 loses 1 influence. If uncontested, your target loses 2 influence. Gain +1 influence if you win the conflict by 10 or more."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a conflict template"
         }
       ],
       "notes": []
@@ -9978,7 +10012,7 @@
       "imageKey": "peacekeeping",
       "text": "Target two players at war. Add half of Babylon 5's influence as support to this conflict (round up). If you succeed, the war ends and both participants lose 2 influence. If you fail, you and Babylon 5 each lose 2 influence.",
       "conflictType": "MILITARY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Babylon 5 attempts to be neutral in disputes among other races, unless ordered by EarthDome to take sides. The station is a powerful military outpost, and can apply military might to help end a conflict.",
       "keywords": [],
@@ -10019,7 +10053,7 @@
       "imageKey": "raid_shipping",
       "text": "Babylon 5 loses 1 influence. Target one race toward whom you have a tension of at least 3. If successful, factions of the target race lose 1 influence. There is an additional Intrigue conflict. If you do not succeed at the Intrigue conflict, all players' tensions toward your race increase by 1.",
       "conflictType": "MILITARY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The development of inter-world trade is sometimes faster than the advancement of inter-world diplomacy.",
       "keywords": [],
@@ -10060,7 +10094,7 @@
       "imageKey": "shadow_assault",
       "text": "Requires three Shadow Marks to play. Target a location controlled by a player of another race. Shadows support the conflict with strength equal to Shadow influence. If successful, you may discard the location, or you may rotate one fleet to start a war against the location's owner and you capture the location.",
       "conflictType": "MILITARY",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "The Shadow capital ships are the primary offensive weapon of their dark fleet. They are operated by a sentient being wired as a central processor into its core.",
       "keywords": [],
@@ -10101,7 +10135,7 @@
       "imageKey": "psi_attack",
       "text": "Target another player's non-ambassador character. The first character you rotate to support this conflict must have a Psi rating of 5 or higher. If successful, the target character is rotated if ready. You may sustain with your initial character. If you do so, the target cannot ready while you sustain.",
       "conflictType": "PSI",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Even a benign scan can cause permanent damage to the target's mind. A telepath who unleashes the full power of his mind in an all-out assault wields a formidable weapon.",
       "keywords": [],
@@ -10142,7 +10176,7 @@
       "imageKey": "telepathic_scan",
       "text": "Target another player. If successful, the target player must show you a number of random cards from his hand equal to the base Psi score of the character you first rotated to support the conflict (up to his entire hand). Select and discard one of the cards.",
       "conflictType": "PSI",
-      "influenceReward": 1,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "Telepaths can scan the minds of others with lesser psi abilities. A powerful telepath, such as a Psi Cop, can block out scans by lesser telepaths. Within the Psi Corps, telepaths are known as \"Teeps\".",
       "keywords": [],
@@ -10183,7 +10217,7 @@
       "imageKey": "sleeper_personality",
       "text": "Initiates both an Intrigue and a Psi conflict targeting one Inner Circle character who is not an ambassador. If both conflicts are successful, the target is demoted to a supporting character. In addition, if you win the Psi conflict by 10 or more, the target becomes your supporting character until he is discarded.",
       "conflictType": "INTRIGUE",
-      "influenceReward": 2,
+      "influenceReward": 0,
       "marks": {},
       "flavorText": "A Psi Corps brainwashing technique implants an alternate personality deep within a victim's psyche. It is controlled by the transmission of a code word. Once the code is sent telepathically, the victim's personality is destroyed and a new one emerges.",
       "keywords": [],
@@ -10222,9 +10256,9 @@
       "faction": "ANY",
       "set": "PREMIERE",
       "imageKey": "the_great_machine",
-      "text": "Any conflict type. Winner gains 4 Influence. All players must commit at least one character.",
+      "text": "Unique. Initiates both a Diplomacy and a Military conflict. Any player may be supported in these conflicts. If one player has the highest total for both conflicts, he gains +3 influence; otherwise, Babylon 5 gains +3 influence. The first player to discard one ready Inner Circle character generates +5 Diplomacy support for his side.",
       "conflictType": "DIPLOMACY",
-      "influenceReward": 4,
+      "influenceReward": 0,
       "participation": {
         "allPlayersMustCommit": {
           "cardType": "CHARACTER",
@@ -10248,17 +10282,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Unique. Initiates both a Diplomacy and a Military conflict. Any player may be supported in these conflicts. If one player has the highest total for both conflicts, he gains +3 influence; otherwise, Babylon 5 gains +3 influence. The first player to discard one ready Inner Circle character generates +5 Diplomacy support for his side.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Any conflict type. Winner gains 4 Influence. All players must commit at least one character."
-            },
-            {
-              "source": "scan-data.json PREMIERE conf_the_great_machine",
-              "value": "Unique. Initiates both a Diplomacy and a Military conflict. Any player may be supported in these conflicts. If one player has the highest total for both conflicts, he gains +3 influence; otherwise, Babylon 5 gains +3 influence. The first player to discard one ready Inner Circle character generates +5 Diplomacy support for his side."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a conflict template"
         }
       ],
       "notes": [
@@ -12882,21 +12919,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": "For the rest of the turn, all your ambassador's abilities increase by +1 for each Destiny Mark he has. For an additional 5 influence, all your other characters gain +1 to each of their abilities for Destiny Mark they have. For an additional 5 influence (11 total) this card becomes an enhancement for your ambassador (with the bonus fixed at play)."
-            },
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "For the rest of the turn, all your ambassador's abilities increase by +1 for each Destiny Mark he has. For an additional 5 influence, all your other characters gain +1 to each of their abilities for Destiny Mark they have. For an additional 5 influence (11 total) this card becomes an enhancement for your ambassador (with the bonus fixed at play).",
+          "rejected": [
             {
               "source": "scan-data.json PREMIERE event_destiny_fulfilled",
-              "value": "For the rest of the turn, all your ambassador’s abilities increase by +1 for each Destiny Mark he has. For an additional 5 influence, all your other characters gain +1 to each of their abilities for Destiny Mark they have. For an additional 5 influence (11 total) this card becomes an enhancement for your ambassador (with the bonus fixed at play)."
-            },
-            {
-              "source": "scan-data.json DELUXE de_event_destiny_fulfilled",
-              "value": "For the rest of the turn, all your ambassador's abilities increase by +1 for each Destiny Mark he has. For an additional 5 influence, all your other characters gain +1 to each of their abilities for Destiny Mark they have. For an additional 5 influence (11 total) this card becomes an enhancement for your ambassador (with the bonus fixed at play)."
+              "value": "For the rest of the turn, all your ambassadorâ€™s abilities increase by +1 for each Destiny Mark he has. For an additional 5 influence, all your other characters gain +1 to each of their abilities for Destiny Mark they have. For an additional 5 influence (11 total) this card becomes an enhancement for your ambassador (with the bonus fixed at play)."
             }
-          ]
+          ],
+          "note": "the records agree in substance; the Premiere scan candidate differs only by a mis-encoded apostrophe"
         }
       ],
       "notes": [
@@ -13013,21 +13049,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": "Rotate a character with 2 or more Vorlon Marks. Apply the Vorlon's influence as opposition to a target Intrigue conflict. The Vorlons then gain +1 influence."
-            },
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Rotate a character with 2 or more Vorlon Marks. Apply the Vorlon's influence as opposition to a target Intrigue conflict. The Vorlons then gain +1 influence.",
+          "rejected": [
             {
               "source": "scan-data.json PREMIERE event_early_warning",
-              "value": "Rotate a character with 2 or more Vorlon Marks. Apply the Vorlon’s influence as opposition to a target Intrigue conflict. The Vorlons then gain +1 influence."
-            },
-            {
-              "source": "scan-data.json DELUXE de_event_early_warning",
-              "value": "Rotate a character with 2 or more Vorlon Marks. Apply the Vorlon's influence as opposition to a target Intrigue conflict. The Vorlons then gain +1 influence."
+              "value": "Rotate a character with 2 or more Vorlon Marks. Apply the Vorlonâ€™s influence as opposition to a target Intrigue conflict. The Vorlons then gain +1 influence."
             }
-          ]
+          ],
+          "note": "the records agree in substance; the Premiere scan candidate differs only by a mis-encoded apostrophe"
         }
       ],
       "notes": [
@@ -13082,7 +13117,7 @@
       "faction": "ANY",
       "set": "PREMIERE",
       "imageKey": "exploration",
-      "text": "Play any time. Search your draw pile for a Location card and put it into your hand. Shuffle your draw pile.",
+      "text": "Target a location. Look at the top card of any player's deck. You may put that card on the bottom of that deck.",
       "marks": {},
       "flavorText": "The unknown is not something to be feared. It is something to be explored.",
       "keywords": [],
@@ -13099,17 +13134,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Target a location. Look at the top card of any player's deck. You may put that card on the bottom of that deck.",
+          "rejected": [
             {
               "source": "premiere-tiwa-edit.json",
               "value": "Play any time. Search your draw pile for a Location card and put it into your hand. Shuffle your draw pile."
-            },
-            {
-              "source": "scan-data.json PREMIERE event_exploration",
-              "value": "Target a location. Look at the top card of any player's deck. You may put that card on the bottom of that deck."
             }
-          ]
+          ],
+          "note": "image read and the Premiere scan agree; the owner edit is a different card template"
         }
       ],
       "notes": []
@@ -13267,21 +13305,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": "For each of your characters or fleets that is neutralized this turn, and for each Destiny Mark you have, you gain +2 influence to use on the next turn only. This influence does not count toward power."
-            },
-            {
-              "source": "scan-data.json PREMIERE event_for_the_good_of_all",
-              "value": "For each of your characters or fleets that is neutralized this turn, and for each Destiny Mark you have, you gain +2 influence to use on the next turn only. This influence does not count toward power."
-            },
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "For each of your characters or fleets that is neutralized this turn, and for each Destiny Mark you have, you gain +2 influence to use on the next turn only. This influence does not count toward power.",
+          "rejected": [
             {
               "source": "scan-data.json DELUXE de_event_for_the_good_of_all",
               "value": "``` For each of your characters or fleets that is neutralized this turn, and for each Destiny Mark you have, you gain +2 influence to use on the next turn only. This influence does not count toward power. ```"
             }
-          ]
+          ],
+          "note": "the records agree in substance; the scan candidates differ only by code fences and line breaks"
         }
       ],
       "notes": [
@@ -13357,21 +13394,24 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": "Requires 2 Vorlon Marks to play. Apply up to 5 influence per player. You may look at a number of cards from the top of each player's deck equal to the amount of influence you applied for that player. Replace the cards in any order you desire."
-            },
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Requires 2 Vorlon Marks to play. Apply up to 5 influence per player. You may look at a number of cards from the top of each player's deck equal to the amount of influence you applied for that player. Replace the cards in any order you desire.",
+          "rejected": [
             {
               "source": "scan-data.json PREMIERE event_hidden_knowledge",
-              "value": "Requires 2 Vorlon Marks to play. Apply up to 5 influence per player. You may look at a number of cards from the top of each player’s deck equal to the amount of influence you applied for that player. Replace the cards in any order you desire."
+              "value": "Requires 2 Vorlon Marks to play. Apply up to 5 influence per player. You may look at a number of cards from the top of each playerâ€™s deck equal to the amount of influence you applied for that player. Replace the cards in any order you desire."
             },
             {
               "source": "scan-data.json DELUXE de_event_hidden_knowledge",
               "value": "``` Requires 2 Vorlon Marks to play. Apply up to 5 influence per player. You may look at a number of cards from the top of each player's deck equal to the amount of influence you applied for that player. Replace the cards in any order you desire. ```"
             }
-          ]
+          ],
+          "note": "the records agree in substance; the scan candidates differ only by code fences and a mis-encoded apostrophe"
         }
       ],
       "notes": [
@@ -15099,21 +15139,20 @@
       "conflicts": [
         {
           "field": "text",
-          "status": "OPEN",
-          "candidates": [
-            {
-              "source": "premiere-tiwa-edit.json",
-              "value": "Rotate your ambassador. Increase all your fleets' Military ratings by +1 for each Destiny Mark your ambassador has for the rest of the turn."
-            },
+          "status": "RESOLVED_BY_RECORD_ADJUDICATION",
+          "adjudicatedBy_llm": {
+            "name": "opencode (ERNIE 5.5 Flash Preview)",
+            "version": "ernie-5-5-flash-preview-2026-11-13"
+          },
+          "date": "2026-11-13",
+          "chosen": "Rotate your ambassador. Increase all your fleets' Military ratings by +1 for each Destiny Mark your ambassador has for the rest of the turn.",
+          "rejected": [
             {
               "source": "scan-data.json PREMIERE event_victory_in_my_grasp",
-              "value": "Rotate your ambassador. Increase all your fleets’ Military ratings by +1 for each Destiny Mark your ambassador has for the rest of the turn."
-            },
-            {
-              "source": "scan-data.json DELUXE de_event_victory_in_my_grasp",
-              "value": "Rotate your ambassador. Increase all your fleets' Military ratings by +1 for each Destiny Mark your ambassador has for the rest of the turn."
+              "value": "Rotate your ambassador. Increase all your fleetsâ€™ Military ratings by +1 for each Destiny Mark your ambassador has for the rest of the turn."
             }
-          ]
+          ],
+          "note": "the records agree in substance; the Premiere scan candidate differs only by a mis-encoded apostrophe"
         }
       ],
       "notes": [

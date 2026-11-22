@@ -37,7 +37,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "A Rising Power",
@@ -48,7 +48,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Accident",
@@ -57,7 +57,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Adira Tyree",
@@ -97,7 +97,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Alliance",
@@ -117,7 +117,7 @@
         "TRIGGERED"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Approval of the Grey",
@@ -137,7 +137,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Armistice",
@@ -148,7 +148,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "As It Was Meant To Be",
@@ -159,7 +159,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Ashan",
@@ -177,7 +177,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Assigning Blame",
@@ -208,7 +208,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Babylon 5 Unrest",
@@ -226,7 +226,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Balance",
@@ -257,7 +257,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Bio-Weapon Discovery",
@@ -299,7 +299,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Book of G'Quan",
@@ -308,7 +308,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Border Raid",
@@ -317,7 +317,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Campaign for Support",
@@ -335,7 +335,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Carpe Diem",
@@ -353,7 +353,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Catherine Sakai",
@@ -365,7 +365,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Censure",
@@ -401,7 +401,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Centauri Prime",
@@ -412,7 +412,7 @@
         "RESTRICTION"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Centauri Telepath",
@@ -430,7 +430,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Changing Opinion",
@@ -441,7 +441,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Chaos Reigns",
@@ -515,7 +515,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Commercial Telepaths",
@@ -524,7 +524,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Compatible Goals",
@@ -546,7 +546,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Complete Support",
@@ -568,7 +568,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Concentrated Effort",
@@ -579,7 +579,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Condemn Deportations",
@@ -601,7 +601,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Conflicting Loyalties",
@@ -610,7 +610,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Confusion in Chaos",
@@ -659,7 +659,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Counterintelligence",
@@ -668,7 +668,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Court the Rebellious",
@@ -690,7 +690,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Crisis of Self",
@@ -717,7 +717,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Cut Supply Lines",
@@ -728,7 +728,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Cynthia Torqueman",
@@ -739,7 +739,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Damage Control Team",
@@ -748,7 +748,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Dan Randall",
@@ -768,7 +768,7 @@
         "STAT_MODIFIER"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Declaration of War",
@@ -779,7 +779,7 @@
         "STAT_MODIFIER"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Deep Space Fleet (Centauri)",
@@ -826,7 +826,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Defense in Depth",
@@ -837,7 +837,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Delenn",
@@ -857,7 +857,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Demonstrative Victory",
@@ -924,7 +924,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Diplomatic Corps",
@@ -933,7 +933,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Diplomatic Immunity",
@@ -944,7 +944,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Disaffected Centauri",
@@ -1031,7 +1031,7 @@
         "RESTRICTION"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Draft",
@@ -1058,7 +1058,7 @@
       "class": "VANILLA",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Du'Nar",
@@ -1067,7 +1067,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Du'Rog",
@@ -1094,7 +1094,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Earth",
@@ -1105,7 +1105,7 @@
         "RESTRICTION"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Elric",
@@ -1128,7 +1128,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Emperor Turhan",
@@ -1181,7 +1181,7 @@
         "RESTRICTION"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Expeditionary Fleet (Centauri)",
@@ -1253,7 +1253,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Extreme Sanction",
@@ -1273,7 +1273,7 @@
         "STAT_MODIFIER"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "First Battle Fleet (Centauri)",
@@ -1327,7 +1327,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Fleet of the Line",
@@ -1336,7 +1336,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Fleets on the Border",
@@ -1365,7 +1365,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "For the Common Good",
@@ -1383,7 +1383,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Forced Commitment",
@@ -1394,7 +1394,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Forced Evolution",
@@ -1405,7 +1405,7 @@
         "COST_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Forced Impairment",
@@ -1432,7 +1432,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Free the Souls",
@@ -1472,7 +1472,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Garrison Fleet",
@@ -1490,7 +1490,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "General Hague",
@@ -1499,7 +1499,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Glory",
@@ -1517,7 +1517,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Grey Council Fleet",
@@ -1555,7 +1555,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Gunboat Diplomacy",
@@ -1564,7 +1564,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Harvest Souls",
@@ -1593,7 +1593,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Hedronn",
@@ -1602,7 +1602,7 @@
       "class": "COST_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Hidden Agent",
@@ -1620,7 +1620,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Higher Calling",
@@ -1631,7 +1631,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Hire Raiders",
@@ -1642,7 +1642,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Homeworld Fleet (Centauri)",
@@ -1714,7 +1714,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Humanitarian Aid",
@@ -1732,7 +1732,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Hunter, Prey",
@@ -1750,7 +1750,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Immolan V",
@@ -1761,7 +1761,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Immortality Serum",
@@ -1781,7 +1781,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Imperialism",
@@ -1792,7 +1792,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "In the Line of Duty",
@@ -1810,7 +1810,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Infiltrate and Exploit",
@@ -1821,7 +1821,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Influential Lords",
@@ -1830,7 +1830,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Internal Strife",
@@ -1839,7 +1839,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Interstellar Corporation",
@@ -1848,7 +1848,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Intolerable Interference",
@@ -1859,7 +1859,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Intrigues Mature",
@@ -1879,7 +1879,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Isolated",
@@ -1906,7 +1906,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Ja'Doc",
@@ -1926,7 +1926,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Jeffrey Sinclair",
@@ -1947,7 +1947,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "John Sheridan",
@@ -1956,7 +1956,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Judgment by Success",
@@ -1965,7 +1965,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Kalain",
@@ -1974,7 +1974,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Kha'Mak",
@@ -1983,7 +1983,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Kidnapping",
@@ -1992,7 +1992,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Knowledge is Power",
@@ -2003,7 +2003,7 @@
         "DECK_HAND"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Knowledge of Shadows",
@@ -2014,7 +2014,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Knowledge of the Soul",
@@ -2044,7 +2044,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Lack of Subtlety",
@@ -2053,7 +2053,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Lady Ladira",
@@ -2064,7 +2064,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Lady Morella",
@@ -2075,7 +2075,7 @@
         "DECK_HAND"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Lamentations",
@@ -2095,7 +2095,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Leading the Races",
@@ -2106,7 +2106,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Learning Experience",
@@ -2124,7 +2124,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Lennier",
@@ -2135,7 +2135,7 @@
         "DECK_HAND"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Level the Playing Field",
@@ -2146,7 +2146,7 @@
         "RESTRICTION"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Limited Strike",
@@ -2157,7 +2157,7 @@
         "RESTRICTION"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Liquidating Assets",
@@ -2193,7 +2193,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Lord Kiro",
@@ -2211,7 +2211,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Lord Valo",
@@ -2252,7 +2252,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Luis Santiago",
@@ -2261,7 +2261,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Luxuries of Homeworld",
@@ -2272,7 +2272,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Lyndisty",
@@ -2290,7 +2290,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Maintain the Peace",
@@ -2301,7 +2301,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Marcus Cole",
@@ -2312,7 +2312,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Markab Fleet",
@@ -2323,7 +2323,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Mars Colony",
@@ -2334,7 +2334,7 @@
         "STAT_MODIFIER"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Martyr",
@@ -2361,7 +2361,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Meddling with Others",
@@ -2372,7 +2372,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Medical Assistance",
@@ -2381,7 +2381,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Meditation",
@@ -2408,7 +2408,7 @@
       "class": "TRAIT_ONLY",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Michael Garibaldi",
@@ -2419,7 +2419,7 @@
         "DECK_HAND"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Military Cadre",
@@ -2428,7 +2428,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Military Telepaths",
@@ -2437,7 +2437,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Minbar",
@@ -2448,7 +2448,7 @@
         "RESTRICTION"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Minbari Agent",
@@ -2475,7 +2475,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Minbari Protectorate",
@@ -2486,7 +2486,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Minbari Telepath",
@@ -2495,7 +2495,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Mines",
@@ -2513,7 +2513,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Moral Quandary",
@@ -2522,7 +2522,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Morden",
@@ -2533,7 +2533,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Motivated Leaders",
@@ -2544,7 +2544,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Mr. Adams",
@@ -2576,7 +2576,7 @@
         "TRAIT_ONLY"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Na'Far",
@@ -2585,7 +2585,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Na'Ka'Leen Feeder",
@@ -2605,7 +2605,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Na'Toth",
@@ -2614,7 +2614,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Narn Agent",
@@ -2641,7 +2641,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Narn Homeworld",
@@ -2652,7 +2652,7 @@
         "RESTRICTION"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Narn Rabble",
@@ -2661,7 +2661,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Negotiated Surrender",
@@ -2679,7 +2679,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Neutrality Treaty",
@@ -2701,7 +2701,7 @@
         "TRIGGERED"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "News of Defeat",
@@ -2768,7 +2768,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Observers",
@@ -2779,7 +2779,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Older but Wiser",
@@ -2799,7 +2799,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Overworked",
@@ -2826,7 +2826,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Peace In Our Time",
@@ -2837,7 +2837,7 @@
         "TRIGGERED"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Peacekeeping",
@@ -2857,7 +2857,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Personal Involvement",
@@ -2866,7 +2866,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Personal Protection",
@@ -2884,7 +2884,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Picket Fleet (Centauri)",
@@ -2938,7 +2938,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Popular Support",
@@ -2947,7 +2947,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Power Politics",
@@ -2958,7 +2958,7 @@
         "TRIGGERED"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Power Posturing",
@@ -2967,7 +2967,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Precision Strike",
@@ -2989,7 +2989,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Prophecy",
@@ -3000,7 +3000,7 @@
         "STAT_MODIFIER"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Protests",
@@ -3009,7 +3009,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Proxima III",
@@ -3020,7 +3020,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Psi Attack",
@@ -3042,7 +3042,7 @@
         "RESTRICTION"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Psi Corps Intelligence",
@@ -3051,7 +3051,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Psi Interrogation",
@@ -3082,7 +3082,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Purge the Disloyal",
@@ -3102,7 +3102,7 @@
         "STAT_MODIFIER"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Quadrant 37",
@@ -3111,7 +3111,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Rabble Rousers",
@@ -3120,7 +3120,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Racial Hatred",
@@ -3129,7 +3129,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Ragesh III",
@@ -3140,7 +3140,7 @@
         "STAT_MODIFIER"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Raid Shipping",
@@ -3169,7 +3169,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Ramming",
@@ -3178,7 +3178,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Ranger Strike Team",
@@ -3187,7 +3187,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Rangers Surveillance",
@@ -3198,7 +3198,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Rathenn",
@@ -3209,7 +3209,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Recalled to Service",
@@ -3236,7 +3236,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Renowned Victory",
@@ -3247,7 +3247,7 @@
         "STAT_MODIFIER"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Repairing the Past",
@@ -3258,7 +3258,7 @@
         "DECK_HAND"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Rescue",
@@ -3296,7 +3296,7 @@
         "TRIGGERED"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Reverse Advances",
@@ -3334,7 +3334,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Rogue Soul Hunter",
@@ -3346,7 +3346,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Saber Rattling",
@@ -3364,7 +3364,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Salvage Yard",
@@ -3382,7 +3382,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Sandra Hiroshi",
@@ -3400,7 +3400,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Second Battle Fleet (Centauri)",
@@ -3454,7 +3454,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Secret Police",
@@ -3463,7 +3463,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Secret Strike",
@@ -3474,7 +3474,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Secret Vorlon Aid",
@@ -3492,7 +3492,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Seduction",
@@ -3512,7 +3512,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Self Doubt",
@@ -3523,7 +3523,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Senator Voudreau",
@@ -3563,7 +3563,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Shakat",
@@ -3572,7 +3572,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Shal Mayan",
@@ -3581,7 +3581,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Short Term Goals",
@@ -3590,7 +3590,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Short Term Investment",
@@ -3599,7 +3599,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Shunned",
@@ -3626,7 +3626,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Sleeping Z'ha'dum",
@@ -3638,7 +3638,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Sneak Attack",
@@ -3658,7 +3658,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Soul Hunter",
@@ -3680,7 +3680,7 @@
         "STAT_MODIFIER"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Spin Doctors",
@@ -3709,7 +3709,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Stephen Franklin",
@@ -3718,7 +3718,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Stop Hostilities",
@@ -3727,7 +3727,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Strafing Run",
@@ -3736,7 +3736,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Strategic Reassignment",
@@ -3745,7 +3745,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Strength in Adversity",
@@ -3756,7 +3756,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Strike Fleet",
@@ -3794,7 +3794,7 @@
         "RESTRICTION"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Support Babylon 5",
@@ -3803,7 +3803,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Support of the Mighty",
@@ -3814,7 +3814,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Susan Ivanova",
@@ -3823,7 +3823,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Ta'Lon",
@@ -3832,7 +3832,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Talia Winters",
@@ -3863,7 +3863,7 @@
         "DECK_HAND"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Temptations",
@@ -3892,7 +3892,7 @@
       "class": "CONFLICT_VARIANT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "The Eye",
@@ -3901,7 +3901,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "The Great Machine",
@@ -3923,7 +3923,7 @@
         "TRIGGERED"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "The Opposition Rises",
@@ -3941,7 +3941,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Thenta Makur",
@@ -3950,7 +3950,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Third Battle Fleet (Centauri)",
@@ -3959,7 +3959,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Third Battle Fleet (Minbari)",
@@ -3991,7 +3991,7 @@
         "DECK_HAND"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Trade Windfall",
@@ -4000,7 +4000,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Transfer Point Io",
@@ -4011,7 +4011,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Triluminary",
@@ -4020,7 +4020,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Tu'Pari",
@@ -4029,7 +4029,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Under Pressure",
@@ -4038,7 +4038,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Underworld Connections",
@@ -4047,7 +4047,7 @@
       "class": "DECK_HAND",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "United Front",
@@ -4069,7 +4069,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Unrecognized Data",
@@ -4087,7 +4087,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Urza Jaddo",
@@ -4143,7 +4143,7 @@
         "STAT_MODIFIER"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Vir Cotto",
@@ -4152,7 +4152,7 @@
       "class": "RESTRICTION",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Vital Interests",
@@ -4163,7 +4163,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Vorlon Enhancement",
@@ -4172,7 +4172,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Vorlon Rescue",
@@ -4181,7 +4181,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Vree Saucers",
@@ -4192,7 +4192,7 @@
         "TRAIT_ONLY"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "War College",
@@ -4201,7 +4201,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "War Hero",
@@ -4230,7 +4230,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Warleader's Fleet",
@@ -4239,7 +4239,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Warren Keffer",
@@ -4257,7 +4257,7 @@
       "class": "STAT_MODIFIER",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Wear and Tear",
@@ -4266,7 +4266,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "What Do You Want?",
@@ -4286,7 +4286,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Wind Swords",
@@ -4295,7 +4295,7 @@
       "class": "TRIGGERED",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Witness Protection",
@@ -4317,7 +4317,7 @@
         "RESTRICTION"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Wounded",
@@ -4326,7 +4326,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": false,
-      "covered": false
+      "covered": true
     },
     {
       "title": "You Are Not Ready",
@@ -4335,7 +4335,7 @@
       "class": "ONE_SHOT",
       "tags": [],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "You Know My Reputation",
@@ -4347,7 +4347,7 @@
         "STAT_MODIFIER"
       ],
       "starter": true,
-      "covered": false
+      "covered": true
     },
     {
       "title": "Zack Allan",
@@ -4358,7 +4358,7 @@
         "DECK_HAND"
       ],
       "starter": false,
-      "covered": false
+      "covered": true
     }
   ]
 }

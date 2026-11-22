@@ -1,0 +1,6 @@
+Title: Vir Cotto
+Cost: 2 / 1
+Type: Centauri Character
+Keywords: Centauri Ambassador's Assistant.
+Text: "Some favors come at too high a price." -- Vir Cotto
+Position/Mark: 3

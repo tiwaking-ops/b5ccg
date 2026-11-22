@@ -1,0 +1,8 @@
+Title: Na'Far
+Cost: 5 / 2
+Type: Narn Character
+Keywords: (none)
+Text: While ready, you may cause any Narn character who is attacked to suffer 3 less damage. Rotate Na Far when this effect is used.
+Background: Councillor Na Far is assigned by the Centauri proctectorate rule Narn to replace Citizen G'Kar. His world's representative to Baboloni 5.
+To Na Far, it is more important to rebuild his world and feed the hungry than to win freedom for his people.
+Position/Mark: 8

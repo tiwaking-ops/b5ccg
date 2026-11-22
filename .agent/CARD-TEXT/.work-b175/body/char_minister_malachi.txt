@@ -1,0 +1,7 @@
+Title: Minister Malachi
+Cost: 7 / 2
+Type: Centauri Character
+Keywords: Centauri Prime Minister.
+Text: Rotate Minister Malachi to draw a card.
+Background: Malachi is the loyal prime minister to Emperor Turhan. He worries about the Emperor's failing health. Should Turhan fall, those aspiring to power may have to quickly remove Malachi as well.
+Position/Mark: 10

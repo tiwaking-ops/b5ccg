@@ -1,0 +1,15 @@
+TITLE: Refugees
+TYPE LINE: Won Military Aftermath
+PRINTED NUMBERS: 1 (influence lost by target player), 1 (influence gained by Babylon 5)
+PRINTED TRAITS: NONE
+RULES TEXT: Play after a war conflict.
+Target player loses 1 influence,
+and Babylon 5 gains 1 influence.
+(Discard this aftermath after play.)
+FLAVOUR TEXT: Babylon 5 is neutral territory for the settlement
+of disputes between the various races.
+Its command staff may decide
+to offer sanctuary to victims of war,
+which will gain influence with the afflicted race.
+QUALIFIERS: NONE
+ILLEGIBLE REGIONS: NONE

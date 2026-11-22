@@ -1,0 +1,19 @@
+TITLE: Kosh Naranek
+TYPE_LINE: Vorlon Character
+BADGES: top-left-ramp,two-glyph,01 ; bottom-right,orange,1
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Once played, Kosh Naranek is treated
+as a Group instead of a Character.
+For every 3 influence any player applies to
+Kosh Naranek, his ambassador gains 1
+Vorlon Mark for the rest of the turn.
+
+FLAVOUR_TEXT:
+"The avalanche has already begun.
+It is too late for the pebbles to vote."
+   -- Kosh
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

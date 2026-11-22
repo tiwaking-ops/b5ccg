@@ -1,0 +1,7 @@
+Title: Neroon
+Cost: 2 / 1 / 4
+Type: Minbari Character
+Keywords: Warrior Caste.
+Text: You may choose to play aftermath cards which target your ambassador on Neroon instead. If this is done, anytime the card refers to your ambassador, it affects Neroon instead.
+Background: Alyt Neroon is a member of the Star Riders clan. He harbors a deep resentment toward the Humans during the Earth-Minbari war. If Delenn dares to undergo the transformation into a half-human, Neroon is prepared to step into her position on the Grey Council.
+Position/Mark: 8

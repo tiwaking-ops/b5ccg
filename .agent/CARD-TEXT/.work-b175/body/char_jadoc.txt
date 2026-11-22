@@ -1,0 +1,16 @@
+TITLE: Ja'Doc
+TYPE_LINE: Narn Character
+BADGES: top-left-ramp-upper,two-glyph,02 ; top-left-ramp-lower,two-glyph,04 ; bottom-right,orange,6
+IDENTITY-UNRESOLVED: ramps/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+While ready, you may negate
+any event being played.
+Discard Ja'Doc when this effect is used.
+
+FLAVOUR_TEXT:
+Being in the right place at the right time
+can be extremely useful -- or it can get you killed.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

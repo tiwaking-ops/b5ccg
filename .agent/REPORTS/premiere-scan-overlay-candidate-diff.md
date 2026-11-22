@@ -1,0 +1,458 @@
+---
+document: {title: "Candidate overlay from scan records and approved stats", status: "Candidate"}
+provenance:
+  author_llm: {name: "opencode", version: "session-overlay"}
+  created_date: "2026-11-07"
+  assessor_llm: null
+  note: "candidate only; live premier.json untouched"
+)
+
+# Premiere scan overlay candidate
+
+Candidate file: `docs/proposals/premiere-scanned-candidate.json`
+Backup: `b5ccg/resources/cards/premiere.json.before-scan-overlay`
+
+Applied inputs:
+- Scanned proposed corrected records from `.agent/CARD-TEXT/*.md` (427 parsed)
+- `verified-character-stats-tiwa.json` (92 approved entries; 6 text corrections)
+- Overlay only game-critical fields present in the source records.
+
+Counts:
+- Changed records (scan tier): **415**
+- Trait-only records: **16**
+- Substantive records: **399**
+- User-approved Tiwa update events: **34**
+
+Field-level changes (top pass):
+- `text`: 399
+- `traits`: 286
+- `cost`: 54
+- `diplomacy`: 47
+- `intrigue`: 31
+- `leadership`: 21
+- `psi`: 12
+- `isAmbassador`: 10
+
+Changed records (id : fields):
+- `aftermath_approval_of_the_grey`: traits
+- `aftermath_assigning_blame`: traits
+- `aftermath_battle_tested`: text, traits
+- `aftermath_blood_oath`: text, traits
+- `aftermath_casualty_reports`: text, traits
+- `aftermath_combat_experience`: text, traits
+- `aftermath_crisis_of_self`: text, traits
+- `aftermath_despair`: text, traits
+- `aftermath_develop_relationship`: text, traits
+- `aftermath_diplomatic_advantage`: text, traits
+- `aftermath_disenchantment`: text
+- `aftermath_disgrace`: text
+- `aftermath_enrage`: text
+- `aftermath_focus_your_efforts`: text
+- `aftermath_glory`: text
+- `aftermath_grievance`: text
+- `aftermath_guilt`: text
+- `aftermath_harvest_souls`: text
+- `aftermath_hunted`: traits
+- `aftermath_in_the_line_of_duty`: text, traits
+- `aftermath_inevitable_destiny`: text, traits
+- `aftermath_intolerable_interference`: text, traits
+- `aftermath_it_will_be_his_undoing`: text, traits
+- `aftermath_lamentations`: traits
+- `aftermath_learning_experience`: text, traits
+- `aftermath_left_vulnerable`: text, traits
+- `aftermath_loss_of_face`: text, traits
+- `aftermath_martyr`: text, traits
+- `aftermath_negotiated_surrender`: text, traits
+- `aftermath_news_of_defeat`: text, traits
+- `aftermath_nightmares`: text, traits
+- `aftermath_no_escape`: text, traits
+- `aftermath_older_but_wiser`: text, traits
+- `aftermath_paying_for_sins`: text, traits
+- `aftermath_personal_enemies`: text, traits
+- `aftermath_personal_involvement`: traits
+- `aftermath_personal_sacrifice`: text, traits
+- `aftermath_protests`: text, traits
+- `aftermath_public_apology`: text, traits
+- `aftermath_racial_hatred`: text, traits
+- `aftermath_refugees`: text, traits
+- `aftermath_renowned_victory`: traits
+- `aftermath_repairing_the_past`: traits
+- `aftermath_rescue`: text, traits
+- `aftermath_retribution`: traits
+- `aftermath_reverse_advances`: text, traits
+- `aftermath_rise_to_power`: traits
+- `aftermath_rivalry`: traits
+- `aftermath_secondary_experience`: traits
+- `aftermath_skeletons_in_the_closet`: text, traits
+- `aftermath_successful_manipulation`: text, traits
+- `aftermath_under_pressure`: text, traits
+- `aftermath_united_front`: text, traits
+- `aftermath_vendetta`: text, traits
+- `aftermath_war_hero`: text, traits
+- `aftermath_wear_and_tear`: text, traits
+- `aftermath_wounded`: text, traits
+- `agenda_a_rising_power`: text, traits
+- `agenda_alliance_of_races`: text, traits
+- `agenda_as_it_was_meant_to_be`: text, traits
+- `agenda_defense_in_depth`: text, traits
+- `agenda_finish_the_war`: text, traits
+- `agenda_forced_evolution`: text, traits
+- `agenda_growth_in_chaos`: text, traits
+- `agenda_higher_calling`: text, traits
+- `agenda_imperialism`: text, traits
+- `agenda_infiltrate_and_exploit`: text, traits
+- `agenda_knowledge_is_power`: text
+- `agenda_leading_the_races`: text
+- `agenda_maintain_the_peace`: text
+- `agenda_meddling_with_others`: text
+- `agenda_never_again`: text
+- `agenda_order_above_all`: text
+- `agenda_peace_in_our_time`: text
+- `agenda_power_politics`: text
+- `agenda_revenge`: text
+- `agenda_rise_of_the_republic`: text
+- `agenda_seizing_advantage`: cost, text, traits
+- `agenda_servants_of_order`: text, traits
+- `agenda_strength_in_adversity`: text, traits
+- `agenda_support_of_the_mighty`: text, traits
+- `agenda_the_hope_of_peace`: text, traits
+- `agenda_total_war`: text, traits
+- `char_adira_tyree`: text, traits
+- `char_bester`: text
+- `char_carn_mollari`: text
+- `char_catherine_sakai`: text
+- `char_centauri_agent`: text
+- `char_centauri_aide`: text
+- `char_centauri_captain`: text
+- `char_centauri_telepath`: text
+- `char_cynthia_torqueman`: text
+- `char_dan_randall`: intrigue, text, traits
+- `char_delenn`: text, traits
+- `char_delenn_transformed`: intrigue, psi, text, traits
+- `char_dhaliri`: psi, text, traits
+- `char_disaffected_centauri`: intrigue, text, traits
+- `char_disaffected_human`: intrigue, text, traits
+- `char_disaffected_minbari`: intrigue, text, traits
+- `char_disaffected_narn`: intrigue, text, traits
+- `char_draal`: intrigue, psi, text, traits
+- `char_drigo`: text
+- `char_dunar`: diplomacy, leadership, text, traits
+- `char_durlan`: diplomacy, intrigue, leadership, text, traits
+- `char_durog`: diplomacy, leadership, text, traits
+- `char_elric`: diplomacy, leadership, text, traits
+- `char_emperor_turhan`: diplomacy, leadership, text, traits
+- `char_frederick_lantz`: diplomacy, leadership, text, traits
+- `char_gdrog`: diplomacy, leadership, text, traits
+- `char_general_franklin`: diplomacy, leadership, text, traits
+- `char_general_hague`: diplomacy, leadership, text, traits
+- `char_gkar`: diplomacy, intrigue, text, traits
+- `char_gsten`: intrigue, leadership, text, traits
+- `char_human_agent`: diplomacy, text, traits
+- `char_human_aide`: diplomacy, intrigue, text, traits
+- `char_human_captain`: diplomacy, intrigue, leadership, text, traits
+- `char_jadoc`: intrigue, leadership, text
+- `char_jason_ironheart`: diplomacy, intrigue, psi, text, traits
+- `char_kodath`: diplomacy
+- `char_lady_ladira`: text
+- `char_lady_morella`: text
+- `char_lord_valo`: text
+- `char_lovell`: diplomacy, psi, text, traits
+- `char_luis_santiago`: intrigue, text, traits
+- `char_lyndisty`: diplomacy, text
+- `char_lyta_alexander`: diplomacy, text
+- `char_marcus_cole`: diplomacy, text, traits
+- `char_mary_ann_cramer`: diplomacy, text, traits
+- `char_miagi_hidoshi`: intrigue, text, traits
+- `char_michael_garibaldi`: diplomacy, text
+- `char_minbari_agent`: diplomacy, psi, text, traits
+- `char_morden`: text, traits
+- `char_mr_adams`: diplomacy, text, traits
+- `char_nafar`: text, traits
+- `char_nakal`: intrigue, text, traits
+- `char_narn_agent`: diplomacy, intrigue, traits
+- `char_narn_aide`: intrigue, traits
+- `char_narn_captain`: diplomacy, intrigue, leadership, text, traits
+- `char_natoth`: text, traits
+- `char_neroon`: cost, text, traits
+- `char_ngrath`: diplomacy, intrigue, text, traits
+- `char_rathenn`: psi, text, traits
+- `char_rogue_soul_hunter`: diplomacy, psi, text, traits
+- `char_sandra_hiroshi`: diplomacy, intrigue, text, traits
+- `char_sarah`: diplomacy, psi, text, traits
+- `char_senator_voudreau`: text, traits
+- `char_shakat`: text, traits
+- `char_shal_mayan`: intrigue, psi, text, traits
+- `char_soul_hunter`: intrigue, psi, text, traits
+- `char_stephen_franklin`: diplomacy, text, traits
+- `char_susan_ivanova`: intrigue, text, traits
+- `char_talia_winters`: intrigue, text, traits
+- `char_talon`: diplomacy, text, traits
+- `char_tupari`: text, traits
+- `char_urza_jaddo`: diplomacy, text, traits
+- `char_vir_cotto`: text, traits
+- `char_warleader_shakiri`: diplomacy, text, traits
+- `char_warren_keffer`: diplomacy, intrigue, traits
+- `char_zack_allen`: text, traits
+- `conf_a_brighter_future`: text
+- `conf_affirmation_of_peace`: text
+- `conf_affirmation_of_power`: text
+- `conf_alliance`: text
+- `conf_attacking_pawns`: text
+- `conf_bio_weapon_discovery`: text
+- `conf_black_market`: text
+- `conf_blockade`: text
+- `conf_border_raid`: text
+- `conf_campaign_for_support`: text
+- `conf_compatible_goals`: text, traits
+- `conf_complete_support`: text, traits
+- `conf_condemn_deportations`: text, traits
+- `conf_consolidated_position`: text, traits
+- `conf_court_the_rebellious`: text, traits
+- `conf_crusade`: text, traits
+- `conf_demonstrative_victory`: text, traits
+- `conf_dishonor`: text, traits
+- `conf_establish_base`: text, traits
+- `conf_euphrates_treaty`: text, traits
+- `conf_extreme_sanction`: text, traits
+- `conf_forced_impairment`: text, traits
+- `conf_free_the_souls`: text, traits
+- `conf_gunboat_diplomacy`: text, traits
+- `conf_hate_crime`: text, traits
+- `conf_humanitarian_aid`: text, traits
+- `conf_hunter_prey`: text, traits
+- `conf_immortality_serum`: text, traits
+- `conf_kidnapping`: text, traits
+- `conf_limited_strike`: text, traits
+- `conf_loss_of_support`: text
+- `conf_muddy_the_waters`: text
+- `conf_nakalen_feeder`: text
+- `conf_neutrality_treaty`: text
+- `conf_non_aggression_pact`: text
+- `conf_non_aligned_support`: text
+- `conf_parliament_of_dreams`: text
+- `conf_peacekeeping`: text
+- `conf_precision_strike`: text
+- `conf_psi_attack`: text
+- `conf_psi_interrogation`: text, traits
+- `conf_purge_the_disloyal`: text, traits
+- `conf_raid_shipping`: text, traits
+- `conf_rally_the_people`: text, traits
+- `conf_saber_rattling`: text, traits
+- `conf_sabotage`: text, traits
+- `conf_shadow_assault`: text, traits
+- `conf_sleeper_personality`: text, traits
+- `conf_sponsor_rebels`: text, traits
+- `conf_stop_hostilities`: text, traits
+- `conf_supplement_security`: text, traits
+- `conf_technological_espionage`: text, traits
+- `conf_telepathic_scan`: text, traits
+- `conf_temptations`: text, traits
+- `conf_terrorist_bombings`: text, traits
+- `conf_test_their_mettle`: text, traits
+- `conf_the_great_machine`: text, traits
+- `conf_trade_pact`: text, traits
+- `conf_witness_protection`: text, traits
+- `enh_armed_resistance`: text
+- `enh_assault_troops`: text
+- `enh_babylon5_unrest`: text
+- `enh_backroom_dealing`: text
+- `enh_book_of_gquan`: traits
+- `enh_censure`: text
+- `enh_commerce_raiding`: text
+- `enh_concealed_weapon`: text, traits
+- `enh_covert_allies`: text
+- `enh_draft`: text, traits
+- `enh_energy_mines`: text, traits
+- `enh_exploitation`: text, traits
+- `enh_fixed_in_their_ways`: text, traits
+- `enh_fleet_support_base`: text, traits
+- `enh_forced_commitment`: text, traits
+- `enh_isolated`: text, traits
+- `enh_isolationism`: text, traits
+- `enh_judgment_by_success`: text, traits
+- `enh_latent_telepath`: text, traits
+- `enh_luxuries_of_homeworld`: text
+- `enh_mass_drivers`: text
+- `enh_mines`: text
+- `enh_overworked`: text
+- `enh_personal_protection`: text
+- `enh_planetary_defenses`: text
+- `enh_power_posturing`: text
+- `enh_prophecy`: text
+- `enh_psi_bodyguard`: text
+- `enh_pulling_strings`: text
+- `enh_salvage_yard`: text
+- `enh_secondary_control`: text
+- `enh_security_training`: text
+- `enh_shunned`: text
+- `enh_stealth_technology`: text
+- `enh_the_eye`: traits
+- `enh_triluminary`: text
+- `enh_upgraded_defenses`: traits
+- `enh_vital_interests`: text
+- `enh_vorlon_enhancement`: text
+- `enh_working_relationship`: text
+- `event_a_good_bluff`: cost, text, traits
+- `event_accident`: cost, text, traits
+- `event_affirm_alliance`: traits
+- `event_armistice`: text, traits
+- `event_avert_incident`: cost, text, traits
+- `event_balance`: text, traits
+- `event_carpe_diem`: cost, text, traits
+- `event_change_of_plans`: text, traits
+- `event_changing_opinion`: text, traits
+- `event_chaos_reigns`: cost, text, traits
+- `event_chrysalis`: text, traits
+- `event_competing_interests`: cost, text
+- `event_concentrated_effort`: cost, text
+- `event_conflicting_desires`: cost, text
+- `event_conflicting_loyalties`: cost, text
+- `event_confusion_in_chaos`: text
+- `event_contact_with_shadows`: cost, text
+- `event_contact_with_vorlons`: cost, text
+- `event_coordinated_fire`: text
+- `event_cut_supply_lines`: cost, text
+- `event_decisive_tactics`: cost, traits
+- `event_declaration_of_war`: text, traits
+- `event_defame_ambassador`: cost, text, traits
+- `event_destiny_fulfilled`: cost, text, traits
+- `event_diplomatic_blunder`: cost, text, traits
+- `event_diplomatic_immunity`: cost, text, traits
+- `event_early_warning`: text, traits
+- `event_emergency_military_aid`: text, traits
+- `event_exploration`: text, traits
+- `event_fleets_on_the_border`: cost, text, traits
+- `event_for_my_people`: text
+- `event_for_the_common_good`: text
+- `event_for_the_good_of_all`: text
+- `event_forces_collide`: text
+- `event_hidden_knowledge`: text
+- `event_hire_raiders`: text
+- `event_hour_of_the_wolf`: text
+- `event_internal_strife`: text
+- `event_intrigues_mature`: text
+- `event_knowledge_of_shadows`: text
+- `event_knowledge_of_the_soul`: text, traits
+- `event_lack_of_subtlety`: cost, text, traits
+- `event_level_the_playing_field`: cost, traits
+- `event_liquidating_assets`: text, traits
+- `event_lockdown`: text, traits
+- `event_long_term_investment`: cost, text, traits
+- `event_medical_assistance`: cost, text, traits
+- `event_meditation`: cost, text, traits
+- `event_merchandising_b5`: cost, text, traits
+- `event_moral_quandary`: cost, text, traits
+- `event_news_of_galactic_import`: cost, text, traits
+- `event_not_meant_to_be`: text, traits
+- `event_political_realignment`: cost, text, traits
+- `event_popular_support`: cost, text, traits
+- `event_prolonged_talks`: cost, text, traits
+- `event_rally_to_the_cause`: text, traits
+- `event_ramming`: text, traits
+- `event_recalled_to_service`: cost, text, traits
+- `event_sanctions`: cost, text, traits
+- `event_secret_strike`: cost, text, traits
+- `event_secret_vorlon_aid`: text, traits
+- `event_seduction`: text, traits
+- `event_self_doubt`: cost, text, traits
+- `event_shadow_strike`: text, traits
+- `event_short_term_goals`: cost, text, traits
+- `event_short_term_investment`: text, traits
+- `event_sneak_attack`: text, traits
+- `event_sortie`: text, traits
+- `event_special_ops`: cost, text, traits
+- `event_strafing_run`: cost, text, traits
+- `event_strategic_reassignment`: cost, text, traits
+- `event_subliminal_influence`: cost, text, traits
+- `event_support_babylon5`: text, traits
+- `event_the_opposition_rises`: cost, text, traits
+- `event_the_price_of_power`: cost, text, traits
+- `event_trade_windfall`: cost, text, traits
+- `event_underworld_connections`: cost, text, traits
+- `event_universe_today_feature`: cost, text, traits
+- `event_unrecognized_data`: cost, text, traits
+- `event_victory_in_my_grasp`: text, traits
+- `event_vorlon_rescue`: cost, text, traits
+- `event_war_by_popular_decree`: cost, text, traits
+- `event_what_do_you_want`: text, traits
+- `event_who_are_you`: text, traits
+- `event_you_are_not_ready`: cost, text, traits
+- `event_you_know_my_reputation`: text, traits
+- `fleet_colonial_centauri`: text, traits
+- `fleet_colonial_human`: text, traits
+- `fleet_colonial_minbari`: text
+- `fleet_colonial_narn`: text, traits
+- `fleet_deep_space_centauri`: text, traits
+- `fleet_deep_space_human`: text, traits
+- `fleet_deep_space_minbari`: text, traits
+- `fleet_deep_space_narn`: text, traits
+- `fleet_drazi_sunhawk`: text, traits
+- `fleet_expeditionary_centauri`: text
+- `fleet_expeditionary_human`: text, traits
+- `fleet_expeditionary_minbari`: text, traits
+- `fleet_expeditionary_narn`: text, traits
+- `fleet_first_battle_centauri`: text
+- `fleet_first_battle_human`: cost, text
+- `fleet_first_battle_narn`: text
+- `fleet_fleet_of_the_line`: text
+- `fleet_garrison_centauri`: text
+- `fleet_grey_council_fleet`: text
+- `fleet_heavy_fleet`: text, traits
+- `fleet_ipsha_battleglobe`: text
+- `fleet_markab_fleet`: text
+- `fleet_picket_centauri`: text, traits
+- `fleet_picket_human`: text, traits
+- `fleet_picket_minbari`: text, traits
+- `fleet_picket_narn`: isAmbassador, text, traits
+- `fleet_reserve_human`: isAmbassador, text, traits
+- `fleet_second_battle_centauri`: isAmbassador, text, traits
+- `fleet_second_battle_human`: isAmbassador, text, traits
+- `fleet_second_battle_minbari`: isAmbassador, text, traits
+- `fleet_second_battle_narn`: isAmbassador, text, traits
+- `fleet_strike_fleet`: isAmbassador, text, traits
+- `fleet_third_battle_centauri`: isAmbassador, text, traits
+- `fleet_third_battle_minbari`: isAmbassador, text, traits
+- `fleet_utility_centauri`: isAmbassador, text, traits
+- `fleet_utility_human`: text, traits
+- `fleet_utility_narn`: text, traits
+- `fleet_vree_saucers`: text
+- `fleet_warleaders_fleet`: text
+- `group_commercial_telepaths`: text, traits
+- `group_counterintelligence`: text, traits
+- `group_damage_control_team`: text, traits
+- `group_diplomatic_corps`: text
+- `group_extended_contacts`: text
+- `group_government_opposition`: text
+- `group_imperial_telepaths`: cost, text
+- `group_influential_lords`: cost, text
+- `group_interstellar_corporation`: cost, text
+- `group_isn`: text
+- `group_military_cadre`: text
+- `group_military_telepaths`: text
+- `group_motivated_leaders`: text
+- `group_narn_rabble`: text
+- `group_observers`: text
+- `group_rabble_rousers`: cost, text
+- `group_ranger_strike_team`: text
+- `group_rangers_surveillance`: text
+- `group_religious_caste`: text
+- `group_secret_police`: text, traits
+- `group_spin_doctors`: text, traits
+- `group_thenta_makur`: text
+- `group_war_college`: text
+- `group_warrior_caste`: text
+- `group_wind_swords`: text
+- `loc_centauri_prime`: text, traits
+- `loc_earth`: text, traits
+- `loc_immolan_v`: text, traits
+- `loc_mars_colony`: text, traits
+- `loc_minbar`: text, traits
+- `loc_minbari_protectorate`: text, traits
+- `loc_narn_homeworld`: text, traits
+- `loc_proxima_iii`: text, traits
+- `loc_quadrant_14`: text, traits
+- `loc_quadrant_37`: text, traits
+
+Unparsed scan reports: 21
+B5-0173-CONTINUOUS-WORK, README, char_ashan, char_jeffrey_sinclair, char_jhadur, char_john_sheridan, char_kalain, char_khamak, char_kodath, char_kosh_naranek, char_lady_ladira, char_lady_morella, char_lennier, char_londo_mollari, char_lord_kiro, char_lord_refa, char_minbari_aide, char_minbari_captain, char_minbari_telepath, char_minister_malachi, fleet_first_battle_minbari
+Pool records without scan counterpart: none expected.

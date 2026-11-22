@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "secrets": "node infisical-config.mjs"
+  },
+  "dependencies": {
+    "@infisical/sdk": "5.0.2",
+    "@llamaindex/llama-cloud": "^2.19.0",
+    "llamaindex": "^0.12.1"
+  }
+}

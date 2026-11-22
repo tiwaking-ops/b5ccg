@@ -214,6 +214,7 @@ if ($rowLines.Count -gt 1) {
     Write-Output ("[B5-1722] REFUSED: {0} matches {1} ledger rows - a duplicate id silently drops a task (last row wins). Run the duplicate-ID census and let exactly one writer renumber to a NON-ADJACENT id; no claim was created." -f $TaskId, $rowLines.Count)
     exit 1
 }
+$rowScopes = @()
 if ($rowLines.Count -eq 1) {
     $cells = ($rowLines[0] -split '\|') | ForEach-Object { $_.Trim() }
     $st = $null
@@ -221,6 +222,16 @@ if ($rowLines.Count -eq 1) {
     if ($st -ne 'OPEN') {
         Write-Output ("[B5-1722] REFUSED: ledger row {0} reads {1}, not OPEN - a claim on a non-OPEN row is an ORPHAN no runner will ever offer (B5-0622). Re-read the row and claim only OPEN work; no claim was created." -f $TaskId, $(if ($st) { $st } else { 'UNRECOGNISED-STATUS' }))
         exit 1
+    }
+    # B5-0292: the row's OWN Scope cell (pipe index 4: '', id, status, task,
+    # scope, claim, report). The Scope cell is free text in places
+    # ("tooling (a: engine, freeze)"), so the known scope vocabulary is matched
+    # rather than the cell split naively - a naive split would read "engine" out
+    # of a parenthetical and invent a scope the row never claimed. Same
+    # vocabulary as the freeze guard below and flip-ledger.ps1's overlap guard.
+    if ($cells.Count -ge 5) {
+        $rowScopes = @([regex]::Matches([string]$cells[4], '(engine|tooling|resources|docs|ai|ui|model|card-text/b[0-9]+)') |
+                       ForEach-Object { $_.Value } | Select-Object -Unique)
     }
 } else {
     Write-Output ("[B5-1722] REFUSED: no ledger row for {0} - a claim without a row is a claim the queue cannot see (seed the OPEN row first, then claim it; the B5-1645/B5-1677 orphan-claim class). No claim was created." -f $TaskId)
@@ -364,6 +375,39 @@ $scopes = @($Scope | Where-Object { -not [string]::IsNullOrWhiteSpace($_) })
 if ($scopes.Count -eq 0 -or $scopes -contains 'unspecified') {
     Write-Error ("[B5-0246] REFUSED: -Scope is required and must name the scope(s) this claim holds (got '{0}'). Do not rely on a default; a claim whose scope is 'unspecified' cannot be offered or reap-checked and would contradict its ledger row. No claim was created." -f (($Scope -join ', ')))
     exit 1
+}
+
+# B5-0292: scope-vs-row-cell guard. The overlap guard above tests the caller's
+# -Scope against OTHER live claims' scopes but never against the TARGET ROW's
+# own Scope cell, so a caller could name only the free subset and obtain a claim
+# on a row whose full scope is partly held - or claim a scope the row does not
+# own at all. Measured 2026-11-21 by opencode-hy4-preview-free-07: -TaskId
+# B5-0280 -Scope resources returned CREATED although the B5-0280 Scope cell is
+# resources,docs and docs was held by the live B5-0277 claim; same for B5-0284,
+# B5-0287 and B5-0288 with -Scope tooling. That is the class B5-0044 removed
+# from five other tools. A claim must name EXACTLY the scopes the row cell
+# names: omitting one lets a worker bypass a held scope, naming one the row does
+# not own lets a worker hold a scope no row grants. Runs AFTER the B5-0246
+# validation above so $scopes is the same filtered array the claim would record.
+if ($rowScopes.Count -gt 0) {
+    $missingScopes = @($rowScopes | Where-Object { $scopes -notcontains $_ })
+    $extraScopes   = @($scopes   | Where-Object { $rowScopes -notcontains $_ })
+    if ($missingScopes.Count -gt 0 -or $extraScopes.Count -gt 0) {
+        $cellText = ''
+        if ($rowLines.Count -eq 1) {
+            $cellText = (@($rowLines[0] -split '\|') | ForEach-Object { $_.Trim() })[4]
+        }
+        $msg = "[B5-0292] REFUSED: -Scope {0} does not match the Scope cell of ledger row {1}." -f (($scopes -join ', '), $TaskId)
+        $msg += [Environment]::Newline + ("    row Scope cell: '{0}'  (parsed: {1})" -f $cellText, ($rowScopes -join ', '))
+        if ($missingScopes.Count -gt 0) {
+            $msg += [Environment]::Newline + ("    MISSING from -Scope: {0} - the row names these scopes and a claim must name every scope the row does; naming only the free subset is the bypass this guard closes." -f ($missingScopes -join ', '))
+        }
+        if ($extraScopes.Count -gt 0) {
+            $msg += [Environment]::Newline + ("    NOT IN the row Scope cell: {0} - a claim may not hold a scope its row does not own." -f ($extraScopes -join ', '))
+        }
+        Write-Output $msg
+        exit 1
+    }
 }
 if ([string]::IsNullOrWhiteSpace($Javac)) {
     Write-Error "[B5-0246] REFUSED: -Javac is required. Pass the javac version you actually recorded (e.g. '25.0.4.1'), never a value copied from a document and never the parent repo's '1.8.0_292'. No claim was created."

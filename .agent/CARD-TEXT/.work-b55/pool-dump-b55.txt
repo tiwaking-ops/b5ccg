@@ -1,0 +1,254 @@
+﻿===== char_morden =====
+CARD ID      : char_morden
+TITLE(S)     : Morden
+MAPPED TO    : de_char_morden (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Morden.jpg.gif  (31,658 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_morden  [premiere]  type=CHARACTER  cost=8 ---
+  text: Agent of the Shadows. May be recruited by any faction. While in Inner Circle, once per round you may add 2 to any one conflict total (yours or an opponent's).
+  structured: diplomacy=2; intrigue=3; psi=0; leadership=2; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_mr_adams =====
+CARD ID      : char_mr_adams
+TITLE(S)     : Mr. Adams
+MAPPED TO    : de_char_mr_adams (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Mr. Adams.jpg.gif  (31,460 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_mr_adams  [premiere]  type=CHARACTER  cost=6 ---
+  text: Neutral character. While in Inner Circle, opponents' Event cards targeting you cost 1 extra Influence.
+  structured: diplomacy=2; intrigue=1; psi=0; leadership=1; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_nafar =====
+CARD ID      : char_nafar
+TITLE(S)     : Na'Far
+MAPPED TO    : de_char_nafar (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Na Far.jpg.gif  (29,502 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_nafar  [premiere]  type=CHARACTER  cost=8 ---
+  text: While Na'Far is in your Inner Circle, you gain 1 extra Influence whenever you win an Intrigue conflict.
+  structured: diplomacy=5; intrigue=2; psi=0; leadership=2; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_nakal =====
+CARD ID      : char_nakal
+TITLE(S)     : Na'Kal
+MAPPED TO    : char_nakal (PREMIERE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Na Kal.jpg.gif  (23,272 bytes)
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\sorted\char_nakal.gif  (23,272 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_nakal  [premiere]  type=CHARACTER  cost=8 ---
+  text: While Na'Kal is in your Inner Circle, all your Military conflicts gain +1.
+  structured: diplomacy=2; intrigue=2; psi=0; leadership=4; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_narn_agent =====
+CARD ID      : char_narn_agent
+TITLE(S)     : Narn Agent
+MAPPED TO    : de_char_narn_agent (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Narn Agent.jpg.gif  (26,034 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_narn_agent  [premiere]  type=CHARACTER  cost=3 ---
+  text: Generic Narn agent.
+  structured: diplomacy=1; intrigue=2; psi=0; leadership=1; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_narn_aide =====
+CARD ID      : char_narn_aide
+TITLE(S)     : Narn Aide
+MAPPED TO    : de_char_narn_aide (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Narn Aide.jpg.gif  (26,556 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_narn_aide  [premiere]  type=CHARACTER  cost=3 ---
+  text: Generic Narn aide.
+  structured: diplomacy=2; intrigue=2; psi=0; leadership=1; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_narn_captain =====
+CARD ID      : char_narn_captain
+TITLE(S)     : Narn Captain
+MAPPED TO    : de_char_narn_captain (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Narn Captain.jpg.gif  (26,859 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_narn_captain  [premiere]  type=CHARACTER  cost=4 ---
+  text: Generic Narn captain. +1 Military to one Narn fleet while in Inner Circle.
+  structured: diplomacy=1; intrigue=1; psi=0; leadership=3; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_natoth =====
+CARD ID      : char_natoth
+TITLE(S)     : Na'Toth
+MAPPED TO    : de_char_natoth (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Na Toth.jpg.gif  (21,095 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_natoth  [premiere]  type=CHARACTER  cost=5 ---
+  text: While Na'Toth is in your Inner Circle, your Intrigue conflict totals gain +2.
+  structured: diplomacy=3; intrigue=1; psi=0; leadership=2; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_neroon =====
+CARD ID      : char_neroon
+TITLE(S)     : Neroon
+MAPPED TO    : de_char_neroon (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Neroon.jpg.gif  (29,825 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_neroon  [premiere]  type=CHARACTER  cost=4 ---
+  text: While Neroon is in your Inner Circle, all your Military conflict totals gain +2.
+  structured: diplomacy=2; intrigue=1; psi=0; leadership=5; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_ngrath =====
+CARD ID      : char_ngrath
+TITLE(S)     : N'Grath
+MAPPED TO    : char_ngrath (PREMIERE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\N'Grath.jpg.gif  (22,906 bytes)
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\sorted\char_ngrath.gif  (22,906 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_ngrath  [premiere]  type=CHARACTER  cost=1 ---
+  text: Black market dealer. May be recruited by any faction. While in Inner Circle, once per round draw an extra card.
+  structured: diplomacy=2; intrigue=5; psi=0; leadership=1; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_rathenn =====
+CARD ID      : char_rathenn
+TITLE(S)     : Rathenn
+MAPPED TO    : de_char_rathenn (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Rathenn.jpg.gif  (25,634 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_rathenn  [premiere]  type=CHARACTER  cost=9 ---
+  text: While Rathenn is in your Inner Circle, each round you may discard the top card of any opponent's draw pile.
+  structured: diplomacy=7; intrigue=2; psi=2; leadership=3; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_rogue_soul_hunter =====
+CARD ID      : char_rogue_soul_hunter
+TITLE(S)     : Rogue Soul Hunter
+MAPPED TO    : de_char_rogue_soul_hunter (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Rogue Soul Hunter.jpg.gif  (30,215 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_rogue_soul_hunter  [premiere]  type=CHARACTER  cost=9 ---
+  text: May be recruited by any faction. When the Rogue Soul Hunter participates in an Intrigue conflict and you win, take 1 card at random from the losing player's hand.
+  structured: diplomacy=2; intrigue=3; psi=3; leadership=1; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_sandra_hiroshi =====
+CARD ID      : char_sandra_hiroshi
+TITLE(S)     : Sandra Hiroshi
+MAPPED TO    : de_char_sandra_hiroshi (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Sandra Hiroshi.jpg.gif  (25,701 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_sandra_hiroshi  [premiere]  type=CHARACTER  cost=5 ---
+  text: Human character. Supporting role only.
+  structured: diplomacy=2; intrigue=2; psi=0; leadership=3; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_sarah =====
+CARD ID      : char_sarah
+TITLE(S)     : Sarah
+MAPPED TO    : de_char_sarah (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Sarah.jpg.gif  (24,457 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_sarah  [premiere]  type=CHARACTER  cost=7 ---
+  text: Human character. Psi Corps operative. +1 Psi to any character while in Inner Circle.
+  structured: diplomacy=1; intrigue=5; psi=2; leadership=1; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_senator_voudreau =====
+CARD ID      : char_senator_voudreau
+TITLE(S)     : Senator Voudreau
+MAPPED TO    : de_char_senator_voudreau (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Senator Voudreau.jpg.gif  (28,021 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_senator_voudreau  [premiere]  type=CHARACTER  cost=8 ---
+  text: While Senator Voudreau is in your Inner Circle, Diplomacy conflicts you initiate cannot be cancelled by Event cards.
+  structured: diplomacy=7; intrigue=2; psi=0; leadership=2; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_shakat =====
+CARD ID      : char_shakat
+TITLE(S)     : Shakat
+MAPPED TO    : de_char_shakat (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Shakat.jpg.gif  (24,082 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_shakat  [premiere]  type=CHARACTER  cost=10 ---
+  text: Warrior caste. While in Inner Circle, your fleets that participate in Military conflicts gain +2 Military.
+  structured: diplomacy=6; intrigue=3; psi=0; leadership=4; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_warren_keffer =====
+CARD ID      : char_warren_keffer
+TITLE(S)     : Warren Keffer
+MAPPED TO    : de_char_warren_keffer (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Warren Keffer.jpg.gif  (27,561 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_warren_keffer  [premiere]  type=CHARACTER  cost=5 ---
+  text: Human character. Supporting role only.
+  structured: diplomacy=1; intrigue=2; psi=0; leadership=2; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+
+===== char_zack_allen =====
+CARD ID      : char_zack_allen
+TITLE(S)     : Zack Allan
+MAPPED TO    : de_char_zack_allen (DELUXE)
+SCAN FILE(S) :
+  C:\temp\projects\Babylon5CCGGameDesign\investigations\card-images\Zack Allan.jpg.gif  (26,511 bytes)
+
+POOL RECORD(S) to compare against:
+--- char_zack_allen  [premiere]  type=CHARACTER  cost=6 ---
+  text: While Zack Allen is in your Inner Circle, once per round you may discard a card to look at one opponent's hand.
+  structured: diplomacy=1; intrigue=1; psi=0; leadership=2; isAmbassador=False; source_of_truth=authoritative-character-data.json
+
+FIELDS TO COMPARE: title, type, cost, stats, traits, text, and every structured field.
+

@@ -1217,7 +1217,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "Supporting role only"
+            "restriction": "Religious Caste."
           }
         }
       ],
@@ -1230,7 +1230,7 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "aeddddbebd3d63dcb407e55f1c7d14107e72d9a0d6ad2285874cbe3907bd3e72",
+        "textSha256": "0cd07cab16417ba2dd83e5a9310b40973455b7a1dd6b850268122a01ba333551",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -1295,7 +1295,7 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "9e2b68a6f316ca3f84ebc1dc4e207bc163d645688ccde41bdbdc56484c766fb1",
+        "textSha256": "a2de40078a761736f950bca0150f2af2c1d389bd3fbc110cb6c8086ba5b53809",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -1346,7 +1346,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "Generic Centauri agent"
+            "restriction": "Multiple."
           }
         }
       ],
@@ -1378,7 +1378,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "Generic Centauri aide"
+            "restriction": "Multiple."
           }
         }
       ],
@@ -1443,7 +1443,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "may participate in Psi conflicts"
+            "restriction": "Rotate Centauri Telepath to look at 3 random cards from one player's hand. You may place one of these cards on top of his deck."
           }
         }
       ],
@@ -1539,7 +1539,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "Minbari Starting Ambassador"
+            "restriction": "Minbari Starting Ambassador. Grey Council Member. Religious Caste."
           }
         }
       ],
@@ -1752,23 +1752,27 @@
     {
       "cardId": "char_draal",
       "title": "Draal",
-      "kind": "TRIGGERED",
+      "kind": "ONGOING",
       "window": "ANY",
       "requirements": [],
       "target": {
-        "scope": "GLOBAL",
-        "controllerRelation": "ANY"
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ]
       },
       "conditions": [],
       "operations": [
         {
-          "primitive": "DRAW",
+          "primitive": "DAMAGE_ORDER",
           "params": {
-            "count": 1
+            "when": "ATTACKING_OR_ATTACKED",
+            "order": "BEFORE_OPPONENT"
           }
         }
       ],
-      "duration": "INSTANT",
+      "duration": "WHILE_SOURCE_IN_PLAY",
       "stacking": "ADDITIVE",
       "protection": "NONE",
       "precedenceLayer": "CARD_TEXT",
@@ -1777,7 +1781,7 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "49bc834d3b0457728aab02aef2184870cd51ea9a8951da5541ac6c7a5b50b60f",
+        "textSha256": "62537eb6bad863d4827cbee679d5c2af4c338681f53b5f4971ee2061f2655e2a",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -1796,7 +1800,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "Centauri character"
+            "restriction": "You may play character enhancements on Drigo at -2 influence cost."
           }
         }
       ],
@@ -1809,7 +1813,7 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "ef93243232a50d1d69dffc5fbdd911ee56f6f15fbd9bb407d2de3955be7915cd",
+        "textSha256": "5b5bf1d4bb9cd7466085700a0ad6151b3d2d4f875590771f80b8967772e0058f",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -2022,7 +2026,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "Supporting role only"
+            "restriction": "Any ready fleet led by G'Drog can take damage in place of any other Narn fleet being attacked. G'Drog's fleet is then rotated."
           }
         }
       ],
@@ -2172,6 +2176,45 @@
       }
     },
     {
+      "cardId": "char_hedronn",
+      "title": "Hedronn",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [
+          "MINBARI"
+        ]
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "ROTATE_TARGET",
+          "params": {
+            "count": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "ADDITIVE",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:III/ready-and-rotated-cards",
+          "RB:IV/character-cards"
+        ],
+        "textSha256": "cd5569f0da43a21aba5d68e774f48d207b32cac2b51d999fa258226b5266be08",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
       "cardId": "char_human_agent",
       "title": "Human Agent",
       "kind": "RESTRICTION",
@@ -2264,7 +2307,7 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "textSha256": "1169e5a17e467355d7b278b09bc9dd71c5864540f4bf80c36fa948cd8b398ceb",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
@@ -2329,7 +2372,7 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "160befa6d17d6f736cafd88a9ba8992f950a7979844f7e8d45a3f4ef3e3019a0",
+        "textSha256": "c0b34139d30ac4526bf46ac7c1723744e30e8c34ace311db4fc0eba0a252ab30",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -2432,39 +2475,6 @@
       }
     },
     {
-      "cardId": "char_kalain",
-      "title": "Kalain",
-      "kind": "TRIGGERED",
-      "window": "ANY",
-      "requirements": [],
-      "target": {
-        "scope": "GLOBAL",
-        "controllerRelation": "ANY"
-      },
-      "conditions": [],
-      "operations": [
-        {
-          "primitive": "STAT_MODIFY",
-          "params": {
-            "amount": 1,
-            "stat": "MILITARY"
-          }
-        }
-      ],
-      "duration": "INSTANT",
-      "stacking": "ADDITIVE",
-      "protection": "NONE",
-      "precedenceLayer": "CARD_TEXT",
-      "sourceBinding": "NONE",
-      "provenance": {
-        "ruleIds": [
-          "RB:IV/character-cards"
-        ],
-        "textSha256": "4402abf7109523f6b3218211b0c18bf76b6cef2bc5bb04d25d772f7eb2b84cff",
-        "printingScope": "SINGLE_PRINTING"
-      }
-    },
-    {
       "cardId": "char_khamak",
       "title": "Kha'Mak",
       "kind": "TRIGGERED",
@@ -2492,7 +2502,7 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "8542baab756a3c466a020399f9b3bb6c9dead81a0322095839c7e5b56af46b21",
+        "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
@@ -2511,7 +2521,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "Narn character. Supporting role only."
+            "restriction": "Narn Ambassador's Assistant."
           }
         }
       ],
@@ -2524,7 +2534,7 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "e9270e00eba2363a982fbd16dd4e40415a0dfd1d3bb245e273418f7044dfffc8",
+        "textSha256": "9f91377e4e86b98d53da174a9c2607442722091aa1f1a7727de6e22489302feb",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -2576,7 +2586,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "Lady Ladira is a seer and prophetess."
+            "restriction": "Lady Ladira is a seer and prophetess. When she arrives on Babylon 5, she is struck by a compelling vision Ã¢â‚¬â€ the station's future destruction. She warns that this future may be avoided, but cannot say how."
           }
         }
       ],
@@ -2590,102 +2600,6 @@
           "RB:IV/character-cards"
         ],
         "textSha256": "18ba33684d5ff06ee359abfcf7d9e651f94dad596a4e71ae262ed44517cc39e3",
-        "printingScope": "DELUXE_GOVERNS"
-      }
-    },
-    {
-      "cardId": "char_lady_morella",
-      "title": "Lady Morella",
-      "kind": "RESTRICTION",
-      "window": "ANY",
-      "requirements": [],
-      "target": {
-        "scope": "GLOBAL",
-        "controllerRelation": "ANY"
-      },
-      "conditions": [],
-      "operations": [
-        {
-          "primitive": "RESTRICT",
-          "params": {
-            "restriction": "Once per game you may return one discarded character card to your hand."
-          }
-        }
-      ],
-      "duration": "INSTANT",
-      "stacking": "ADDITIVE",
-      "protection": "NONE",
-      "precedenceLayer": "CARD_TEXT",
-      "sourceBinding": "NONE",
-      "provenance": {
-        "ruleIds": [
-          "RB:IV/character-cards"
-        ],
-        "textSha256": "55a1fbace19dbd746cdd6b775ecfbe52ce613eccf02c1052b3b42ab1ecdec1a5",
-        "printingScope": "SINGLE_PRINTING"
-      }
-    },
-    {
-      "cardId": "char_lennier",
-      "title": "Lennier",
-      "kind": "TRIGGERED",
-      "window": "ANY",
-      "requirements": [],
-      "target": {
-        "scope": "GLOBAL",
-        "controllerRelation": "ANY"
-      },
-      "conditions": [],
-      "operations": [
-        {
-          "primitive": "DRAW",
-          "params": {
-            "count": 1
-          }
-        }
-      ],
-      "duration": "INSTANT",
-      "stacking": "ADDITIVE",
-      "protection": "NONE",
-      "precedenceLayer": "CARD_TEXT",
-      "sourceBinding": "NONE",
-      "provenance": {
-        "ruleIds": [
-          "RB:IV/character-cards"
-        ],
-        "textSha256": "82d20fc95dc37af2a843069796eda1a18831a6a87392ce037858f866e311f2e0",
-        "printingScope": "SINGLE_PRINTING"
-      }
-    },
-    {
-      "cardId": "char_lord_kiro",
-      "title": "Lord Kiro",
-      "kind": "TRIGGERED",
-      "window": "ANY",
-      "requirements": [],
-      "target": {
-        "scope": "GLOBAL",
-        "controllerRelation": "ANY"
-      },
-      "conditions": [],
-      "operations": [
-        {
-          "primitive": "DISCARD",
-          "params": {
-            "count": 1
-          }
-        }
-      ],
-      "duration": "INSTANT",
-      "stacking": "ADDITIVE",
-      "protection": "NONE",
-      "precedenceLayer": "CARD_TEXT",
-      "sourceBinding": "NONE",
-      "provenance": {
-        "ruleIds": [
-          "RB:IV/character-cards"
-        ],
-        "textSha256": "cc313076a7fa52f9c206496b1a247edf7956c6e2d552722ac24bcd4f402889fc",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
@@ -2878,7 +2792,7 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "a0a455b39d218e3c44650864d82cc3a93756da9e7699b24677f7adf006547c10",
+        "textSha256": "33c07d79a521dfb15974e1ebf3c1923fff72a21b145f27a6dcbe9744e5ed14b1",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -2962,7 +2876,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "Human character. Supporting role only."
+            "restriction": "Earth Alliance Senator. For every 2 influence you apply, Miagi Hidoshi gains +1 Diplomacy for the rest of the turn, up to a maximum ability of 10 Diplomacy."
           }
         }
       ],
@@ -2975,30 +2889,46 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "a0a41a65a245a2df84b1af3d1bb2f64e587b123d671dec9832e62f7e6a89fd13",
+        "textSha256": "e5f85f4f8e5bc1425b92156a1d2ad10740f982de9935f61101e3d620eb1869d7",
         "printingScope": "SINGLE_PRINTING"
       }
     },
     {
       "cardId": "char_michael_garibaldi",
       "title": "Michael Garibaldi",
-      "kind": "RESTRICTION",
+      "kind": "ONGOING",
       "window": "ANY",
       "requirements": [],
       "target": {
-        "scope": "GLOBAL",
-        "controllerRelation": "ANY"
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ]
       },
       "conditions": [],
       "operations": [
         {
-          "primitive": "RESTRICT",
+          "primitive": "DOUBLE_STAT_WHEN",
           "params": {
-            "restriction": "Once per round you may look at the top card of one opponent's draw pile."
+            "stat": "INTRIGUE",
+            "when": "OPPOSING_INTRIGUE_CONFLICT_OR_ATTACKED"
+          }
+        },
+        {
+          "primitive": "ABILITY_AS",
+          "params": {
+            "from": "INTRIGUE",
+            "formula": "FULL",
+            "as": "DIPLOMACY",
+            "use": "ANY",
+            "conflictType": "DIPLOMACY",
+            "targetFilter": "ALL",
+            "optional": "true"
           }
         }
       ],
-      "duration": "INSTANT",
+      "duration": "WHILE_SOURCE_IN_PLAY",
       "stacking": "ADDITIVE",
       "protection": "NONE",
       "precedenceLayer": "CARD_TEXT",
@@ -3007,7 +2937,7 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "5d2944450312a0c5b0a8cfff9fea21abed0ec7020dbc23d46aad0116f4e41c45",
+        "textSha256": "d905a556077d164b5c76788390784a1b1f041a1dd94c5b04e6b19f8d33dbe569",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -3103,31 +3033,35 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "296f3d2c9eb02592c5ff6ee1db7cc4e6ee1f3805afaa7c9f22a86946e9daa95b",
+        "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
     {
       "cardId": "char_minbari_telepath",
       "title": "Minbari Telepath",
-      "kind": "TRIGGERED",
+      "kind": "ONE_SHOT",
       "window": "ANY",
       "requirements": [],
       "target": {
-        "scope": "GLOBAL",
-        "controllerRelation": "ANY"
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "CHARACTER"
+        ]
       },
       "conditions": [],
       "operations": [
         {
-          "primitive": "STAT_MODIFY",
+          "primitive": "STAT_REDUCE_FIXED",
           "params": {
-            "amount": 1,
-            "stat": "PSI"
+            "stat": "ALL",
+            "amount": 2,
+            "floor": 0
           }
         }
       ],
-      "duration": "INSTANT",
+      "duration": "END_OF_TURN",
       "stacking": "ADDITIVE",
       "protection": "NONE",
       "precedenceLayer": "CARD_TEXT",
@@ -3136,7 +3070,7 @@
         "ruleIds": [
           "RB:IV/character-cards"
         ],
-        "textSha256": "b7203387fbdd1a7b881179af6cd682f87f2d414b28f24c8a6ede0befe55f1938",
+        "textSha256": "c02c41371f59de1738921bb3a3a65f41e3591b01887f89498e0d36bf45df57bb",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -3551,7 +3485,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "Tension levels toward your race cannot increase for the rest of the turn"
+            "restriction": "Tension levels toward your race cannot increase for the rest of the turn."
           }
         }
       ],
@@ -3615,7 +3549,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "NO_CONFLICT_INITIATION"
+            "restriction": "No player may apply more influence during the turn than the current influence rating of the least influential player."
           }
         }
       ],
@@ -3714,7 +3648,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "That character cannot support or oppose conflicts for the rest of the turn"
+            "restriction": "Target an opponent's character. That character cannot support or oppose conflicts for the rest of the turn."
           }
         }
       ],
@@ -3949,7 +3883,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "The action round ends"
+            "restriction": "Requires 2 Shadow Marks to play. The action round ends. Apply any amount of influence when played. When played, any player may apply more influence than you applied to continue the round."
           }
         }
       ],
@@ -4184,64 +4118,36 @@
     {
       "cardId": "event_decisive_tactics",
       "title": "Decisive Tactics",
-      "kind": "TRIGGERED",
-      "window": "RESOLUTION",
-      "trigger": "CONFLICT_RESOLVED",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
       "requirements": [],
       "target": {
-        "scope": "FACTION",
-        "controllerRelation": "SELF"
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "CHARACTER"
+        ]
       },
       "conditions": [],
       "operations": [
         {
-          "primitive": "INFLUENCE_GAIN",
+          "primitive": "STAT_MODIFY_BY_MARK_COUNT",
           "params": {
-            "amount": 1
+            "stat": "LEADERSHIP",
+            "amount": 2,
+            "markType": "DESTINY",
+            "perMarkAmount": 1
           }
         }
       ],
-      "duration": "INSTANT",
+      "duration": "END_OF_TURN",
       "stacking": "ADDITIVE",
       "protection": "NONE",
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
         "ruleIds": [
-          "RB:I/influence"
-        ],
-        "textSha256": "56704d7560ed0c6e36943da46ab98c8253fb7e21201989fc653db10ee51c5404",
-        "printingScope": "SINGLE_PRINTING"
-      }
-    },
-    {
-      "cardId": "event_decisive_tactics",
-      "title": "Decisive Tactics",
-      "kind": "TRIGGERED",
-      "window": "RESOLUTION",
-      "trigger": "CONFLICT_RESOLVED",
-      "requirements": [],
-      "target": {
-        "scope": "FACTION",
-        "controllerRelation": "OPPONENT"
-      },
-      "conditions": [],
-      "operations": [
-        {
-          "primitive": "INFLUENCE_LOSE",
-          "params": {
-            "amount": 1
-          }
-        }
-      ],
-      "duration": "INSTANT",
-      "stacking": "ADDITIVE",
-      "protection": "NONE",
-      "precedenceLayer": "CARD_TEXT",
-      "sourceBinding": "NONE",
-      "provenance": {
-        "ruleIds": [
-          "RB:I/influence"
+          "RB:IV/character-cards"
         ],
         "textSha256": "56704d7560ed0c6e36943da46ab98c8253fb7e21201989fc653db10ee51c5404",
         "printingScope": "SINGLE_PRINTING"
@@ -4279,7 +4185,7 @@
         "ruleIds": [
           "RB:VI/tension-and-unrest"
         ],
-        "textSha256": "670a7accc91a048a847fb247e6912a2da0072b307999ae36a8b2962af6191ab9",
+        "textSha256": "1da80a4c11fbb8651e9f8b689dd56359c6a74c63eed6d0d4e183cb33126bc954",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
@@ -4301,7 +4207,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "All of the target ambassador abilities are halved"
+            "restriction": "All of the target ambassador's abilities are halved. This effect expires at the end of he turn."
           }
         }
       ],
@@ -4407,7 +4313,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "The target ambassador and the ambassador assistant cannot be attacked this turn"
+            "restriction": "Target player's ambassador and ambassador's assistant cannot be attacked this turn."
           }
         }
       ],
@@ -4453,7 +4359,7 @@
         "ruleIds": [
           "RB:III/conflict-round"
         ],
-        "textSha256": "615c71fe83678c135f9958207b39add0305af2667abb1b59388b2a377db998ad",
+        "textSha256": "76e4dda76e34f6f1402aa05b5eac59f058d5bdd645c750cf7fdafda5de276ffd",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
@@ -4518,7 +4424,7 @@
         "ruleIds": [
           "RB:III/draw-round"
         ],
-        "textSha256": "27f1890d3592c02611cf46c19b9a0bee3d6282626e45daddac6e950af5eb682b",
+        "textSha256": "d00729797e14070f292378d6761f0849415d1a5031233d50654af65068607958",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -4656,7 +4562,7 @@
         "ruleIds": [
           "RB:I/influence"
         ],
-        "textSha256": "659e6aaff47a7ef329b6f422a6ecce3787017d09fd4c4de9c4765289b9877b24",
+        "textSha256": "1d36724b2e6e452b2bed3c71a1943a6c76cf40844e9832fe081a26cbaf706a2d",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
@@ -4723,7 +4629,7 @@
         "ruleIds": [
           "RB:III/draw-round"
         ],
-        "textSha256": "071dc0002c0f84a98a6bfa9db0fca4cfe2f32bf7c9c187da47020acc1ba046e5",
+        "textSha256": "f4865a922da5f1f9e58dc96a2aa435287bb3217be53b4b651c71c724defee851",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
@@ -5257,7 +5163,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "NO_CONFLICT_INITIATION"
+            "restriction": "No conflicts may be played next turn. News of Galactic Import cannot be played next turn."
           }
         }
       ],
@@ -5289,7 +5195,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "REVERSE_EVENT_EFFECT"
+            "restriction": "Reverse the printed effect text of an event played since your last chance to act. You must apply influence equal to that applied by the event's player, plus 2 influence per mark required to play the event."
           }
         }
       ],
@@ -5345,28 +5251,34 @@
       "window": "ANY",
       "requirements": [],
       "target": {
-        "scope": "FACTION",
-        "controllerRelation": "SELF"
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "CHARACTER"
+        ]
       },
       "conditions": [],
       "operations": [
         {
-          "primitive": "INFLUENCE_GAIN",
+          "primitive": "STAT_MODIFY_BY_MARK_COUNT",
           "params": {
-            "amount": 2
+            "stat": "DIPLOMACY",
+            "amount": 2,
+            "markType": "DESTINY",
+            "perMarkAmount": 1
           }
         }
       ],
-      "duration": "INSTANT",
+      "duration": "END_OF_TURN",
       "stacking": "ADDITIVE",
       "protection": "NONE",
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
         "ruleIds": [
-          "RB:I/influence"
+          "RB:IV/character-cards"
         ],
-        "textSha256": "e48c72878e6fcc06d9a82eb93383a1cf16fde59b75c0be510340f7ead57ea2e4",
+        "textSha256": "e76e932f1b24e26d46ba2330775337871c48c0a52e8d7c3a07f0bc1a32419b36",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -5385,7 +5297,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "CONFLICT_DOES_NOT_RESOLVE"
+            "restriction": "Target Diplomacy conflict in play does not resolve this turn. Instead, the totals applied during resolution are noted, and it is reinitiated next turn with the prior totals already applied. The initiator of the conflict may initiate an additional conflict next turn. (Participants of the original conflict are not participants of the new conflict.)"
           }
         }
       ],
@@ -5751,7 +5663,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "NO_HEALING_AFTER_CONFLICT"
+            "restriction": "Requires 2 Shadow Marks to play. Target a fleet. Apply an amount of influence equal to the target fleet's current Military. If target fleet's current Military is not greater than current Shadow influence, neutralize it."
           }
         }
       ],
@@ -6091,7 +6003,7 @@
         "ruleIds": [
           "RB:VI/voting"
         ],
-        "textSha256": "78901e5be46dc5fbd3ed70ab9831e3ed160973613d2c3ddc3d39d6d4b522bf1d",
+        "textSha256": "db5fb35e35528c14dfb094c3490d8f3580ac4a30a0ad2e95822b377114a951c6",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
@@ -6159,7 +6071,7 @@
         "ruleIds": [
           "RB:VI/discards"
         ],
-        "textSha256": "bd3f391f438d38328acb37c2d8b045c542f9cc9c1da587017071aef5be3ea425",
+        "textSha256": "ae4fbc6b195c266a88997f2e0517daa9456ef4eb1e29ad9bb0e0414421378602",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
@@ -6202,28 +6114,34 @@
       "window": "ANY",
       "requirements": [],
       "target": {
-        "scope": "FACTION",
-        "controllerRelation": "SELF"
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "CHARACTER"
+        ]
       },
       "conditions": [],
       "operations": [
         {
-          "primitive": "DRAW",
+          "primitive": "STAT_MODIFY_BY_MARK_COUNT",
           "params": {
-            "count": 2
+            "stat": "INTRIGUE",
+            "amount": 2,
+            "markType": "DOOM",
+            "perMarkAmount": 1
           }
         }
       ],
-      "duration": "INSTANT",
+      "duration": "END_OF_TURN",
       "stacking": "ADDITIVE",
       "protection": "NONE",
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
         "ruleIds": [
-          "RB:III/draw-round"
+          "RB:IV/character-cards"
         ],
-        "textSha256": "079cc3335fe6870ff078139d7c126e681c1b06cae075669a22b23489d6366f42",
+        "textSha256": "d10c017aad8a37fe34548683cf45e1133f1d583682eaa637c51bc523476e418e",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -6277,7 +6195,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "NO_ATTACK_BETWEEN_THESE_PLAYERS"
+            "restriction": "Target a fleet. The target fleet cannot be attacked for the rest of the turn."
           }
         }
       ],
@@ -6333,7 +6251,7 @@
         "ruleIds": [
           "RB:VI/marks"
         ],
-        "textSha256": "6e028542e1e8813110e731ae98e1c39a19dc1bbac0faade3e97b85b49dd7814f",
+        "textSha256": "4d13815db857a9d45225b083c47f01e7375a1ef4f3afe8211c52d80efd0e532e",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
@@ -6551,7 +6469,7 @@
         "ruleIds": [
           "RB:VI/marks"
         ],
-        "textSha256": "6b0f9b158e1d5973e3fbf5e946f2908bdb224ea9b895cef3b433430a7a44f718",
+        "textSha256": "3cde17fe4cf229085480f9710d31dee24e68b83246635a61471a76bdf60b8cad",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
@@ -6588,7 +6506,7 @@
         "ruleIds": [
           "RB:VI/marks"
         ],
-        "textSha256": "044242794314bf558d00247df78c01392d49259e7d38d015b82052b31087a911",
+        "textSha256": "ac6373d42af6fd3bccd5d83c6341812ef71fe666bd352037b3f72db3359477d7",
         "printingScope": "DELUXE_GOVERNS"
       }
     },
@@ -6610,7 +6528,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "PARTICIPATE_ONLY_IN_CONFLICTS_TARGETING_SELF"
+            "restriction": "Multiple. Can only participate in conflicts targeting you."
           }
         }
       ],
@@ -6642,7 +6560,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "INITIATE_MILITARY_CONFLICTS_ONLY_AGAINST_PLAYERS_AT_WAR"
+            "restriction": "You may only initiate Military conflicts that target a player with whom you are at war. This fleet may be promoted to your Inner Circle. If this fleet is then neutralized, it heals as an Inner Circle character until unneutralized and is not discarded. (The fleet is not otherwise treated as an Inner Circle character.)"
           }
         }
       ],
@@ -6928,7 +6846,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "CANNOT_BE_FIRST_TO_SUPPORT_OR_OPPOSE_ANY_CONFLICT"
+            "restriction": "The Third Battle Fleet cannot be the first fleet to support or oppose any conflict."
           }
         }
       ],
@@ -6998,7 +6916,7 @@
         {
           "primitive": "RESTRICT",
           "params": {
-            "restriction": "NO OTHER MINBARI FLEETS PARTICIPATE WHILE READY"
+            "restriction": "None of your Minbari fleets except the Warleader's Fleet or the Grey Council Fleet may participate in any conflict while the Warleader's Fleet is ready."
           }
         }
       ],
@@ -7046,7 +6964,7 @@
         "ruleIds": [
           "RB:IV/agenda-cards"
         ],
-        "textSha256": "40862dc71662ccc400f60cdb726a662672add0a01de29b8d0f638007f9a0f6d5",
+        "textSha256": "62faa5d42f93efd3f111a48d506958f521467533bee20d4de11ba8365088e36a",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -7158,7 +7076,7 @@
         "ruleIds": [
           "RB:IV/agenda-cards"
         ],
-        "textSha256": "684249e9669e3b2f2eb0ed20ec1f32259e6e2ac345720e2c0dfb433df07e93f8",
+        "textSha256": "9811f745c079f5f450534cd272d2f64e8500569503bcb35d4e13f23b67d1420b",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -7228,7 +7146,7 @@
         "ruleIds": [
           "RB:IV/agenda-cards"
         ],
-        "textSha256": "566065ec13614abb1dda2a7998603669a67452c79ea6b73d88cff2d575ff965f",
+        "textSha256": "6042db6ba38965ade2e94e86ce3a5a75923b5018a9e9ffe3597a659b4f546171",
         "printingScope": "SINGLE_PRINTING"
       }
     },
@@ -7267,8 +7185,1079 @@
         "ruleIds": [
           "RB:IV/agenda-cards"
         ],
-        "textSha256": "830d408cf9f7d02edaf1294414854f03c21f4ccedd3b6fc06ed2d6f42a170992",
+        "textSha256": "0245f57683299b3a2ed2a3e61226e60a110184755609100b724f3508ca645999",
         "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "conf_affirmation_of_peace",
+      "title": "Affirmation of Peace",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "TENSION_CHANGE_ALL_OTHERS",
+          "params": {
+            "toward": "SOURCE_CONTROLLER",
+            "amount": -1
+          }
+        },
+        {
+          "primitive": "BABYLON5_VOTE",
+          "params": {
+            "onPass": "[INFLUENCE_GAIN(amount=2,scope=SELF);INFLUENCE_GAIN(amount=2,scope=BABYLON5)]",
+            "onFail": "[]"
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:VI/tension-and-unrest",
+          "RB:VI/votes"
+        ],
+        "textSha256": "6a6fbcc6f0ed36447a3bc08544b1b12545ac1a39a0e232bcce638880c55643b8",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "conf_alliance",
+      "title": "Alliance",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "22afb80ec0be284c3c2ca1d0356ecb0208d4fc9a52bad9b2dfd11e69e141ffdc",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_bio_weapon_discovery",
+      "title": "Bio-Weapon Discovery",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "2738768de6ff96bfd207024b0c84b15d63d90487aafb63540ea31de31c44889a",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_dishonor",
+      "title": "Dishonor",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "86e5a3c654a5d82b6ee4841fc6ba3ed84e28888f13a4639fe7381c9d1ba34eb6",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "conf_establish_base",
+      "title": "Establish Base",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "314cca2de48861745d8533c81dac0f18412384fbfc5ebd1c2c305f4ca9234475",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_loss_of_support",
+      "title": "Loss of Support",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "785603f9b6181c560fea895ad83d50c2cc8303d74800345f1346c19e9cb81885",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_muddy_the_waters",
+      "title": "Muddy the Waters",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "a9e6aa0455026b87e3920c8d7f3d106c48aee62e3d44201f6454348aec046de9",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_nakalen_feeder",
+      "title": "Na'Ka'Leen Feeder",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "5479f0beb4831f69b7e767dbc3f07e82a231aec4618e8c4fe09325e935ec4f79",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_neutrality_treaty",
+      "title": "Neutrality Treaty",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "f8eb0db9fd320623a68b795c1c4a26a5d5f6fa12e8977613346c892c93bb7266",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_non_aggression_pact",
+      "title": "Non-Aggression Pact",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_GAIN",
+          "params": {
+            "amount": 1
+          }
+        },
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "bf6b06e793dd3eda72a204ce23d73a6bbf36a32815eeae569a1ea4b4b64b1cbd",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_non_aligned_support",
+      "title": "Non-Aligned Support",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "2b936785ea80419c0c360f36d9f569ded73073bc216e049a4b9580830f680e48",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_parliament_of_dreams",
+      "title": "Parliament of Dreams",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_GAIN",
+          "params": {
+            "amount": 1
+          }
+        },
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "43eb3cf63eb76abc135fc42d403a6fd3f4da7833afd6475152dcfb3258e73c3f",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_peacekeeping",
+      "title": "Peacekeeping",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "54338055c98e04358abe293844c29835d0bf7b0b869521e51f57ad35a1dd545c",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_precision_strike",
+      "title": "Precision Strike",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "30ac2664e3e90e3b24cacb643adae7c2d0fb8bf7e884ebd9e0556d6ad359f7c8",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_psi_attack",
+      "title": "Psi Attack",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "ROTATE_TARGET",
+          "params": {
+            "count": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "dceca7fef94cb68a671eaabb9115de8629f5346b800e5d9dcaccd12001bf8506",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_psi_interrogation",
+      "title": "Psi Interrogation",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "40d7d515c903534938f01aecdd8d3720ab1629fe6171deeda6e5f0a88c8089e0",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_purge_the_disloyal",
+      "title": "Purge the Disloyal",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "63549df24f09a2fce8868ff658f6d6821b4a1ee1a38c2f66cc2859ec096eaccc",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_raid_shipping",
+      "title": "Raid Shipping",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "62b0a7cf673c533d7bc6fb2bcd232d53ca5ff4c6b0461a3c507730d45734f084",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_rally_the_people",
+      "title": "Rally the People",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_GAIN",
+          "params": {
+            "amount": 1
+          }
+        },
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "9097e03f576c190b6b5f4de5cd786712ac2953a10239d9574956925ce42201a0",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_affirmation_of_power",
+      "title": "Affirmation of Power",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_GAIN",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "0a9bd412fbe7aaca72acebc62325423badfc1cf588c05f26406c4952e95ddbf0",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_border_raid",
+      "title": "Border Raid",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        },
+        {
+          "primitive": "TENSION_CHANGE_ALL_OTHERS",
+          "params": {
+            "toward": "SOURCE_CONTROLLER",
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "5a82d7f9f245c1d350a7554ec453393fca922d6aedf3767552f974bd53612e36",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_euphrates_treaty",
+      "title": "Euphrates Treaty",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "TENSION_CHANGE_ALL_OTHERS",
+          "params": {
+            "toward": "SOURCE_CONTROLLER",
+            "amount": -1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "08471820135c4462dec096ffc694d7cbc0c1b7243fd2cf34a2be84245a274727",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "conf_gunboat_diplomacy",
+      "title": "Gunboat Diplomacy",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "536c0ad81dce37d370f473e4f3ec410b770c417f1be9390b8258e1c0ebca4fc4",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_kidnapping",
+      "title": "Kidnapping",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "DAMAGE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "8aec779ce1cd911ee438d277775372eb4934dde3791a29e9c205f9fa5d4d4048",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "conf_limited_strike",
+      "title": "Limited Strike",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        },
+        {
+          "primitive": "TENSION_CHANGE_ALL_OTHERS",
+          "params": {
+            "toward": "SOURCE_CONTROLLER",
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "18bf9f16f6e21b3d61b7d47528fde8233b414aee1a057b06c611209bd6a6d9c5",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "conf_sabotage",
+      "title": "Sabotage",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "DAMAGE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "88b9155f87ebeec22e3ef5c6f81afdbb19a6b3b64fe5d48a84cf2d1738c0b69f",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_sleeper_personality",
+      "title": "Sleeper Personality",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "ROTATE_TARGET",
+          "params": {
+            "count": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "c67dc805c1b24050f6f9264decaa466333eab5bfd5e93ad3dc745184f7b45d73",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_stop_hostilities",
+      "title": "Stop Hostilities",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "BABYLON5_VOTE",
+          "params": {}
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards",
+          "RB:VI/votes"
+        ],
+        "textSha256": "418d22238c17609d17e61976324798f89344abaa943e78b4b9c9f521a03d90eb",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_supplement_security",
+      "title": "Supplement Security",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_GAIN",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "6efe1b08b86a7a8335e54c7c336b9dae680b89d68f43fd7c19e80c5b2cc4ea5a",
+        "printingScope": "SINGLE_PRINTING"
+      }
+    },
+    {
+      "cardId": "conf_telepathic_scan",
+      "title": "Telepathic Scan",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "DISCARD",
+          "params": {
+            "count": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "dd093068d771c05f391d14e26c86362b99bfca9eca3e964fecc98a81fe800327",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_test_their_mettle",
+      "title": "Test Their Mettle",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_GAIN",
+          "params": {
+            "amount": 1
+          }
+        },
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "3da6079b2e4f49c235b75b918cd90739a8844b7c0da7c281fa933f3ffd0944a2",
+        "printingScope": "DELUXE_GOVERNS"
+      }
+    },
+    {
+      "cardId": "conf_trade_pact",
+      "title": "Trade Pact",
+      "kind": "ONE_SHOT",
+      "window": "ANY",
+      "requirements": [],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [],
+      "operations": [
+        {
+          "primitive": "INFLUENCE_GAIN",
+          "params": {
+            "amount": 1
+          }
+        }
+      ],
+      "duration": "INSTANT",
+      "stacking": "REPLACING",
+      "protection": "NONE",
+      "precedenceLayer": "CARD_TEXT",
+      "sourceBinding": "NONE",
+      "provenance": {
+        "ruleIds": [
+          "RB:IV/conflict-cards"
+        ],
+        "textSha256": "32acb032274dbcd3a39be9f3280e89b9a802a9347d83bfe9d7f5362e5071f00b",
+        "printingScope": "DELUXE_GOVERNS"
       }
     }
   ]

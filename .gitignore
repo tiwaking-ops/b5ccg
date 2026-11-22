@@ -32,3 +32,5 @@ b5ccg/scratch/**
 .agent/HEARTBEATS/
 .agent/HEARTBEATS/**
 conformance_log.txt
+# npm dependencies (never stage - a git add -A would otherwise pull in the whole tree)
+node_modules/

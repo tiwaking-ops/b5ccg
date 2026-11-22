@@ -1,0 +1,8 @@
+Title: Shakat
+Cost: 5 / 3 / 4
+Type: Minbari Character
+Keywords: Grey Council Member. Warrior Caste.
+Text: For each point of damage Shakat heals you must apply 1 influence.
+Background: When Valen created the Grey Council one thousand years ago, he gave each of the three castes three positions on the Council.
+The warrior caste appointees are usually quick to advocate a forceful response to any crisis.
+Position/Mark: 10

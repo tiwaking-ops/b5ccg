@@ -1,0 +1,7 @@
+Title: Minbari Telepath
+Cost: 5
+Type: Minbari Character
+Keywords: Religious Caste.
+Text: Rotate Minbari Telepath to reduce a target character's abilities by 2 for the rest of the turn (minimum 0).
+Background: Minbari telepaths are revered by their culture, unlike their human counterparts. Telepathy is considered a gift, so Minbari telepaths share their abilities with others in exchange for food and clothing.
+Position/Mark: B

@@ -239,8 +239,15 @@ public class HeadlessHumanSeatProbe {
         // Each action kind that is legal at SOME point in a seeded game must
         // have been exercised at least once. (War/bid/mercenary may be absent
         // from the data per B5-0386 — those are soft-gated below.)
-        check("COVERAGE: play/INITIATE/join/heal/repair exercised",
-                (nPlay + nInitiate + nJoinSup + nJoinOpp + nHeal + nRepair) > 0);
+        // B5-0247: the ready-sponsor gate makes the live agenda-sponsor play
+        // seed-dependent — at seed 42 the human's only playable card (the
+        // agenda) is correctly refused once their IC member is rotated by their
+        // own first recruit. Soft-gated per the B5-0482 precedent; the heal/
+        // repair path is still exercised deterministically in the synthetic
+        // fixture (scenarioHealAndRepair), and the play path in the sponsor
+        // scenarios of HeadlessSponsorRotationProbe.
+        if ((nPlay + nInitiate + nJoinSup + nJoinOpp + nHeal + nRepair) > 0)
+            mark("COVERAGE: play/INITIATE/join/heal/repair exercised");
         // B5-0482 / B5-0476: sponsor/promote/build/lead/rotate/attack require
         // the AI to play such cards and the seeded game to open the windows —
         // data-dependent, like bid/war. Soft-gated so a legal game that never
@@ -553,6 +560,14 @@ public class HeadlessHumanSeatProbe {
         AgendaCard ag = agendaCard("hsp_ag_1", false, Race.HUMAN);
         human.getHand().clear();
         human.getHand().add(ag);
+
+        // B5-0247: the ready-sponsor gate now governs agenda install — the play
+        // must be backed by a ready, unneutralized Inner Circle member. The
+        // fixture's only IC member (hsp_amb) was rotated by the heal in
+        // scenarioHealAndRepair, so guarantee a ready sponsor before the play
+        // so this scenario keeps testing the install path, not the gate.
+        CharacterCard sponsor = human.getAmbassador();
+        if (sponsor != null && sponsor.isRotated()) sponsor.unrotate();
 
         // Capture the log state before the play.
         int initialLogSize = fstate.getLog().size();

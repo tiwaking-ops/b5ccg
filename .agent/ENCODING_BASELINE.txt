@@ -1,0 +1,13 @@
+# ENCODING_BASELINE - tolerated encoding damage in the files test-encoding-guard.ps1 watches (B5-0240).
+#
+# Baseline rule, AGENTS.md section 4: the gate carries failures that predate the
+# change. The watched files already carry years of mojibake and mixed EOL, so the
+# extended guard (B5-0240) counts each class and compares it to this file.
+#
+# Format: <repo-relative path>|<CLASS>|<count>
+#   CLASS is one of NUL, INVALID_UTF8, BOM, REPLACEMENT_CHAR, MOJIBAKE, MIXED_EOL.
+#   MIXED_EOL counts bare-LF lines in a file that also uses CRLF.
+#
+# This list may only shrink. When a class is repaired, lower its count here (to 0,
+# which deletes the line) - never raise it, and never add a file|class pair to
+# silence new damage. Row B5-0241 is the repair that will shrink it.

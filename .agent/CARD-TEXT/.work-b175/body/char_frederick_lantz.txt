@@ -1,0 +1,20 @@
+TITLE: Frederick Lantz
+TYPE_LINE: Human Character
+BADGES: top-left-ramp,two-glyph,07 ; bottom-right,orange,9
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+If there are any conflicts in play which can raise
+tension that Frederick Lantz can oppose,
+Frederick Lantz must oppose one.
+You cannot pass until he has done so.
+
+FLAVOUR_TEXT:
+Frederick Lantz is a regional director
+of the Ministry of Peace. He believes in appeasement
+of an aggressor to achieve peace.
+His approach may undermine Babylon 5's
+attempts to stop aggression by other races.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

@@ -1,0 +1,14 @@
+TITLE: Rise to Power
+TYPE LINE: Won Military Aftermath
+PRINTED NUMBERS: 3 (in "3 Intrigue"), 1 (in "1 influence")
+PRINTED TRAITS: NONE
+RULES TEXT: Rotate your ambassador and one other
+character you control with at least 3 Intrigue.
+Purge up to two Destiny Marks from your
+ambassador. Gain 1 influence for each mark
+purged. Ambassador gains a Doom Mark.
+FLAVOUR TEXT: "Sorry, I wasn't thinking.
+It felt very natural, though."
+— Londo Mollari
+QUALIFIERS: NONE
+ILLEGIBLE REGIONS: NONE

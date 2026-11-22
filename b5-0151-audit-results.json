@@ -1,0 +1,602 @@
+[
+  {
+    "cid": "conf_a_brighter_future",
+    "title": "A Brighter Future",
+    "prem_ir": 3,
+    "prem_class": "FLAT",
+    "de_ir": 3,
+    "de_class": "FLAT",
+    "de_flat_value": null,
+    "rules_text": "If this conflict succeeds by 10 or more, this card becomes a Babylon 5 enhancement.\nWhile it is in play, Babylon 5 gains +1 influence each turn there is no war.\nIf the conflict succeeds by 20 or more,"
+  },
+  {
+    "cid": "conf_affirmation_of_peace",
+    "title": "Affirmation of Peace",
+    "prem_ir": 2,
+    "prem_class": "CONDITIONAL",
+    "de_ir": null,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "If this conflict succeeds, all tensions for all players are lowered by 1.\nAlso, if this conflict succeeds, hold a Babylon 5 vote. If the vote passes, you and Babylon 5 each gain 2 influence.\n\nFlavour "
+  },
+  {
+    "cid": "conf_affirmation_of_power",
+    "title": "Affirmation of Power",
+    "prem_ir": 2,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 2,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "If successful, you and Babylon 5 each gain 1 influence.\nIf the conflict succeeds by 10 or more, you and Babylon 5 each gain an additional influence.\nIf the conflict fails, you and Babylon 5 each lose "
+  },
+  {
+    "cid": "conf_alliance",
+    "title": "Alliance",
+    "prem_ir": 1,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 1,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Target another race with whom you have a mutual tension of 1 and no Alliance. If successful, there is a state of Alliance between your two races. You each gain +1 influence for each 5 influence your a"
+  },
+  {
+    "cid": "conf_attacking_pawns",
+    "title": "Attacking Pawns",
+    "prem_ir": 1,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 1,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Your ambassador gains a Doom Mark.\nTarget another player's supporting character.\nIf you succeed by 5 or more, discard the target character.\nIf you succeed by 10 or more, gain +1 influence.\n\nFlavour te"
+  },
+  {
+    "cid": "conf_bio_weapon_discovery",
+    "title": "Bio-Weapon Discovery",
+    "prem_ir": 3,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 3,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Target one fleet you control. If you win by 5 or more, this conflict becomes a fleet enhancement for that fleet. During each ready round, place a bio-weapon token on the fleet. The target fleet gains "
+  },
+  {
+    "cid": "conf_black_market",
+    "title": "Black Market",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Your ambassador gains a Doom Mark. If successful, this card becomes a faction enhancement which reduces the cost for you to play or sponsor any card by 1 for each Inner Circle character you rotate whe"
+  },
+  {
+    "cid": "conf_blockade",
+    "title": "Blockade",
+    "prem_ir": 3,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 3,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Target one race with whom you have a tension of 4 or 5. If successful, reduce the influence rating of all factions of the target race to the level at which they began the turn (to a minimum of 10). Th"
+  },
+  {
+    "cid": "conf_border_raid",
+    "title": "Border Raid",
+    "prem_ir": 2,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 2,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Target another faction. Only the following cards can participate in this conflict: One fleet from you and your target, and leaders for those fleets.\nIf this conflict is uncontested, the target loses 1"
+  },
+  {
+    "cid": "conf_campaign_for_support",
+    "title": "Campaign for Support",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Any player may be supported in this conflict. Whichever player generates the highest total gains an influence bonus on the next turn equal to the amount by which he exceeded the next highest total. Th"
+  },
+  {
+    "cid": "conf_compatible_goals",
+    "title": "Compatible Goals",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "If this conflict succeeds by 5 or more,\nthis card becomes an aftermath\ntargeting your ambassador.\nYour ambassador may sponsor characters\nfrom any race whose ambassador\nis not in play at 2 less influen"
+  },
+  {
+    "cid": "conf_complete_support",
+    "title": "Complete Support",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Each character of your race gains +1\nDiplomacy while this conflict is being resolved.\nIf this conflict succeeds by at least\nfive times your unrest, alter one of\nyour tensions to any level you desire.\n"
+  },
+  {
+    "cid": "conf_condemn_deportations",
+    "title": "Condemn Deportations",
+    "prem_ir": 1,
+    "prem_class": "NONE",
+    "de_ir": 1,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target another race.\nIf this conflict is successful, the tensions of all\nraces toward the target race increase by 1.\nIf any race was already at 5 tension toward\nthe target race when this tension incre"
+  },
+  {
+    "cid": "conf_consolidated_position",
+    "title": "Consolidated Position",
+    "prem_ir": 3,
+    "prem_class": "NONE",
+    "de_ir": 3,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Only members of your race\nmay participate in this conflict.\nIf the conflict is uncontested and support exceeds\nat least your unrest times 5, this card becomes\nan aftermath targeting your ambassador.\nW"
+  },
+  {
+    "cid": "conf_court_the_rebellious",
+    "title": "Court the Rebellious",
+    "prem_ir": 1,
+    "prem_class": "NONE",
+    "de_ir": 1,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "If you win the conflict by 5 or more,\nthis conflict becomes a faction enhancement\nfor you which, when you sponsor a character\nloyal to a race besides your own, reduces\nthe character's cost by his race"
+  },
+  {
+    "cid": "conf_crusade",
+    "title": "Crusade",
+    "prem_ir": 3,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 3,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "If successful, Babylon 5 gains +1 influence\nand this conflict is returned to your hand.\n\nFlavour text:\nBabylon 5 was built with a noble cause in mind \u2014\nthe promotion of galactic peace.\nMilitary might "
+  },
+  {
+    "cid": "conf_demonstrative_victory",
+    "title": "Demonstrative Victory",
+    "prem_ir": 3,
+    "prem_class": "NONE",
+    "de_ir": 3,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Any player may be supported in this conflict.\nAny player who generates a total of 10 or more\nbelow the highest generated total may not gain more\nthan 1 influence per turn for the rest of the game.\nIf "
+  },
+  {
+    "cid": "conf_dishonor",
+    "title": "Dishonor",
+    "prem_ir": 1,
+    "prem_class": "NONE",
+    "de_ir": null,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target another player's ambassador. Diplomacy\nmay be used to support or oppose the conflict.\nIf successful, this card becomes\nan aftermath on the target ambassador,\nreducing all his abilities by 1 per"
+  },
+  {
+    "cid": "conf_establish_base",
+    "title": "Establish Base",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "If any fleet attacks occur during this conflict,\nBabylon 5 loses 2 influence.\nIf successful, this conflict becomes a faction\nenhancement for you. While in play, your fleets\ngain +1 Military, and gain "
+  },
+  {
+    "cid": "conf_euphrates_treaty",
+    "title": "Euphrates Treaty",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": null,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Unique. Target the Nam or the Centauri.\nNam \u2014 Centauri tension drops by 1.\nNam and Centauri characters gain +2 Diplomacy\nwhile participating in this conflict.\nIf successful, the target race gains\n+1 i"
+  },
+  {
+    "cid": "conf_extreme_sanction",
+    "title": "Extreme Sanction",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Your ambassador gains a Doom Mark. Target a supporting character of another faction. If successful, apply influence equal to the target character's cost. Remove the character from play. (If limited, n"
+  },
+  {
+    "cid": "conf_forced_impairment",
+    "title": "Forced Impairment",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": null,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target one card. If successful, this conflict becomes an enhancement on the target card. While enhanced by this card, treat the card as if its effect text were blank.\n\nFlavour text:\nAlthough great lea"
+  },
+  {
+    "cid": "conf_free_the_souls",
+    "title": "Free the Souls",
+    "prem_ir": 3,
+    "prem_class": "CONDITIONAL",
+    "de_ir": null,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "If this conflict is successful, discard every Soul Hunter in play. If you win by 5 or more, your ambassador gains a Destiny Mark and this card becomes an aftermath. While it is in play, no player may "
+  },
+  {
+    "cid": "conf_gunboat_diplomacy",
+    "title": "Gunboat Diplomacy",
+    "prem_ir": 2,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 2,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Target another race. If successful, players of that race lose 1 influence, and you gain +1 influence if you win by 5-9, or +2 influence if you win by 10 or more. If unsuccessful, exchange recipients o"
+  },
+  {
+    "cid": "conf_hate_crime",
+    "title": "Hate Crime",
+    "prem_ir": 2,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 2,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Target another player's supporting character. For each 5 strength by which this conflict succeeds, Babylon 5 loses 1 influence. If you succeed by 10 or more, discard target supporting character.\n\nFlav"
+  },
+  {
+    "cid": "conf_humanitarian_aid",
+    "title": "Humanitarian Aid",
+    "prem_ir": 1,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 1,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Target a race that was the target of a won war conflict last turn. If successful, Babylon 5 gains +2 influence, and each faction of the target race gains +1 influence.\n\nFlavour text:\nPhysicians for ce"
+  },
+  {
+    "cid": "conf_hunter_prey",
+    "title": "Hunter, Prey",
+    "prem_ir": 1,
+    "prem_class": "NONE",
+    "de_ir": 1,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "If successful, this card becomes a faction enhancement which you can rotate to apply 2 Intrigue support or opposition to any Intrigue conflict.\n\nFlavour text:\nBabylon 5 security officers are required "
+  },
+  {
+    "cid": "conf_immortality_serum",
+    "title": "Immortality Serum",
+    "prem_ir": 4,
+    "prem_class": "FLAT",
+    "de_ir": null,
+    "de_class": "FLAT",
+    "de_flat_value": null,
+    "rules_text": "Unique. Any player may be supported in this conflict. Whichever player has the most support gains +2 influence and all players' tensions toward that player increase by 1. Any player may use Military t"
+  },
+  {
+    "cid": "conf_kidnapping",
+    "title": "Kidnapping",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": null,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target one character. If you win the conflict, that character suffers damage equal to the amount by which you won the conflict. If you fail, your ambassador gains a Doom Mark.\n\nFlavour text:\nThere are"
+  },
+  {
+    "cid": "conf_limited_strike",
+    "title": "Limited Strike",
+    "prem_ir": 1,
+    "prem_class": "NONE",
+    "de_ir": null,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target a player with whom you have a tension of 3 or higher. No other player may participate in the conflict. Tensions between the two races increase by 1. Babylon 5 loses 1 influence. If uncontested,"
+  },
+  {
+    "cid": "conf_loss_of_support",
+    "title": "Loss of Support",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target a player who has an unrest of 3 or more.\nIf successful, the target must discard one group of your choice.\n\nFlavour text:\nThe powerful leaders of the Centauri government make sure to keep their "
+  },
+  {
+    "cid": "conf_muddy_the_waters",
+    "title": "Muddy the Waters",
+    "prem_ir": 1,
+    "prem_class": "NONE",
+    "de_ir": 1,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "If successful, this card becomes a faction enhancement for you. While in play, at the end of each conflict round, you may exchange the conflict card you played (if any) with one from your hand.\n\nFlavo"
+  },
+  {
+    "cid": "conf_nakalen_feeder",
+    "title": "Na'Ka'Leen Feeder",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Any player may be supported in this conflict. Whichever player generates the lowest total must return one supporting character to his hand, or demote an Inner Circle character to a supporting characte"
+  },
+  {
+    "cid": "conf_neutrality_treaty",
+    "title": "Neutrality Treaty",
+    "prem_ir": 1,
+    "prem_class": "NONE",
+    "de_ir": 1,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target another race with whom you have no state of Neutrality. Characters of your two races apply double diplomacy during resolution. If successful, there is a state of Neutrality between your two rac"
+  },
+  {
+    "cid": "conf_non_aggression_pact",
+    "title": "Non-Aggression Pact",
+    "prem_ir": 2,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 2,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Target 2 races with mutual tensions of 2 or less not in a state of Non-Aggression. If successful, there is a state of Non-Aggression between the two races, and Babylon 5 gains +1 influence. Factions o"
+  },
+  {
+    "cid": "conf_non_aligned_support",
+    "title": "Non-Aligned Support",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "There must be no Non-Aligned player and you must have a Destiny Mark to initiate this conflict.\nIf successful, end the effect of any previous Non-Aligned Support conflict, and the League of Non-Aligne"
+  },
+  {
+    "cid": "conf_parliament_of_dreams",
+    "title": "Parliament of Dreams",
+    "prem_ir": 2,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 2,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "If successful, Babylon 5 gains +1 influence. For each 10 points by which this conflict succeeds, characters and fleets cannot attack for one turn.\n\nFlavour text:\nThe Centauri Celebration of Life is a "
+  },
+  {
+    "cid": "conf_peacekeeping",
+    "title": "Peacekeeping",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target two players at war.\nAdd half of Babylon 5's influence as support to this conflict (round up).\nIf you succeed, the war ends and both participants lose 2 influence.\nIf you fail, you and Babylon 5"
+  },
+  {
+    "cid": "conf_precision_strike",
+    "title": "Precision Strike",
+    "prem_ir": 2,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 2,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Requires 3 Shadow Marks to play.\nTarget one player.\nIf successful, look at one player's hand and, for each 5 points by which this conflict succeeded, discard one card of your choice.\n\nFlavour text:\n\"T"
+  },
+  {
+    "cid": "conf_psi_attack",
+    "title": "Psi Attack",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target another player's non-ambassador character.\nThe first character you rotate to support this conflict must have a Psi rating of 5 or higher.\nIf successful, the target character is rotated if ready"
+  },
+  {
+    "cid": "conf_psi_interrogation",
+    "title": "Psi Interrogation",
+    "prem_ir": 1,
+    "prem_class": "NONE",
+    "de_ir": 1,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "If you do not support with at least one\ncharacter with Psi above 0, this conflict fails.\nPsi may be used as Intrigue in this conflict.\nIf successful, reveal all\nhidden agendas besides your own.\n\nFlavo"
+  },
+  {
+    "cid": "conf_purge_the_disloyal",
+    "title": "Purge the Disloyal",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "If successful, reduce your unrest by 1\nand force another player to discard\none supporting character of your race.\n\nFlavour text:\nTo keep the peace on Babylon 5,\nonly security officers may carry weapon"
+  },
+  {
+    "cid": "conf_raid_shipping",
+    "title": "Raid Shipping",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Babylon 5 loses 1 influence.\nTarget one race toward whom you have\na tension of at least 3. If successful,\nfactions of the target race lose 1 influence.\nThere is an additional Intrigue conflict.\nIf you"
+  },
+  {
+    "cid": "conf_rally_the_people",
+    "title": "Rally the People",
+    "prem_ir": 3,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 3,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Requires a Destiny Mark for you to initiate\nthis conflict. Each player may only play\nthis conflict once per game. Only characters\nof your race may participate in this conflict.\nFor each 15 points by w"
+  },
+  {
+    "cid": "conf_saber_rattling",
+    "title": "Saber Rattling",
+    "prem_ir": 2,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 2,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Military may be used to support\nor oppose this conflict. Target a player.\nIf successful, you gain +1 influence and the target\nincreases his tension toward all players\nwho supported the conflict by 1.\n"
+  },
+  {
+    "cid": "conf_sabotage",
+    "title": "Sabotage",
+    "prem_ir": 0,
+    "prem_class": "NONE",
+    "de_ir": 0,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target a fleet controlled by another player.\nThe fleet's Military during resolution is\napplied as opposition to this conflict.\nIf successful, the fleet takes damage equal\nto the amount by which you su"
+  },
+  {
+    "cid": "conf_shadow_assault",
+    "title": "Shadow Assault",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Requires three Shadow Marks to play.\nTarget a location controlled by a player of\nanother race. Shadows support the conflict with\nstrength equal to Shadow influence. If successful,\nyou may discard the "
+  },
+  {
+    "cid": "conf_sleeper_personality",
+    "title": "Sleeper Personality",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Initiates both an Intrigue and a Psi conflict\ntargeting one Inner Circle character who is not\nan ambassador. If both conflicts are successful,\nthe target is demoted to a supporting character.\nIn addit"
+  },
+  {
+    "cid": "conf_sponsor_rebels",
+    "title": "Sponsor Rebels",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target one location. Apply the location's Military\ndivided by 5 as opposition. If successful, the\nlocation is neutralized, and takes severe damage\nequal to the amount by which the conflict succeeds.\nT"
+  },
+  {
+    "cid": "conf_stop_hostilities",
+    "title": "Stop Hostilities",
+    "prem_ir": 1,
+    "prem_class": "NONE",
+    "de_ir": 1,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target two players at war. If this conflict\nsucceeds, hold a Babylon 5 vote. If the vote\npasses, and if each player's influence is lower\nthan Babylon 5's influence, the war ends.\nIf the conflict succe"
+  },
+  {
+    "cid": "conf_supplement_security",
+    "title": "Supplement Security",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": null,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "If successful, this card becomes\na faction enhancement for you,\nwhich reduces all damage\nyour characters suffer\nwhen attacked during an Intrigue conflict by 2.\n\nFlavour text:\nWith Babylon 5's security"
+  },
+  {
+    "cid": "conf_technological_espionage",
+    "title": "Technological Espionage",
+    "prem_ir": 1,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 1,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Target one race. If successful, this card becomes a\nfaction enhancement for you. This enhancement\ncauses each of your races to inflict +1 damage\nwhen attacking or being attacked by fleets of the\ntarge"
+  },
+  {
+    "cid": "conf_telepathic_scan",
+    "title": "Telepathic Scan",
+    "prem_ir": 1,
+    "prem_class": "NONE",
+    "de_ir": 1,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target another player.\nIf successful, the target player must show you\na number of random cards from his hand equal to\nthe base Psi score of the character you first rotated\nto support the conflict (up "
+  },
+  {
+    "cid": "conf_temptations",
+    "title": "Temptations",
+    "prem_ir": 1,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 1,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Target a supporting character.\nIf you succeed by 5 or more, this conflict becomes a\ncharacter enhancement on the target. The target's\nowner must apply the character's influence cost\neach turn during t"
+  },
+  {
+    "cid": "conf_terrorist_bombings",
+    "title": "Terrorist Bombings",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Any player may be supported in this conflict.\nThe ambassadors belonging to the players with\nthe two lowest generated totals take damage\nequal to the difference between their individual\ntotals and the "
+  },
+  {
+    "cid": "conf_test_their_mettle",
+    "title": "Test Their Mettle",
+    "prem_ir": 2,
+    "prem_class": "CONDITIONAL",
+    "de_ir": 2,
+    "de_class": "CONDITIONAL",
+    "de_flat_value": null,
+    "rules_text": "Target a faction of another race. Characters of your\ntwo races apply double Diplomacy during\nresolution. Your target may choose (at initiation\nto allow Military to support and oppose this conflict.\nIf"
+  },
+  {
+    "cid": "conf_the_great_machine",
+    "title": "The Great Machine",
+    "prem_ir": 4,
+    "prem_class": "NONE",
+    "de_ir": null,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Unique. Initiates both a Diplomacy and a Military\nconflict. Any player may be supported in these\nconflicts. If one player has the highest total\nfor both conflicts, he gains +3 influence;\notherwise, Ba"
+  },
+  {
+    "cid": "conf_trade_pact",
+    "title": "Trade Pact",
+    "prem_ir": 2,
+    "prem_class": "NONE",
+    "de_ir": 2,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target another race with whom you have a mutual\ntension of 3 or less and no Free Trade state.\nCharacters of your two races apply double\nDiplomacy during resolution. If successful,\nthere exists a state"
+  },
+  {
+    "cid": "conf_trapact",
+    "title": "UNKNOWN",
+    "prem_ir": null,
+    "prem_class": "MISSING_TRANSCRIPT",
+    "de_ir": null,
+    "de_class": "MISSING_TRANSCRIPT",
+    "de_flat_value": null,
+    "rules_text": "NO TRANSCRIPT"
+  },
+  {
+    "cid": "conf_witness_protection",
+    "title": "Witness Protection",
+    "prem_ir": 3,
+    "prem_class": "NONE",
+    "de_ir": 3,
+    "de_class": "NONE",
+    "de_flat_value": null,
+    "rules_text": "Target one supporting character\nin another player's discard pile.\nIf you succeed by at least that character's\ninfluence cost, bring the target into play\nas a supporting character for you.\n\nFlavour tex"
+  }
+]

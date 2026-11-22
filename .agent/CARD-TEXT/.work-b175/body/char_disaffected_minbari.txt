@@ -1,0 +1,22 @@
+TITLE: Disaffected Minbari
+TYPE_LINE: Neutral Character
+BADGES: top-left-ramp,two-glyph,02 ; bottom-right,orange,6
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Multiple. Each player may only have 1
+Disaffected Minbari in play. While Disaffected
+Minbari is a member of your Inner Circle, you may
+sponsor Minbari characters at normal (instead of
+double) influence cost. If you use this ability,
+you cannot apply any other cost reduction.
+
+FLAVOUR_TEXT:
+Valen created 1,000 years of peace among the Minbari
+by laying down rigid rules, rites and traditions.
+But signs and portents that ancient prophecy
+is being fulfilled has created fear and uncertainty,
+reviving old hatreds and mistrust.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

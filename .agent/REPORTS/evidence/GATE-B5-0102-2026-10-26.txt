@@ -1,0 +1,76 @@
+=== B5 CCG Build ===
+Source: /c/temp/projects/b5ccg/b5ccg/src
+Output: /c/temp/projects/b5ccg/b5ccg/out
+Compiling 242 source files…
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: src\b5ccg\ui\MainWindow.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+3 warnings
+Copying resources…
+
+✓ Build successful. Run with: ./run.sh
+
+=== Verification (RUN_TESTS=1) ===
+Running 40 gate classes (run-all-and-collect; a failure no longer hides later classes).
+Source count: 242  |  Compiled class count: 670
+
+CODE   TIME     RESULT     CLASS
+----------------------------------------------------------------------------
+0      12570ms  PASS       b5ccg.engine.HeadlessConformanceTest
+0      3048ms   PASS       b5ccg.engine.HeadlessFixedSetupTest
+0      872ms    PASS       b5ccg.engine.HeadlessDrawCadenceTest
+0      8268ms   PASS       b5ccg.engine.HeadlessSmokeTest
+0      7589ms   PASS       b5ccg.engine.B52481HumanPassRoundProbe
+0      1643ms   PASS       b5ccg.engine.HeadlessDoubleRunProbe
+0      185841ms PASS       b5ccg.engine.HeadlessHumanSeatProbe
+0      376ms    PASS       b5ccg.engine.HeadlessAIDifficultyContractTest
+0      351ms    PASS       b5ccg.ai.HeadlessAIScoreFloorTest
+0      542ms    PASS       b5ccg.engine.HeadlessConflictResolutionProbe
+0      272ms    PASS       b5ccg.engine.HeadlessDrawRoundProbe
+0      381ms    PASS       b5ccg.engine.HeadlessJoinTimingProbe
+0      437ms    PASS       b5ccg.engine.HeadlessHumanConflictAttackWindowTest
+0      287ms    PASS       b5ccg.engine.HeadlessLeadFleetScenarioProbe
+0      557ms    PASS       b5ccg.engine.HeadlessParticipationGatesProbe
+0      234ms    PASS       b5ccg.engine.HeadlessStationVictoryTest
+0      565ms    PASS       b5ccg.engine.HeadlessWarConflictProbe
+0      99558ms  PASS       b5ccg.engine.HeadlessRaceStateProbe
+0      276ms    PASS       b5ccg.engine.HeadlessBonusFloorProbe
+0      278ms    PASS       b5ccg.engine.HeadlessTieBreakProbe
+0      475ms    PASS       b5ccg.engine.HeadlessCardIdNamespaceProbe
+0      371ms    PASS       b5ccg.engine.CardSetManifestChecker
+0      409ms    PASS       b5ccg.engine.CardSetManifestCrossCheck
+0      447ms    PASS       b5ccg.engine.HeadlessCanonicalParityProbe
+0      244ms    PASS       b5ccg.engine.HeadlessSortedOutputProbe
+0      498ms    PASS       b5ccg.engine.HeadlessUnimplementedTextTripwire
+0      260ms    PASS       b5ccg.engine.HeadlessInvariantCheckerSelfTest
+0      229ms    PASS       b5ccg.engine.HeadlessVictoryRulesGoldenMaster
+0      266ms    PASS       b5ccg.engine.HeadlessMarkCostRulesProbe
+0      518ms    PASS       b5ccg.engine.HeadlessEffectSchemaProbe
+0      641ms    PASS       b5ccg.engine.HeadlessGroupEffectProbe
+0      235ms    PASS       b5ccg.engine.HeadlessPrintingDiffTriageProbe
+0      466ms    PASS       b5ccg.model.EffectCensusChecker
+0      358ms    PASS       b5ccg.engine.HeadlessRulebookPinProbe
+0      250ms    PASS       b5ccg.model.HeadlessAftermathDetachProbe
+0      2280ms   PASS       b5ccg.ui.GameBoardAgendaBandTest
+0      1851ms   PASS       b5ccg.ui.TrackerColumnFitTest
+0      4546ms   PASS       b5ccg.ui.MainWindowToolbarLayoutTest
+0      6403ms   PASS       b5ccg.ui.MainWindowLeadFleetControlTest
+0      4342ms   PASS       b5ccg.ui.MainWindowAgendaLifecycleControlTest
+----------------------------------------------------------------------------
+Summary: 40 passed, 0 failed (of 40 gate classes run)
+Total gate time: 349034ms
+Per-class logs: out_gate/
+✓ Verification passed (all 40 gate classes).
+
+=== Tooling probes (B5-0044) ===
+0      8584ms   PASS       test-param-guard
+0      15676ms  PASS       test-flip-ledger
+0      1836ms   PASS       test-effect-schema
+0      7024ms   PASS       test-process-tax-measurement
+0      6044ms   PASS       test-boot-files
+Tooling probes: 5 passed, 0 failed

@@ -1,0 +1,7 @@
+2026-10-23 kilo-auto-free-02 -- B5-0108 ledger truth repair per `.agent/REPORTS/2026-10-23-step-5-preview-01-vision-capability-census.md`:
+- B5-0056, B5-0057, B5-0059: flipped DONE->OPEN -- zero card records exist for batches 4, 5, 7 (mechanically verified: 0 `enh_*.md` files for the listed cards).
+- B5-0058: flipped COMPLETED->BLOCKED -- COMPLETED is not in the parser vocabulary [OPEN, CLAIMED, DONE, BLOCKED, VOID, SUPERSEDED]; `ledger-query.ps1 -Status COMPLETED` exits 3.
+- B5-0065, B5-0073, B5-0093: flipped DONE->BLOCKED -- all 30 records carry the pool text under a "Printed text (transcribed verbatim)" heading with INCONCLUSIVE verdicts and Illegible-regions lines stating the scan could not be viewed.
+- B5-0069: flipped DONE->BLOCKED -- all 10 records are byte-identical pool copies with MATCH verdicts and empty proposed-corrected sections; census independently falsified 3 MATCH verdicts (News of Galactic Import, Sanctions, Not Meant to Be) against the scans.
+- B5-0087: flipped DONE->BLOCKED -- 9 of 10 records carry pool copies under the heading with illegible-not-viewed notes; `char_gkar.md` has the heading + illegible note but not the pool text (minor census overstatement; flip still correct).
+No row edited outside its own status cell and this note.

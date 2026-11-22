@@ -6,11 +6,32 @@
       "title": "Commercial Telepaths",
       "kind": "ONGOING",
       "window": "ANY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "CARD", "controllerRelation": "ANY", "cardTypes": ["CHARACTER"] },
-      "conditions": [{ "type": "SOURCE_ROTATED" }],
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "ANY",
+        "cardTypes": [
+          "CHARACTER"
+        ]
+      },
+      "conditions": [
+        {
+          "type": "SOURCE_ROTATED"
+        }
+      ],
       "operations": [
-        { "primitive": "STAT_MODIFY", "params": { "stat": "DIPLOMACY", "amount": "HALF_PSI_ROUNDED_UP" } }
+        {
+          "primitive": "STAT_MODIFY",
+          "params": {
+            "stat": "DIPLOMACY",
+            "amount": "HALF_PSI_ROUNDED_UP"
+          }
+        }
       ],
       "duration": "WHILE_SOURCE_IN_PLAY",
       "stacking": "ADDITIVE",
@@ -18,7 +39,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:III/sustained-actions", "RB:III/ready-and-rotated-cards"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:III/sustained-actions",
+          "RB:III/ready-and-rotated-cards"
+        ],
         "textSha256": "a9f0a5c71f4f68bea804db408e32f16e60ff51bac23cd8d7699a208bba4df70e",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -29,11 +54,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_INTRIGUE",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "INTRIGUE", "amount": 3 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "INTRIGUE",
+            "amount": 3
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -41,7 +80,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "4a89369579d9a59fa40b59a6c2643e5e3751fe5aba15c6cf146ae8ecb5cec0ac",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -52,11 +95,24 @@
       "kind": "TRIGGERED",
       "window": "RESOLUTION",
       "trigger": "CONFLICT_TYPE_MILITARY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "CARD", "controllerRelation": "SELF", "cardTypes": ["FLEET"] },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "FLEET"
+        ]
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "UNROTATE_TARGET" }
+        {
+          "primitive": "UNROTATE_TARGET"
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -64,7 +120,12 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/resolution-round", "RB:III/ready-and-rotated-cards"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/resolution-round",
+          "RB:III/ready-and-rotated-cards"
+        ],
         "textSha256": "2216f5079047e0de00415a544787b04976fb31bc97de10bacc37883e45d0b3a0",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -75,11 +136,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_DIPLOMACY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "DIPLOMACY", "amount": 2 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "DIPLOMACY",
+            "amount": 2
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -87,7 +162,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "33328da8ba17053ad75f8d92c92a6ad2f49fb81f1c23af32d855cab98edbeba8",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -99,10 +178,22 @@
       "window": "RESOLUTION",
       "trigger": "CONFLICT_TYPE_DIPLOMACY",
       "requirements": [],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
-      "conditions": [{ "type": "CONTROLLER_WON_CONFLICT" }],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [
+        {
+          "type": "CONTROLLER_WON_CONFLICT"
+        }
+      ],
       "operations": [
-        { "primitive": "DRAW", "params": { "count": 1 } }
+        {
+          "primitive": "DRAW",
+          "params": {
+            "count": 1
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -110,7 +201,12 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:VI/triggered-effects", "RB:III/resolution-round", "RB:III/draw-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:VI/triggered-effects",
+          "RB:III/resolution-round",
+          "RB:III/draw-round"
+        ],
         "textSha256": "33328da8ba17053ad75f8d92c92a6ad2f49fb81f1c23af32d855cab98edbeba8",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -120,11 +216,24 @@
       "title": "Extended Contacts",
       "kind": "ONE_SHOT",
       "window": "ANY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "DRAW", "params": { "count": 1 } }
+        {
+          "primitive": "DRAW",
+          "params": {
+            "count": 1
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "REPLACING",
@@ -132,7 +241,10 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:III/draw-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:III/draw-round"
+        ],
         "textSha256": "3fe53c0f98aa7a966e86b6e174b550f9ac2d6f0c07631e5fb101f1bbcd990f14",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -142,11 +254,33 @@
       "title": "Extended Contacts",
       "kind": "ONE_SHOT",
       "window": "ANY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "CARD", "controllerRelation": "SELF", "cardTypes": ["CHARACTER"], "innerCircleOnly": true },
-      "conditions": [{ "type": "CONTROL_CHARACTERS", "amount": 3 }],
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "innerCircleOnly": true
+      },
+      "conditions": [
+        {
+          "type": "CONTROL_CHARACTERS",
+          "amount": 3
+        }
+      ],
       "operations": [
-        { "primitive": "DRAW", "params": { "count": 2 } }
+        {
+          "primitive": "DRAW",
+          "params": {
+            "count": 2
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "REPLACING",
@@ -154,7 +288,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:III/draw-round", "RB:VI/cumulative-effects"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:III/draw-round",
+          "RB:VI/cumulative-effects"
+        ],
         "textSha256": "3fe53c0f98aa7a966e86b6e174b550f9ac2d6f0c07631e5fb101f1bbcd990f14",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -164,11 +302,24 @@
       "title": "Government Opposition",
       "kind": "ONE_SHOT",
       "window": "ANY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "OPPONENT" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "OPPONENT"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "INFLUENCE_LOSE", "params": { "amount": 1 } }
+        {
+          "primitive": "INFLUENCE_LOSE",
+          "params": {
+            "amount": 1
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -176,7 +327,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:I/influence", "RB:II/influence-changes"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:I/influence",
+          "RB:II/influence-changes"
+        ],
         "textSha256": "4a43c68903defc255cdd6bdd92d72af0ab84275e6b723aebb8c1d95abafcc4d4",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -188,10 +343,18 @@
       "window": "READY",
       "trigger": "ROUND_START",
       "requirements": [],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "INFLUENCE_GAIN", "params": { "amount": 1 } }
+        {
+          "primitive": "INFLUENCE_GAIN",
+          "params": {
+            "amount": 1
+          }
+        }
       ],
       "duration": "WHILE_SOURCE_IN_PLAY",
       "stacking": "ADDITIVE",
@@ -199,7 +362,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:III/ready-round", "RB:I/influence"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:III/ready-round",
+          "RB:I/influence"
+        ],
         "textSha256": "cbcc37e8775f31086c65f9e8a69a723458b0054e32eb86f56a96a8d9705b6c9a",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -209,11 +376,21 @@
       "title": "ISN",
       "kind": "ONE_SHOT",
       "window": "ANY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "OPPONENT" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "OPPONENT"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "REVEAL_HAND" }
+        {
+          "primitive": "REVEAL_HAND"
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -221,7 +398,10 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:III/action-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:III/action-round"
+        ],
         "textSha256": "6e7c4ab808793579a3fd3f91e371f448e4dde4ffe4f5d133a57a3d0bd3715d7a",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -232,11 +412,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_MILITARY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "MILITARY", "amount": 3 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "MILITARY",
+            "amount": 3
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -244,7 +438,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "f5a84b2bb08c6c1ee098740f28ef26bb0c6eacfd6421e2971655c346a553b548",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -255,11 +453,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_PSI",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "PSI", "amount": 3 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "PSI",
+            "amount": 3
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -267,7 +479,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "3db929c24b16d2494c91455e887996815641d41491345579518ba16050a826f6",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -278,11 +494,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_INTRIGUE",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "INTRIGUE", "amount": 1 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "INTRIGUE",
+            "amount": 1
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -290,7 +520,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "3db929c24b16d2494c91455e887996815641d41491345579518ba16050a826f6",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -302,11 +536,26 @@
       "window": "ANY",
       "trigger": "ON_PLAY",
       "requirements": [],
-      "target": { "scope": "CARD", "controllerRelation": "SELF", "cardTypes": ["CHARACTER"], "innerCircleOnly": true },
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "innerCircleOnly": true
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "STAT_MODIFY", "params": { "stat": "LEADERSHIP", "amount": 1 } },
-        { "primitive": "DISCARD_SOURCE" }
+        {
+          "primitive": "STAT_MODIFY",
+          "params": {
+            "stat": "LEADERSHIP",
+            "amount": 1
+          }
+        },
+        {
+          "primitive": "DISCARD_SOURCE"
+        }
       ],
       "duration": "PERMANENT",
       "stacking": "ADDITIVE",
@@ -314,7 +563,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:VI/bonuses-and-blanking", "RB:VI/discards"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:VI/bonuses-and-blanking",
+          "RB:VI/discards"
+        ],
         "textSha256": "43c4c9e0176c44fdb420400d23d69af7c582cfa0aca82d0d7d1fd8c8af3a8578",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -325,12 +578,28 @@
       "kind": "TRIGGERED",
       "window": "RESOLUTION",
       "trigger": "CONFLICT_RESOLVED",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "ANY" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "ANY"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "VIEW_HAND" },
-        { "primitive": "DISCARD", "params": { "count": 1 }, "optional": true }
+        {
+          "primitive": "VIEW_HAND"
+        },
+        {
+          "primitive": "DISCARD",
+          "params": {
+            "count": 1
+          },
+          "optional": true
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -338,7 +607,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:III/resolution-round", "RB:VI/discards"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:III/resolution-round",
+          "RB:VI/discards"
+        ],
         "textSha256": "a30b394eecac32cd96cf4ef1e505140b994c9859953026979a8ad12d7811872e",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -348,11 +621,24 @@
       "title": "Rabble Rousers",
       "kind": "ONE_SHOT",
       "window": "ANY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "OPPONENT" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "OPPONENT"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "DISCARD", "params": { "count": 1 } }
+        {
+          "primitive": "DISCARD",
+          "params": {
+            "count": 1
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -360,7 +646,10 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:VI/discards"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:VI/discards"
+        ],
         "textSha256": "bb141e52b8228be01747b0c6a1ee04d7b679b15e70e706920bf97ac3b3509593",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -371,11 +660,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_MILITARY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "ANY", "amount": 3 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "ANY",
+            "amount": 3
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -383,7 +686,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "380c8627bc193ddbe0c15dab9373a6313af9d3d18303acba30ce3cb5d8852f47",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -394,11 +701,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_INTRIGUE",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "ANY", "amount": 3 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "ANY",
+            "amount": 3
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -406,7 +727,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "380c8627bc193ddbe0c15dab9373a6313af9d3d18303acba30ce3cb5d8852f47",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -416,11 +741,24 @@
       "title": "Rangers Surveillance",
       "kind": "ONE_SHOT",
       "window": "ANY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "ANY" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "ANY"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "REORDER_DRAW_PILE", "params": { "count": 5 } }
+        {
+          "primitive": "REORDER_DRAW_PILE",
+          "params": {
+            "count": 5
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -428,7 +766,10 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:III/draw-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:III/draw-round"
+        ],
         "textSha256": "8afb18daa2d42d59e42fd6250e3b53921f30a600d4c1a3d8ea567ed3a7f880b3",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -439,11 +780,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_INTRIGUE",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "INTRIGUE", "amount": 3 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "INTRIGUE",
+            "amount": 3
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -451,7 +806,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "bf8b2f0f7b9b9f05ff0260902f3af21220d64cedaf318d044032948041ddeee7",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -463,10 +822,25 @@
       "window": "RESOLUTION",
       "trigger": "CONFLICT_TYPE_INTRIGUE",
       "requirements": [],
-      "target": { "scope": "CARD", "controllerRelation": "OPPONENT", "cardTypes": ["CHARACTER"] },
-      "conditions": [{ "type": "CONTROLLER_WON_CONFLICT" }],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "OPPONENT",
+        "cardTypes": [
+          "CHARACTER"
+        ]
+      },
+      "conditions": [
+        {
+          "type": "CONTROLLER_WON_CONFLICT"
+        }
+      ],
       "operations": [
-        { "primitive": "ROTATE_TARGET", "params": { "count": 1 } }
+        {
+          "primitive": "ROTATE_TARGET",
+          "params": {
+            "count": 1
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -474,7 +848,12 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:VI/triggered-effects", "RB:III/resolution-round", "RB:III/ready-and-rotated-cards"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:VI/triggered-effects",
+          "RB:III/resolution-round",
+          "RB:III/ready-and-rotated-cards"
+        ],
         "textSha256": "bf8b2f0f7b9b9f05ff0260902f3af21220d64cedaf318d044032948041ddeee7",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -485,11 +864,24 @@
       "kind": "TRIGGERED",
       "window": "RESOLUTION",
       "trigger": "CONFLICT_TYPE_DIPLOMACY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "BESPOKE", "params": { "handler": "SPIN_DOCTORS_PERCEIVED_WINNER" } }
+        {
+          "primitive": "BESPOKE",
+          "params": {
+            "handler": "SPIN_DOCTORS_PERCEIVED_WINNER"
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -497,7 +889,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:VI/triggered-effects", "RB:I/influence"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:VI/triggered-effects",
+          "RB:I/influence"
+        ],
         "textSha256": "01fee10ff6afe40d20efc20c77a0860994be2600d50bd8b8c7e47849c5e6c26f",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -508,11 +904,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_MILITARY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "MILITARY", "amount": 2 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "MILITARY",
+            "amount": 2
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -520,7 +930,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "dd1a2649c532d3595d6d217c18560ad2503ab1d39bc5469e10ecb042a238f983",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -532,10 +946,22 @@
       "window": "RESOLUTION",
       "trigger": "CONFLICT_TYPE_MILITARY",
       "requirements": [],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
-      "conditions": [{ "type": "SOURCE_ROTATED" }],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
+      "conditions": [
+        {
+          "type": "SOURCE_ROTATED"
+        }
+      ],
       "operations": [
-        { "primitive": "DRAW", "params": { "count": 1 } }
+        {
+          "primitive": "DRAW",
+          "params": {
+            "count": 1
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -543,7 +969,12 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:VI/triggered-effects", "RB:III/resolution-round", "RB:III/draw-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:VI/triggered-effects",
+          "RB:III/resolution-round",
+          "RB:III/draw-round"
+        ],
         "textSha256": "dd1a2649c532d3595d6d217c18560ad2503ab1d39bc5469e10ecb042a238f983",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -554,11 +985,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_PSI",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "PSI", "amount": 3 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "PSI",
+            "amount": 3
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -566,7 +1011,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "14aeeeba4427b24740f3927f3888822b20fdbdc9a24a8b61fdda6dd578bc7502",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -578,10 +1027,22 @@
       "window": "RESOLUTION",
       "trigger": "CONFLICT_TYPE_PSI",
       "requirements": [],
-      "target": { "scope": "FACTION", "controllerRelation": "OPPONENT" },
-      "conditions": [{ "type": "CONTROLLER_WON_CONFLICT" }],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "OPPONENT"
+      },
+      "conditions": [
+        {
+          "type": "CONTROLLER_WON_CONFLICT"
+        }
+      ],
       "operations": [
-        { "primitive": "DISCARD", "params": { "count": 1 } }
+        {
+          "primitive": "DISCARD",
+          "params": {
+            "count": 1
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -589,7 +1050,12 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:VI/triggered-effects", "RB:III/resolution-round", "RB:VI/discards"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:VI/triggered-effects",
+          "RB:III/resolution-round",
+          "RB:VI/discards"
+        ],
         "textSha256": "14aeeeba4427b24740f3927f3888822b20fdbdc9a24a8b61fdda6dd578bc7502",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -601,10 +1067,30 @@
       "window": "READY",
       "trigger": "ROUND_START",
       "requirements": [],
-      "target": { "scope": "CARD", "controllerRelation": "SELF", "cardTypes": ["CHARACTER"], "races": ["CENTAURI"], "innerCircleOnly": true },
-      "conditions": [{ "type": "CONTROL_CHARACTERS", "amount": 2 }],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ],
+        "races": [
+          "CENTAURI"
+        ],
+        "innerCircleOnly": true
+      },
+      "conditions": [
+        {
+          "type": "CONTROL_CHARACTERS",
+          "amount": 2
+        }
+      ],
       "operations": [
-        { "primitive": "INFLUENCE_GAIN", "params": { "amount": 1 } }
+        {
+          "primitive": "INFLUENCE_GAIN",
+          "params": {
+            "amount": 1
+          }
+        }
       ],
       "duration": "WHILE_SOURCE_IN_PLAY",
       "stacking": "ADDITIVE",
@@ -612,7 +1098,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:III/ready-round", "RB:I/influence"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:III/ready-round",
+          "RB:I/influence"
+        ],
         "textSha256": "dd1d48fda21687c784293e39d04866ab149a9a5e7343d4bc022ee7937d591089",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -623,11 +1113,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_INTRIGUE",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "ANY", "amount": 2 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "ANY",
+            "amount": 2
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -635,7 +1139,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "ee1cd80d2abf55e3b8427b1bdba8c5196439436f901d7766c6b90f7bdc2233d7",
         "printingScope": "SINGLE_PRINTING"
       }
@@ -646,11 +1154,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_PSI",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "ANY", "amount": 2 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "ANY",
+            "amount": 2
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -658,7 +1180,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "ee1cd80d2abf55e3b8427b1bdba8c5196439436f901d7766c6b90f7bdc2233d7",
         "printingScope": "SINGLE_PRINTING"
       }
@@ -670,10 +1196,26 @@
       "window": "READY",
       "trigger": "ROUND_START",
       "requirements": [],
-      "target": { "scope": "CARD", "controllerRelation": "SELF", "cardTypes": ["CHARACTER"] },
-      "conditions": [{ "type": "DAMAGED_CHARACTERS_AT_MOST", "amount": 0 }],
+      "target": {
+        "scope": "CARD",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "CHARACTER"
+        ]
+      },
+      "conditions": [
+        {
+          "type": "DAMAGED_CHARACTERS_AT_MOST",
+          "amount": 0
+        }
+      ],
       "operations": [
-        { "primitive": "INFLUENCE_GAIN", "params": { "amount": 1 } }
+        {
+          "primitive": "INFLUENCE_GAIN",
+          "params": {
+            "amount": 1
+          }
+        }
       ],
       "duration": "WHILE_SOURCE_IN_PLAY",
       "stacking": "ADDITIVE",
@@ -681,7 +1223,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:III/ready-round", "RB:I/influence"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:III/ready-round",
+          "RB:I/influence"
+        ],
         "textSha256": "b8e540a36ee637b8c8d678d98e125b7e32317c949c43c335e951232e0cd75d5f",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -692,10 +1238,25 @@
       "kind": "ONGOING",
       "window": "ANY",
       "requirements": [],
-      "target": { "scope": "RACE", "controllerRelation": "SELF", "cardTypes": ["FLEET"], "races": ["MINBARI"] },
+      "target": {
+        "scope": "RACE",
+        "controllerRelation": "SELF",
+        "cardTypes": [
+          "FLEET"
+        ],
+        "races": [
+          "MINBARI"
+        ]
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "STAT_MODIFY", "params": { "stat": "MILITARY", "amount": 1 } }
+        {
+          "primitive": "STAT_MODIFY",
+          "params": {
+            "stat": "MILITARY",
+            "amount": 1
+          }
+        }
       ],
       "duration": "WHILE_SOURCE_IN_PLAY",
       "stacking": "ADDITIVE",
@@ -703,7 +1264,10 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/fleet-cards"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/fleet-cards"
+        ],
         "textSha256": "7da71ac5aa3ffb50dc1f0b2296622460224735e44adc9b9ed203753498ad0301",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -714,11 +1278,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_MILITARY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "MILITARY", "amount": 4 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "MILITARY",
+            "amount": 4
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -726,7 +1304,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "d202dfcdf2b123709e5e510eb8fff6c34f56304a251088c3b6bfd3de29d1abe1",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -737,11 +1319,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_DIPLOMACY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "ANY", "amount": 2 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "ANY",
+            "amount": 2
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -749,7 +1345,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "dfd73a4b745aa2b123269e69d81859820150386ef0fd8a782b0a34627dc8ad96",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -760,11 +1360,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_MILITARY",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "ANY", "amount": 2 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "ANY",
+            "amount": 2
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -772,7 +1386,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "dfd73a4b745aa2b123269e69d81859820150386ef0fd8a782b0a34627dc8ad96",
         "printingScope": "DELUXE_GOVERNS"
       }
@@ -783,11 +1401,25 @@
       "kind": "TRIGGERED",
       "window": "CONFLICT",
       "trigger": "CONFLICT_TYPE_INTRIGUE",
-      "requirements": [{ "type": "ROTATE_CARD", "amount": 1 }],
-      "target": { "scope": "FACTION", "controllerRelation": "SELF" },
+      "requirements": [
+        {
+          "type": "ROTATE_CARD",
+          "amount": 1
+        }
+      ],
+      "target": {
+        "scope": "FACTION",
+        "controllerRelation": "SELF"
+      },
       "conditions": [],
       "operations": [
-        { "primitive": "CONFLICT_BONUS", "params": { "stat": "INTRIGUE", "amount": 4 } }
+        {
+          "primitive": "CONFLICT_BONUS",
+          "params": {
+            "stat": "INTRIGUE",
+            "amount": 4
+          }
+        }
       ],
       "duration": "INSTANT",
       "stacking": "ADDITIVE",
@@ -795,7 +1427,11 @@
       "precedenceLayer": "CARD_TEXT",
       "sourceBinding": "NONE",
       "provenance": {
-        "ruleIds": ["RB:IV/group-cards", "RB:IV/type-of-conflict", "RB:III/conflict-round"],
+        "ruleIds": [
+          "RB:IV/group-cards",
+          "RB:IV/type-of-conflict",
+          "RB:III/conflict-round"
+        ],
         "textSha256": "c9a1e238468edb83a963522a3b8667469af6eaeda0579b20540fa4651a2c3454",
         "printingScope": "DELUXE_GOVERNS"
       }

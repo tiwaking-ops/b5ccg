@@ -1353,9 +1353,12 @@ public class HeadlessConformanceTest {
     /**
      * B5-0377: verify MEDIUM and HARD score the three agenda-lifecycle actions.
      * The scoring logic (B5-0364) reads agendaProximityScore for REPLACE and
-     * REVEAL (how close the board is to that agenda's own win condition), and
-     * scores DISCARD low (rarely voluntary — Majors cannot be discarded).
-     * This test covers all three types across both tiers.
+     * REVEAL (how close the board is to that agenda's own win condition).
+     * DISCARD_AGENDA is deliberately NEVER offered to the AI (B5-0248): the AI
+     * keeps the agenda it sponsors and changes agendas only via REPLACE_AGENDA;
+     * the human Discard Agenda action is a separate engine-side surface.
+     * This test covers REPLACE and REVEAL across both tiers, and pins the
+     * B5-0248 keep-the-minor contract when no replacement exists.
      */
     private static void testAgendaLifecycleAI() {
         System.out.println("AGL-AI (B5-0377): MEDIUM/HARD agenda lifecycle scoring");
@@ -1397,12 +1400,13 @@ public class HeadlessConformanceTest {
                 hBest.getType() == GameAction.Type.REPLACE_AGENDA
                 && hBest.getCard() == better);
 
-        // ── B: DISCARD_AGENDA — a minor agenda (cannot be replaced) with no
-        //    better agenda in hand. The only agenda action is DISCARD.
-        //    Setup: minor agenda in play, no hand agendas, influence high enough
-        //    to block Build Influence (rating >= 10 blocks). Both tiers score
-        //    DISCARD low (1 MEDIUM / 0.5 HARD) but it is the only non-pass
-        //    action, so it wins.
+        // ── B: B5-0248 — the AI KEEPS a minor agenda when no replacement
+        //    exists. DISCARD_AGENDA is never offered to the AI, so a minor
+        //    with no hand replacement is retained, not thrown away (the
+        //    playtest incident that motivated B5-0248). Setup: minor agenda
+        //    in play, no hand agendas, influence high enough to block Build
+        //    Influence (rating >= 10 blocks). The human Discard Agenda action
+        //    stays an engine-side surface (:719/:723) and is not tested here.
         Player p2 = player("AGLAIp2", Race.NARN);
         GameState st2 = state(p2, r);
         AgendaCard minor = agendaCard("AGLAImin", false, Loyalty.ANY);
@@ -1416,13 +1420,13 @@ public class HeadlessConformanceTest {
         AIPlayer hard2 = new AIPlayer(p2, AIDifficulty.HARD);
 
         GameAction mDisc = med2.chooseAction(st2, p2);
-        check("AGL-AI", "MEDIUM discards a minor when no replacement exists",
-                mDisc.getType() == GameAction.Type.DISCARD_AGENDA
-                && mDisc.getCard() == minor);
+        check("AGL-AI", "MEDIUM keeps a minor when no replacement exists",
+                mDisc.getType() != GameAction.Type.DISCARD_AGENDA
+                && p2.getAgenda() == minor);
         GameAction hDisc = hard2.chooseAction(st2, p2);
-        check("AGL-AI", "HARD discards a minor when no replacement exists",
-                hDisc.getType() == GameAction.Type.DISCARD_AGENDA
-                && hDisc.getCard() == minor);
+        check("AGL-AI", "HARD keeps a minor when no replacement exists",
+                hDisc.getType() != GameAction.Type.DISCARD_AGENDA
+                && p2.getAgenda() == minor);
 
         // ── C: REVEAL_AGENDA — a face-down hidden agenda in play. Revealing
         //    activates it (rulebook :520). Both tiers score it by proximity
@@ -7750,7 +7754,11 @@ public class HeadlessConformanceTest {
                 !anyGrp.isLimited() && anyGrp.isMultiple());
         anyGrp.setMultiple(false);
 
-        // 7. Data census: the shipped pools agree with the default.
+        // 7. Data census: the shipped pools agree with the default. The
+        //    printed premiere file restores the printed text of group_observers
+        //    and group_interstellar_corporation, so exactly those two carry
+        //    the printed rules keyword "Multiple" and no other premiere group
+        //    does.
         List<Card> grpPool = null;
         try {
             grpPool = DeckLoader.loadFromResource("/cards/premiere.json");
@@ -7758,15 +7766,22 @@ public class HeadlessConformanceTest {
             check("GRP", "premiere resource loads for the group census", false);
             return;
         }
-        int groups = 0, multipleWords = 0;
+        int groups = 0;
+        int multipleWords = 0;
+        List<String> multipleIds = new ArrayList<String>();
         for (int i = 0; i < grpPool.size(); i++) {
             Card c = grpPool.get(i);
             if (!(c instanceof GroupCard)) continue;
             groups++;
-            if (c.getText() != null && c.getText().indexOf("Multiple") >= 0) multipleWords++;
+            if (c.getText() != null && c.getText().indexOf("Multiple") >= 0) {
+                multipleWords++;
+                multipleIds.add(c.getId());
+            }
         }
-        check("GRP", "shipped pools carry groups and none declares Multiple",
-                groups > 0 && multipleWords == 0);
+        check("GRP", "shipped pools carry groups and exactly the two printed Multiple groups declare Multiple",
+                groups > 0 && multipleWords == 2
+                        && multipleIds.contains("group_interstellar_corporation")
+                        && multipleIds.contains("group_observers"));
     }
 
     // ── B5-2287: deck-builder rules, reachable headlessly ─────────────────────

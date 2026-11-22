@@ -1,0 +1,7 @@
+Title: Urza Jaddo
+Cost: 5 / 1 / 4
+Type: Centauri Character
+Keywords: (none)
+Text: The Centauri player loses 1 power for each 3 Shadow Marks in his faction while Urza Jaddo is in play.
+Flavor: "How fitting you should die with a song on your ips." -- Urza Jaddo, in a surprise greeting to Londo Mollari
+Position/Mark: 10

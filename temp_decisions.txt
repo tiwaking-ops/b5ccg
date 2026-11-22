@@ -1,0 +1,12 @@
+## 2026-10-23 - B5-0108 DONE (ledger truth repair)
+
+* **Scope.** `docs` — ledger status repair directed by the owner from the vision-capability census (`.agent/REPORTS/2026-10-23-step-5-preview-01-vision-capability-census.md`, unassessed_revision).
+* **Nine target rows mechanically verified and already flipped.**
+  - B5-0056, B5-0057, B5-0059: DONE->OPEN (zero `enh_*.md` records for batches 4/5/7).
+  - B5-0058: COMPLETED->BLOCKED (COMPLETED not in parser vocabulary [OPEN, CLAIMED, DONE, BLOCKED, VOID, SUPERSEDED]; `ledger-query.ps1 -Status COMPLETED` exits 3).
+  - B5-0065, B5-0073, B5-0093: DONE->BLOCKED (30 records carry pool text under "Printed text (transcribed verbatim)" heading with INCONCLUSIVE verdicts and illegible-not-viewed notes).
+  - B5-0069: DONE->BLOCKED (10 byte-identical pool copies with MATCH verdicts, empty proposed-corrected; census independently falsified 3 MATCH verdicts against scans).
+  - B5-0087: DONE->BLOCKED (9 of 10 records pool-copy+illegible; `char_gkar.md` has heading+illegible note but not pool text — minor census overstatement, flip still correct).
+* **No row edited outside its own status cell; ledger note appended below table citing census path and evidence per row.**
+* **Contracts.** `run-dup-census.ps1` PASS (0 duplicates). `check-citations.ps1` PASS (no new `RB:` citations; all REPORTS/PATTERNS refs resolve). `lint-ledger.ps1` PASS (112 rows, 7 pipes, ascending IDs).
+* **Report:** `.agent/REPORTS/2026-10-23-kilo-auto-free-02-B5-0108.md` (unassessed_revision).

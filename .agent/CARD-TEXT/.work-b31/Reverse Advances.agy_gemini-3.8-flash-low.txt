@@ -1,0 +1,14 @@
+TITLE: Reverse Advances
+TYPE LINE: Lost Aftermath
+PRINTED NUMBERS: NONE
+PRINTED TRAITS: Lost Aftermath
+RULES TEXT: Discard one aftermath that targets
+a card in another player's faction,
+or that targets his faction as a whole.
+(Discard this aftermath after play.)
+FLAVOUR TEXT: Ambassadors should take care as to how they behave in public.
+If unprotected among the common folk,
+they may find themselves under assault from those with a grudge,
+or even someone who just seeks notoriety.
+QUALIFIERS: NONE
+ILLEGIBLE REGIONS: NONE

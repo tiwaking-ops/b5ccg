@@ -113,7 +113,7 @@
     "faction": "CENTAURI",
     "set": "DELUXE",
     "imageKey": "lady_ladira",
-    "text": "Lady Ladira is a seer and prophetess. When she arrives on Babylon 5, she is struck by a compelling vision \u00e2\u20ac\u201d the station's future destruction. She warns that this future may be avoided, but cannot say how.",
+    "text": "Lady Ladira is a seer and prophetess. When she arrives on Babylon 5, she is struck by a compelling vision â€” the station's future destruction. She warns that this future may be avoided, but cannot say how.",
     "traits": [
       "Seeress"
     ],
@@ -348,7 +348,7 @@
     "faction": "HUMAN",
     "set": "DELUXE",
     "imageKey": "human_captain",
-    "text": "",
+    "text": "None printed. The rules zone between the trait line and the divider is empty on this scan.\n\nFlavour text (the small block below the divider, verbatim, line breaks as printed):\nMany Earth Alliance officers were killed during the Earth-Minbari War.\nMany of those who survived were deeply affected.\nEarthForce has promoted many officers\nto command rank since the war,\nbut not all of them are highly experienced.",
     "traits": [
       "Multiple"
     ],
@@ -640,7 +640,7 @@
     "faction": "MINBARI",
     "set": "DELUXE",
     "imageKey": "minbari_captain",
-    "text": "Warrior Caste. Multiple.",
+    "text": "",
     "traits": [
       "Warrior Caste",
       "Multiple"
@@ -723,7 +723,7 @@
     "faction": "MINBARI",
     "set": "DELUXE",
     "imageKey": "shal_mayan",
-    "text": "Rotate Shal and apply 5 influence to ready a rotated Inner Circle character. The effect of that character's action is not cancelled. If the character participated in a conflict, he cannot participate in that same conflict.",
+    "text": "Rotate Shal and apply 5 influence to ready a rotated Inner Circle character. The effect of that character's action is not cancelled.\nIf the character participated in a conflict, he cannot participate in that same conflict.",
     "traits": [
       "Religious Caste"
     ],
@@ -876,7 +876,7 @@
     "faction": "NARN",
     "set": "DELUXE",
     "imageKey": "khamak",
-    "text": "Narn Character. Representative of the Kha'Ri. Cannot become an Inner Circle character. Rotate to reduce the cost of the next Narn character you sponsor this turn by 2. Your influence rating is increased by +1 while you control Kha'Mak.",
+    "text": "",
     "diplomacy": 8,
     "intrigue": 3,
     "psi": 0,
@@ -910,7 +910,7 @@
     "faction": "NARN",
     "set": "DELUXE",
     "imageKey": "natoth",
-    "text": "Narn Ambassador's Assistant. Na'Toth may replace Ko'Dath.",
+    "text": "Na'Toth may replace Ko'Dath.",
     "diplomacy": 3,
     "intrigue": 1,
     "psi": 0,
@@ -967,7 +967,7 @@
     "faction": "NARN",
     "set": "DELUXE",
     "imageKey": "narn_captain",
-    "text": "Having survived a century of Centauri occupation, the Narn military have become fierce and aggressive warriors. Expect a Narn captain to be extremely loyal to his people, and to be willing to sacrifice himself and his ship to protect Narn civilians.",
+    "text": "",
     "traits": [
       "Multiple"
     ],
@@ -1752,7 +1752,7 @@
     "faction": "NARN",
     "set": "DELUXE",
     "imageKey": "strike_fleet",
-    "text": "Nam warships are formidable opponents. They are roughly equal in technology to the Humans and Centauri, and certainly superior to lesser powers such as the Drazi, the Pak'ma'ra, or the Brakiri.",
+    "text": "Narn warships are formidable opponents. They are roughly equal in technology to the Humans and Centauri, and certainly superior to lesser powers such as the Drazi, the Pak'ma'ra, or the Brakiri.",
     "traits": [
       "Multiple"
     ],
@@ -2136,7 +2136,7 @@
     "imageKey": "affirmation_of_power",
     "text": "If successful, you and Babylon 5 each gain 1 influence. If the conflict succeeds by 10 or more, you and Babylon 5 each gain an additional influence. If the conflict fails, you and Babylon 5 each lose 1 influence.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2152,7 +2152,7 @@
     "imageKey": "alliance",
     "text": "Target another race with whom you have a mutual tension of 1 and no Alliance. If successful, there is a state of Alliance between your two races. You each gain +1 influence for each 5 influence your ally has. If your two races ever go to war, the state of Alliance ends and you each lose 1 influence for each 5 influence your ally has.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2169,7 +2169,7 @@
     "imageKey": "attacking_pawns",
     "text": "Your ambassador gains a Doom Mark. Target another player's supporting character. If you succeed by 5 or more, discard the target character. If you succeed by 10 or more, gain +1 influence.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2186,7 +2186,7 @@
     "imageKey": "bio_weapon_discovery",
     "text": "Target one fleet you control. If you win by 5 or more, this conflict becomes a fleet enhancement for that fleet. During each ready round, place a bio-weapon token on the fleet. The target fleet gains +1 Military for each bio-weapon token to a maximum of +5. If you lose by 5 or more, discard one supporting or non-ambassador Inner Circle character.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 3,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2203,7 +2203,7 @@
     "imageKey": "black_market",
     "text": "Your ambassador gains a Doom Mark. If successful, this card becomes a faction enhancement which reduces the cost for you to play or sponsor any card by 1 for each Inner Circle character you rotate when playing the card (including the sponsor).",
     "conflictType": "INTRIGUE",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2219,7 +2219,7 @@
     "imageKey": "blockade",
     "text": "Target one race with whom you have a tension of 4 or 5. If successful, reduce the influence rating of all factions of the target race to the level at which they began the turn (to a minimum of 10). Those factions cannot gain any more influence this turn, and this conflict is returned to your hand.",
     "conflictType": "MILITARY",
-    "influenceReward": 3,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true,
@@ -2243,7 +2243,7 @@
     "imageKey": "border_raid",
     "text": "Target another faction. Only the following cards can participate in this conflict: One fleet from you and your target, and leaders for those fleets. If this conflict is uncontested, the target loses 1 influence. If you win by 5 or more, gain +1 influence. Tensions between your two races increase by 1.",
     "conflictType": "MILITARY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true,
@@ -2267,7 +2267,7 @@
     "imageKey": "campaign_for_support",
     "text": "Any player may be supported in this conflict. Whichever player generates the highest total gains an influence bonus on the next turn equal to the amount by which he exceeded the next highest total. This influence may only be applied to sponsor a new character, and it does not count as power.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2283,7 +2283,7 @@
     "imageKey": "compatible_goals",
     "text": "If this conflict succeeds by 5 or more, this card becomes an aftermath targeting your ambassador. Your ambassador may sponsor characters from any race whose ambassador is not in play at 2 less influence cost.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2299,7 +2299,7 @@
     "imageKey": "complete_support",
     "text": "Each character of your race gains +1 Diplomacy while this conflict is being resolved. If this conflict succeeds by at least five times your unrest, alter one of your tensions to any level you desire.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "mustTakeSide": true
     }
@@ -2315,7 +2315,7 @@
     "imageKey": "condemn_deportations",
     "text": "Target another race. If this conflict is successful, the tensions of all races toward the target race increase by 1. If any race was already at 5 tension toward the target race when this tension increase occurred, each faction of the target race loses 1 influence.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2332,7 +2332,7 @@
     "imageKey": "consolidated_position",
     "text": "Only members of your race may participate in this conflict. If the conflict is uncontested and support exceeds at least your unrest times 5, this card becomes an aftermath targeting your ambassador. While in effect, no other player may play aftermath cards targeting your ambassador.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 3,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR"
     }
@@ -2348,7 +2348,7 @@
     "imageKey": "court_the_rebellious",
     "text": "If you win the conflict by 5 or more, this conflict becomes a faction enhancement for you which, when you sponsor a character loyal to a race besides your own, reduces the character's cost by his race's unrest.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2364,7 +2364,7 @@
     "imageKey": "crusade",
     "text": "If successful, Babylon 5 gains +1 influence and this conflict is returned to your hand.",
     "conflictType": "MILITARY",
-    "influenceReward": 3,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL",
       "cardTypes": [
@@ -2387,7 +2387,7 @@
     "imageKey": "demonstrative_victory",
     "text": "Any player may be supported in this conflict. Any player who generates a total of 10 or more below the highest generated total may not gain more than 1 influence per turn for the rest of the game. If any player suffers this effect, the conflict becomes a global aftermath affecting their factions. This effect is negated for any player if his homeworld is in play.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 3,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2403,7 +2403,7 @@
     "imageKey": "establish_base",
     "text": "If any fleet attacks occur during this conflict, Babylon 5 loses 2 influence. If successful, this conflict becomes a faction enhancement for you. While in play, your fleets gain +1 Military, and gain an additional +1 Military while you are the target of a Military conflict.",
     "conflictType": "MILITARY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL",
       "cardTypes": [
@@ -2426,7 +2426,7 @@
     "imageKey": "extreme_sanction",
     "text": "Your ambassador gains a Doom Mark. Target a supporting character of another faction. If successful, apply influence equal to the target character's cost. Remove the character from play. (If limited, no copy of that character can reenter play).",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2443,7 +2443,7 @@
     "imageKey": "gunboat_diplomacy",
     "text": "Target another race. If successful, players of that race lose 1 influence, and you gain +1 influence if you win by 5-9, or +2 influence if you win by 10 or more. If unsuccessful, exchange recipients of these effects. If one or more fleet attacks occur, Babylon 5 loses 1 influence and all players' tensions grow by 1 toward the race of the fleet that first attacked.",
     "conflictType": "MILITARY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true,
@@ -2467,7 +2467,7 @@
     "imageKey": "hate_crime",
     "text": "Target another player's supporting character. For each 5 strength by which this conflict succeeds, Babylon 5 loses 1 influence. If you succeed by 10 or more, discard target supporting character.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2484,7 +2484,7 @@
     "imageKey": "humanitarian_aid",
     "text": "Target a race that was the target of a won war conflict last turn. If successful, Babylon 5 gains +2 influence, and each faction of the target race gains +1 influence.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2501,7 +2501,7 @@
     "imageKey": "hunter_prey",
     "text": "If successful, this card becomes a faction enhancement which you can rotate to apply 2 Intrigue support or opposition to any Intrigue conflict.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2517,7 +2517,7 @@
     "imageKey": "loss_of_support",
     "text": "Target a player who has an unrest of 3 or more. If successful, the target must discard one group of your choice.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2534,7 +2534,7 @@
     "imageKey": "muddy_the_waters",
     "text": "If successful, this card becomes a faction enhancement for you. While in play, at the end of each conflict round, you may exchange the conflict card you played (if any) with one from your hand.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2550,7 +2550,7 @@
     "imageKey": "nakalen_feeder",
     "text": "Any player may be supported in this conflict. Whichever player generates the lowest total must return one supporting character to his hand, or demote an Inner Circle character to a supporting character. If there is a tie for the lowest total, all tied players must do so.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2566,7 +2566,7 @@
     "imageKey": "neutrality_treaty",
     "text": "Target another race with whom you have no state of Neutrality. Characters of your two races apply double diplomacy during resolution. If successful, there is a state of Neutrality between your two races. Characters and fleets of your races cannot attack each other. Any player of your two races may cancel the state of Neutrality during any draw round.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2583,7 +2583,7 @@
     "imageKey": "non_aggression_pact",
     "text": "Target 2 races with mutual tensions of 2 or less not in a state of Non-Aggression. If successful, there is a state of Non-Aggression between the two races, and Babylon 5 gains +1 influence. Factions of the two races cannot target each other with Military conflicts, and fleets of the two races cannot attack each other. The Non-Aggression state ends if either race's tension toward the other is at 4 or more.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2600,7 +2600,7 @@
     "imageKey": "non_aligned_support",
     "text": "There must be no Non-Aligned player and you must have a Destiny Mark to initiate this conflict. If successful, end the effect of any previous Non-Aligned Support conflict, and the League of Non-Aligned Worlds will vote as you dictate for any Babylon 5 vote if the result of the vote is a tie.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2616,7 +2616,7 @@
     "imageKey": "parliament_of_dreams",
     "text": "If successful, Babylon 5 gains +1 influence. For each 10 points by which this conflict succeeds, characters and fleets cannot attack for one turn.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2632,7 +2632,7 @@
     "imageKey": "peacekeeping",
     "text": "Target two players at war. Add half of Babylon 5's influence as support to this conflict (round up). If you succeed, the war ends and both participants lose 2 influence. If you fail, you and Babylon 5 each lose 2 influence.",
     "conflictType": "MILITARY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true,
@@ -2656,7 +2656,7 @@
     "imageKey": "precision_strike",
     "text": "Requires 3 Shadow Marks to play. Target one player. If successful, look at one player's hand and, for each 5 points by which this conflict succeeded, discard one card of your choice.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2673,7 +2673,7 @@
     "imageKey": "psi_attack",
     "text": "Target another player's non-ambassador character. The first character you rotate to support this conflict must have a Psi rating of 5 or higher. If successful, the target character is rotated if ready. You may sustain with your initial character. If you do so, the target cannot ready while you sustain.",
     "conflictType": "PSI",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true,
@@ -2697,7 +2697,7 @@
     "imageKey": "psi_interrogation",
     "text": "If you do not support with at least one character with Psi above 0, this conflict fails. Psi may be used as Intrigue in this conflict. If successful, reveal all hidden agendas besides your own.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2713,7 +2713,7 @@
     "imageKey": "purge_the_disloyal",
     "text": "If successful, reduce your unrest by 1 and force another player to discard one supporting character of your race.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2729,7 +2729,7 @@
     "imageKey": "raid_shipping",
     "text": "Babylon 5 loses 1 influence. Target one race toward whom you have a tension of at least 3. If successful, factions of the target race lose 1 influence. There is an additional Intrigue conflict. If you do not succeed at the Intrigue conflict, all players' tensions toward your race increase by 1.",
     "conflictType": "MILITARY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true,
@@ -2753,7 +2753,7 @@
     "imageKey": "rally_the_people",
     "text": "Requires a Destiny Mark for you to initiate this conflict. Each player may only play this conflict once per game. Only characters of your race may participate in this conflict. For each 15 points by which this conflict succeeds, gain +1 influence.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 3,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR",
       "cardTypes": [
@@ -2772,7 +2772,7 @@
     "imageKey": "saber_rattling",
     "text": "Military may be used to support or oppose this conflict. Target a player. If successful, you gain +1 influence and the target increases his tension toward all players who supported the conflict by 1. If unsuccessful, the target gains +1 influence.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2813,7 +2813,7 @@
     "imageKey": "shadow_assault",
     "text": "Requires three Shadow Marks to play. Target a location controlled by a player of another race. Shadows support the conflict with strength equal to Shadow influence. If successful, you may discard the location, or you may rotate one fleet to start a war against the location's owner and you capture the location.",
     "conflictType": "MILITARY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true,
@@ -2837,7 +2837,7 @@
     "imageKey": "sleeper_personality",
     "text": "Initiates both an Intrigue and a Psi conflict targeting one Inner Circle character who is not an ambassador. If both conflicts are successful, the target is demoted to a supporting character. In addition, if you win the Psi conflict by 10 or more, the target becomes your supporting character until he is discarded.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true,
@@ -2861,7 +2861,7 @@
     "imageKey": "sponsor_rebels",
     "text": "Target one location. Apply the location's Military divided by 5 as opposition. If successful, the location is neutralized, and takes severe damage equal to the amount by which the conflict succeeds. The location heals as an Inner Circle character until unneutralized. If you fail, your ambassador gains 2 Doom Marks.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2878,7 +2878,7 @@
     "imageKey": "stop_hostilities",
     "text": "Target two players at war. If this conflict succeeds, hold a Babylon 5 vote. If the vote passes, and if each player's influence is lower than Babylon 5's influence, the war ends. If the conflict succeeds by 10 or more, the players' tensions toward each other drop by 1.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2895,7 +2895,7 @@
     "imageKey": "technological_espionage",
     "text": "Target one race. If successful, this card becomes a faction enhancement for you. This enhancement causes each of your races to inflict +1 damage when attacking or being attacked by fleets of the target race. You may have one Technological Espionage enhancement for each race. In addition, if you win by 10 or more, gain +1 influence.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2912,7 +2912,7 @@
     "imageKey": "telepathic_scan",
     "text": "Target another player. If successful, the target player must show you a number of random cards from his hand equal to the base Psi score of the character you first rotated to support the conflict (up to his entire hand). Select and discard one of the cards.",
     "conflictType": "PSI",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true,
@@ -2932,7 +2932,7 @@
     "imageKey": "temptations",
     "text": "Target a supporting character. If you succeed by 5 or more, this conflict becomes a character enhancement on the target. The target's owner must apply the character's influence cost each turn during the draw round or discard him. Discard this card if the character is promoted to an Inner Circle character.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true,
@@ -2956,7 +2956,7 @@
     "imageKey": "terrorist_bombings",
     "text": "Any player may be supported in this conflict. The ambassadors belonging to the players with the two lowest generated totals take damage equal to the difference between their individual totals and the highest individual total. If there is a tie for second lowest total, all tied players' ambassadors also take damage.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "ALL"
     }
@@ -2972,7 +2972,7 @@
     "imageKey": "test_their_mettle",
     "text": "Target a faction of another race. Characters of your two races apply double Diplomacy during resolution. Your target may choose (at initiation to allow Military to support and oppose this conflict. If successful, gain +1 influence, and if you win by 5 or more your target loses 1 influence. If unsuccessful, exchange recipients of these effects.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 1,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -2989,7 +2989,7 @@
     "imageKey": "trade_pact",
     "text": "Target another race with whom you have a mutual tension of 3 or less and no Free Trade state. Characters of your two races apply double Diplomacy during resolution. If successful, there exists a state of Free Trade between your two races. While this is in effect, factions of your two races each have +1 influence rating.",
     "conflictType": "DIPLOMACY",
-    "influenceReward": 2,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true
@@ -3006,7 +3006,7 @@
     "imageKey": "witness_protection",
     "text": "Target one supporting character in another player's discard pile. If you succeed by at least that character's influence cost, bring the target into play as a supporting character for you.",
     "conflictType": "INTRIGUE",
-    "influenceReward": 3,
+    "influenceReward": 0,
     "participation": {
       "players": "INITIATOR_TARGET",
       "requiresTarget": true,
@@ -3201,7 +3201,7 @@
     "faction": "ANY",
     "set": "DELUXE",
     "imageKey": "prophecy",
-    "text": "Must be sponsored by a seeress. Target character gains a Destiny Mark and a Doom Mark.",
+    "text": "Must be sponsored by a seeress.\nTarget character gains a Destiny Mark and a Doom Mark.",
     "diplomacyBonus": 0,
     "intrigueBonus": 0,
     "psiBonus": 1,
@@ -3218,7 +3218,7 @@
     "faction": "ANY",
     "set": "DELUXE",
     "imageKey": "psi_bodyguard",
-    "text": "Target a character you control with Psi greater than 0. The target character may use half his Psi skill, rounded up, as if it were Intrigue to oppose an Intrigue conflict targeting any of your characters.",
+    "text": "Target a character you control with Psi greater than 0. The target character may\nuse half his Psi skill, rounded up, as if it\nwere Intrigue to oppose an Intrigue conflict\ntargeting any of your characters.",
     "diplomacyBonus": 0,
     "intrigueBonus": 0,
     "psiBonus": 2,
@@ -3561,7 +3561,7 @@
     "faction": "ANY",
     "set": "DELUXE",
     "imageKey": "fleet_support_base",
-    "text": "Target one of your locations. Rotate this enhancement to repair up to 4 total points of damage from any combination of fleets you control.",
+    "text": "Target one of your locations.\nRotate this enhancement to repair\nup to 4 total points of damage\nfrom any combination of fleets you control.",
     "diplomacyBonus": 0,
     "intrigueBonus": 0,
     "psiBonus": 0,
@@ -3872,7 +3872,7 @@
     "faction": "ANY",
     "set": "DELUXE",
     "imageKey": "declaration_of_war",
-    "text": "Requires a tension of 5 toward the target race. Rotate your ambassador. Your race and the target race are at war."
+    "text": "Requires a tension of 5\ntoward the target race.\nRotate your ambassador.\nYour race and the target race are at war."
   },
   {
     "id": "de_event_defame_ambassador",
@@ -3927,7 +3927,7 @@
     "faction": "ANY",
     "set": "DELUXE",
     "imageKey": "early_warning",
-    "text": "Rotate a character with 2 or more Vorlon Marks. Apply the Vorlon's influence as opposition to a target Intrigue conflict. The Vorlons then gain +1 influence."
+    "text": "Rotate a character with\n2 or more Vorlon Marks.\nApply the Vorlon's influence\nas opposition to a target Intrigue conflict.\nThe Vorlons then gain +1 influence."
   },
   {
     "id": "de_event_emergency_military_aid",
@@ -3982,7 +3982,7 @@
     "faction": "ANY",
     "set": "DELUXE",
     "imageKey": "for_the_good_of_all",
-    "text": "For each of your characters or fleets that is neutralized this turn, and for each Destiny Mark you have, you gain +2 influence to use on the next turn only. This influence does not count toward power."
+    "text": "```\nFor each of your characters or fleets\nthat is neutralized this turn,\nand for each Destiny Mark you have,\nyou gain +2 influence to use\non the next turn only.\nThis influence does not count toward power.\n```"
   },
   {
     "id": "de_event_forces_collide",
@@ -4004,7 +4004,7 @@
     "faction": "ANY",
     "set": "DELUXE",
     "imageKey": "hidden_knowledge",
-    "text": "Requires 2 Vorlon Marks to play. Apply up to 5 influence per player. You may look at a number of cards from the top of each player's deck equal to the amount of influence you applied for that player. Replace the cards in any order you desire."
+    "text": "```\nRequires 2 Vorlon Marks to play.\nApply up to 5 influence per player.\nYou may look at a number of cards from the top of\neach player's deck equal to the amount of influence\nyou applied for that player.\nReplace the cards in any order you desire.\n```"
   },
   {
     "id": "de_event_hire_raiders",
@@ -4400,7 +4400,7 @@
     "faction": "ANY",
     "set": "DELUXE",
     "imageKey": "support_babylon5",
-    "text": "Rotate your ambassador. Hold a Babylon 5 vote. Babylon 5 gains +1 influence for each yes vote. If the vote passes, Babylon 5 gains +1 additional influence."
+    "text": "Rotate your ambassador.\nHold a Babylon 5 vote.\nBabylon 5 gains +1 influence for each yes vote.\nIf the vote passes,\nBabylon 5 gains +1 additional influence."
   },
   {
     "id": "de_event_the_opposition_rises",
@@ -4422,7 +4422,7 @@
     "faction": "ANY",
     "set": "DELUXE",
     "imageKey": "the_price_of_power",
-    "text": "Target a player. He must discard a character he controls or he does not gain any influence from conflicts this turn."
+    "text": "Target a player.\nHe must discard a character he controls\nor he does not gain any influence\nfrom conflicts this turn."
   },
   {
     "id": "de_event_trade_windfall",
@@ -4466,7 +4466,7 @@
     "faction": "ANY",
     "set": "DELUXE",
     "imageKey": "victory_in_my_grasp",
-    "text": "Rotate your ambassador. Increase all your fleets' Military ratings by +1 for each Destiny Mark your ambassador has for the rest of the turn."
+    "text": "Rotate your ambassador.\nIncrease all your fleets' Military ratings\nby +1 for each Destiny Mark your ambassador\nhas for the rest of the turn."
   },
   {
     "id": "de_event_vorlon_rescue",
@@ -4521,7 +4521,7 @@
     "faction": "ANY",
     "set": "DELUXE",
     "imageKey": "you_are_not_ready",
-    "text": "Requires 3 Vorlon Marks to play. Discard 1 conflict in play. It does not resolve. The Vorlons gain 2 influence."
+    "text": "Requires 3 Vorlon Marks to play.\nDiscard 1 conflict in play.\nIt does not resolve.\nThe Vorlons gain 2 influence."
   },
   {
     "id": "de_event_you_know_my_reputation",
@@ -4532,7 +4532,7 @@
     "faction": "ANY",
     "set": "DELUXE",
     "imageKey": "you_know_my_reputation",
-    "text": "For the rest of the turn, your ambassador gains Diplomacy equal to his Destiny Marks, Shadow Marks and Vorlon Marks, plus 1 per fleet you rotate when playing this card."
+    "text": "For the rest of the turn, your ambassador\ngains Diplomacy equal to his Destiny Marks,\nShadow Marks and Vorlon Marks, plus 1 per\nfleet you rotate when playing this card."
   },
   {
     "id": "de_am_approval_of_the_grey",
@@ -5574,7 +5574,7 @@
     "faction": "CENTAURI",
     "set": "DELUXE",
     "imageKey": "ragesh_iii",
-    "text": "Location's Military may only be used to oppose conflicts targeting this location. Rotate Ragesh III as an action to add a construction token to this card. Each time you sponsor a card, remove all construction tokens from Ragesh III. Each token removed reduces the cost for you to sponsor that card by 1 (to a minimum cost of 0).",
+    "text": "Location's Military may only be used to oppose conflicts targeting this location.\nRotate Ragesh III as an action to add a construction token to this card.\nEach time you sponsor a card, remove all construction tokens from Ragesh III.\nEach token removed reduces the cost for you to sponsor that card by 1 (to a minimum cost of 0).",
     "influencePerRound": 1,
     "cost": 6
   },
@@ -5626,7 +5626,7 @@
     "faction": "NARN",
     "set": "DELUXE",
     "imageKey": "quadrant_14",
-    "text": "> Location's Military may only be used to oppose conflicts targeting this location. > Rotate Quadrant 14 as an action to add a construction token to this card. Each time you sponsor a fleet, remove all construction tokens from Quadrant 14. Each token removed reduces the cost for you to sponsor that fleet by 2 (to a minimum cost of 0).",
+    "text": "> Location's Military may only be used to oppose conflicts targeting this location.\n> Rotate Quadrant 14 as an action to add a construction token to this card. Each time you sponsor a fleet, remove all construction tokens from Quadrant 14. Each token removed reduces the cost for you to sponsor that fleet by 2 (to a minimum cost of 0).",
     "influencePerRound": 1,
     "cost": 6
   },

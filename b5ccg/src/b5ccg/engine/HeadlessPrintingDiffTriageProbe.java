@@ -89,7 +89,6 @@ public class HeadlessPrintingDiffTriageProbe {
     private static final String[][] VANILLA_NO_TABLE = {
         {"char_centauri_agent",    "de_char_centauri_agent",    "Centauri Agent"},
         {"char_centauri_aide",     "de_char_centauri_aide",     "Centauri Aide"},
-        {"char_centauri_captain",  "de_char_centauri_captain",  "Centauri Captain"},
     };
 
     public static void main(String[] args) {

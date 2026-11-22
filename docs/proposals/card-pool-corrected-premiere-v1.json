@@ -1,0 +1,83 @@
+{
+  "cards": [
+    {
+      "id": "char_jeffrey_sinclair",
+      "title": "Jeffrey Sinclair",
+      "type": "CHARACTER",
+      "subtype": "CHARACTER_HUMAN",
+      "rarity": "FIXED",
+      "faction": "HUMAN",
+      "set": "PREMIERE",
+      "imageKey": "jeffrey_sinclair",
+      "text": "Rotate Jeffrey Sinclair to prevent the Minbari tension toward the Humans from increasing for the rest of the turn.",
+      "diplomacy": 4,
+      "intrigue": 0,
+      "psi": 0,
+      "leadership": 3,
+      "isAmbassador": true,
+      "traits": [
+        "Starting Human Ambassador"
+      ]
+    },
+    {
+      "id": "char_gkar",
+      "title": "G'Kar",
+      "type": "CHARACTER",
+      "subtype": "CHARACTER_NARN",
+      "rarity": "FIXED",
+      "faction": "NARN",
+      "set": "PREMIERE",
+      "imageKey": "gkar",
+      "text": "Starting Narn Ambassador. Member of the Kha'Ri. G'Kar gains +2 Intrigue while he is the target of an Intrigue conflict.",
+      "diplomacy": 4,
+      "intrigue": 5,
+      "psi": 0,
+      "leadership": 3,
+      "isAmbassador": true,
+      "traits": [
+        "Kha'Ri",
+        "Ambassador"
+      ]
+    },
+    {
+      "id": "char_delenn",
+      "title": "Delenn",
+      "type": "CHARACTER",
+      "subtype": "CHARACTER_MINBARI",
+      "rarity": "FIXED",
+      "faction": "MINBARI",
+      "set": "PREMIERE",
+      "imageKey": "delenn",
+      "text": "Minbari Starting Ambassador. Grey Council Member. Religious Caste.",
+      "diplomacy": 6,
+      "intrigue": 0,
+      "psi": 0,
+      "leadership": 3,
+      "isAmbassador": true,
+      "traits": [
+        "Minbari Starting Ambassador",
+        "Grey Council Member",
+        "Religious Caste"
+      ]
+    },
+    {
+      "id": "char_londo_mollari",
+      "title": "Londo Mollari",
+      "type": "CHARACTER",
+      "subtype": "CHARACTER_CENTAURI",
+      "rarity": "FIXED",
+      "faction": "CENTAURI",
+      "set": "PREMIERE",
+      "imageKey": "londo_mollari",
+      "text": "Centauri Starting Ambassador. If Londo gains a weapon enhancement, he gains a Strife Mark.",
+      "diplomacy": 4,
+      "intrigue": 4,
+      "psi": 0,
+      "leadership": 4,
+      "isAmbassador": true,
+      "traits": [
+        "Centauri Starting Ambassador"
+      ]
+    }
+  ]
+}

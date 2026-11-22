@@ -1,0 +1,15 @@
+TITLE: Repairing the Past
+TYPE LINE: Won Aftermath
+PRINTED NUMBERS: NONE
+PRINTED TRAITS: NONE
+RULES TEXT: Discard one aftermath
+that targets a card in your faction,
+or that targets your faction as a whole.
+(Discard this aftermath after play.)
+FLAVOUR TEXT: I believed your people capable only of murder and pain.
+But apparently there is still a spark of decency in your genetic code...
+I never thought I would be saying this, Mollari, but:
+To the health of your Emperor!"
+— GKar to Londo
+QUALIFIERS: NONE
+ILLEGIBLE REGIONS: NONE

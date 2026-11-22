@@ -1,0 +1,22 @@
+TITLE: Michael Garibaldi
+TYPE_LINE: Human Character
+BADGES: top-left-ramp,two-glyph,03 ; bottom-right,orange,8
+IDENTITY-UNRESOLVED: ramp/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Michael Garibaldi's Intrigue is doubled
+while he is opposing an Intrigue conflict
+or while he is attacked.
+
+Michael Garibaldi may use
+his Intrigue as Diplomacy.
+
+FLAVOUR_TEXT:
+Michael Garibaldi is Babylon 5's Security Chief.
+He was appointed by Sinclair, whom he'd met on Mars.
+Sinclair hired him for the job over
+the protest of EarthGov. He has excellent investigative
+instincts that sometimes lead him into danger.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible.

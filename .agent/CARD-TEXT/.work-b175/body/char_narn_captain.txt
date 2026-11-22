@@ -1,0 +1,6 @@
+Title: Narn Captain
+Cost: 3
+Type: Narn Character
+Keywords: Multiple.
+Text: Having survived a century of Centauri occupation, the Narn military have become fierce and aggressive warriors. Expect a Narn captain to be extremely loyal to his people, and to be willing to sacrifice himself and his ship to protect Narn civilians.
+Position/Mark: 4

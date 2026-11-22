@@ -451,11 +451,15 @@ public class RulesEngine {
         return new SponsorCost(recruitCost(p, ch), true, false);
     }
 
-    /** True when p may recruit ch from hand now: the card is in hand and
-     *  the faction can apply its influence cost (rulebook: "apply the
-     *  required influence cost ... or this action may not be performed"). */
+    /** True when p may recruit ch from hand now: the card is in hand, a ready
+     *  Inner Circle member exists to rotate (recruitment is the Sponsor action
+     *  for characters — rulebook :657 "Any character in the Inner Circle may
+     *  rotate to bring a new supporting Character ... into play"), and the
+     *  faction can apply its influence cost (rulebook: "apply the required
+     *  influence cost ... or this action may not be performed"). */
     public boolean canRecruit(Player p, CharacterCard ch) {
         if (ch == null || !p.getHand().contains(ch)) return false;
+        if (!hasReadySponsor(p)) return false;
         return p.getAppliedPool() >= sponsorCost(p, ch).getAmount();
     }
 
@@ -509,7 +513,23 @@ public class RulesEngine {
         if (c instanceof GroupCard) {
             return groupSponsorshipCost((GroupCard) c);
         }
+        // B5-0270: Drigo - "You may play character enhancements on Drigo at -2
+        // influence cost." The discount is conditional on the target, so it can
+        // only be applied where the target is known: an EnhancementCard carrying
+        // an explicit target of char_drigo. Without a target this is full price.
+        if (c instanceof EnhancementCard) {
+            int listed = Math.max(0, c.getCost() - p.getSponsorDiscount());
+            return Math.max(0, listed - enhancementCostReduction(p, (EnhancementCard) c));
+        }
         return Math.max(0, c.getCost() - p.getSponsorDiscount());
+    }
+
+    /** B5-0270: influence reduction a printed clause grants on this
+     *  enhancement. Currently only Drigo's character-enhancement clause, and
+     *  only when the enhancement names him as its target. */
+    public int enhancementCostReduction(Player p, EnhancementCard enh) {
+        if (enh == null || !enh.hasExplicitTarget()) return 0;
+        return CardEffects.drigoEnhancementDiscount(enh.getTargetCardId());
     }
 
     /** The listed cost before any assistant discount, for the consumption
@@ -518,16 +538,27 @@ public class RulesEngine {
         return (c == null) ? 0 : Math.max(0, c.getCost());
     }
 
+    /** First unrotated, unneutralized Inner Circle character able to sponsor,
+     *  or null when p has none — rulebook :657 "Any character in the Inner
+     *  Circle may rotate to bring a new supporting [card] into play". The
+     *  ambassador counts as an Inner Circle member (rulebook :488). Used by
+     *  the controller to name the member a sponsorship rotates; callers with
+     *  a gate guarantee (canRecruit/canSponsorAgenda/canSponsorCard) may take
+     *  the result non-null. */
+    public CharacterCard readySponsor(Player p) {
+        if (p == null) return null;
+        for (CharacterCard ic : p.getInnerCircle()) {
+            if (!ic.isRotated() && ic.canActAfterNeutralization()) return ic;
+        }
+        return null;
+    }
+
     /** True when p has an unrotated, unneutralized Inner Circle character able
      *  to sponsor — rulebook :657 "Any character in the Inner Circle may
      *  rotate to bring a new supporting [card] into play". The ambassador counts
      *  as an Inner Circle member (rulebook :488). */
     public boolean hasReadySponsor(Player p) {
-        if (p == null) return false;
-        for (CharacterCard ic : p.getInnerCircle()) {
-            if (!ic.isRotated() && ic.canActAfterNeutralization()) return true;
-        }
-        return false;
+        return readySponsor(p) != null;
     }
 
     /**
@@ -614,15 +645,18 @@ public class RulesEngine {
     // ── Agenda lifecycle (B5-0364; rulebook :520/:719, B5-0345 Tier-1 #3) ───
 
     /**
-     * Sponsor legality (one-major rule, rulebook :520 "sponsor a new one if
-     * your faction does not currently have an agenda card in play"; row scope
-     * = this gate only — the :719 sponsor ROTATION cost is a pre-existing
-     * gap recorded for a later task). Race playability stays with the
-     * offer layers (AI gate) as today.
+     * Sponsor legality: one-major rule, rulebook :520 "sponsor a new one if
+     * your faction does not currently have an agenda card in play", AND a
+     * ready Inner Circle member to rotate — :723 "To bring a new agenda into
+     * play requires you to rotate a character of your Inner Circle". Both
+     * halves gate the PLAY_CARD agenda offer (human Play button and AI
+     * buildLegalActions) and the generic play path, so a legal sponsor always
+     * has a member to rotate. Race playability stays with the offer layers
+     * (AI gate) as today.
      */
     public boolean canSponsorAgenda(Player p, AgendaCard ag) {
         if (p == null || ag == null) return false;
-        return p.getAgenda() == null;
+        return p.getAgenda() == null && hasReadySponsor(p);
     }
 
     /** Discard (:719 "considered an action"; :522 Major agendas cannot be
@@ -728,7 +762,44 @@ public class RulesEngine {
                   + " (support=" + conflict.supportTotal()
                   + ", opposition=" + conflict.oppositionTotal() + ")");
 
-        winner.gainInfluence(conflict.getInfluenceReward());
+        // MARGIN_REWARD enforcement: the flat getInfluenceReward() path grants
+        // 0 for cards whose influenceReward is 0 (the probe card's reward is
+        // paid from its printed MARGIN_REWARD tiers instead). Compute the
+        // winner's margin over the strongest opponent and award the printed
+        // reward (0 below 5, +1 for 5-9, +2 for 10 or more).
+        int winnerTotal = winVal;
+        int strongestOpposition = 0;
+        for (Player p : conflict.getParticipants()) {
+            if (p != winner && totals.containsKey(p)) {
+                strongestOpposition = Math.max(strongestOpposition, totals.get(p));
+            }
+        }
+        int margin = winnerTotal - strongestOpposition;
+        // B5-0279: margin tiers apply only to a card that prints a MARGIN_REWARD
+        // clause. A cardless conflict (war, deck-out) has no card to read and no
+        // printed tiers, so it keeps the flat path - and must not dereference a
+        // null getCard() (the NPE that failed HeadlessConformanceTest and
+        // HeadlessWarConflictProbe on 2026-11-21).
+        ConflictCard conflictCard = conflict.getCard();
+        int reward;
+        if (conflictCard != null
+                && CardEffects.printsClause(conflictCard.getId(), CardEffects.ClauseKind.MARGIN_REWARD)) {
+            reward = CardEffects.marginReward(conflictCard.getId(), margin);
+        } else {
+            reward = conflict.getInfluenceReward();
+        }
+        winner.gainInfluence(reward);
+
+         // B5-0281 (surface 1): TARGET_RACE_INFLUENCE_LOSS on success - players of
+         // the target race each lose N influence. Contested success only.
+         if (winner == conflict.getInitiator() && conflictCard != null
+                 && conflict.getTarget() != null) {
+             int trl = CardEffects.clauseMagnitude(conflictCard.getId(),
+                     CardEffects.ClauseKind.TARGET_RACE_INFLUENCE_LOSS);
+             if (trl > 0) {
+                 state.applyRaceJointInfluenceLoss(conflict.getTarget(), trl);
+             }
+         }
 
         for (Player p : conflict.getParticipants()) {
             for (Card c : conflict.getCommittedCards(p)) {
@@ -792,6 +863,29 @@ public class RulesEngine {
         }
         if (primaryLoser != null) {
             CardEffects.applyConflictOutcome(state, conflict, winner, primaryLoser);
+        }
+
+        // B5-0251: the printed uncontested clause ("If this conflict is
+        // uncontested, the target loses N influence" - Border Raid 1,
+        // Limited Strike 2, per .agent/CARD-TEXT/). The B5-1923 loser path
+        // above cannot carry it: with no opposers the target never joined,
+        // so primaryLoser is null and applyConflictOutcome never runs.
+        // Uncontested is oppositionTotal() == 0, the same reading the crown
+        // escape hatch above uses. Joint loss via applyRaceJointInfluenceLoss
+        // keeps the B5-0691 UNIFIED-race behaviour byte-identical with the
+        // standard loser penalties.
+        if (!conflict.isWarConflict() && conflict.getCard() != null
+                && conflict.getOpposers().isEmpty()
+                && conflict.getTarget() != null) {
+            Integer uncontested = CardEffects.uncontestedTargetInfluenceLoss(
+                    conflict.getCard().getId());
+            if (uncontested != null) {
+                state.applyRaceJointInfluenceLoss(conflict.getTarget(),
+                        uncontested.intValue());
+                state.log(conflict.getTarget().getName() + " loses "
+                        + uncontested + " influence (uncontested "
+                        + conflict.getCard().getTitle() + ").");
+            }
         }
 
         // B5-2251: an agenda in play that grants a Diplomacy-win bonus pays it
@@ -1727,6 +1821,42 @@ public class RulesEngine {
     /** Overload for action-round joins (requireAction = true). */
     public boolean canJoinConflict(Player p, Conflict conflict) {
         return canJoinConflict(p, conflict, true);
+    }
+
+    /**
+     * B5-0271: true when p holds at least one card this conflict accepts as a
+     * first commit — a ready, face-up card that Conflict.canCommitCard passes.
+     *
+     * <p>This is the term the human join window was missing. Before this row,
+     * GameController opened the window on canJoinConflict alone (a
+     * player-eligibility test, not a card test), while the UI's join controls
+     * additionally required a committable card (MainWindow.hasValidJoinCard).
+     * A seat that was eligible but held no committable card — G'Kar's
+     * FLEET-only Limited Strike against a seat with no fleets, reported in
+     * playtest 2026-11-14 — got a window the UI refused to light: the picker,
+     * its Force Continue escape hatch and the toolbar Pass all stayed dark,
+     * and the Resolution round could never end. The window-open gate and the
+     * UI gate now read this one predicate, so they cannot drift again.
+     *
+     * <p>Conflict.canCommitCard is the single source of truth for the
+     * card-kind/quota/fleetSubtypes filters and the leaders-alongside rule.
+     * Rotation is checked here: committing rotates the card, so a rotated
+     * card cannot commit. The pools mirror what a join can commit (fleets;
+     * Inner Circle and Supporting Role characters — the ambassador sits in
+     * the Inner Circle in a real game, and executeJoinConflict's ambassador
+     * fallback is itself gated by canCommitCard).
+     */
+    public boolean hasCommittableJoinCard(Player p, Conflict conflict) {
+        if (p == null || conflict == null) return false;
+        List<Card> pool = new ArrayList<Card>();
+        pool.addAll(p.getFleets());
+        pool.addAll(p.getInnerCircle());
+        pool.addAll(p.getSupportingRole());
+        for (Card c : pool) {
+            if (c.isRotated() || c.isFaceDown()) continue;
+            if (conflict.canCommitCard(p, c)) return true;
+        }
+        return false;
     }
 
     /** Adds p to the given side of the active conflict, commits the chosen card

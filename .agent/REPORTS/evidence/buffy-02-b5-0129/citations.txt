@@ -1,0 +1,45 @@
+[B5-1925] sources  : 2
+[B5-1925]   C:\temp\projects\b5ccg\.agent\TASK_LEDGER.md
+[B5-1925]   C:\temp\projects\b5ccg\docs\DECISIONS.md
+[B5-1925] refs scanned: 133
+[B5-1925] skipped: 0 glob, 1 lossy (? or NTFS-illegal char, unresolvable by construction)
+
+[WP-18b] rule index: C:\temp\projects\b5ccg\docs\RULE_INDEX.md (87 rows, lines 1-1236)
+[WP-18b] RB: refs scanned: 65
+[WP-18b] legacy RB:<line> resolved by range: 0
+[WP-18b] unresolved RB: refs: 6
+
+[B5-1925] PASS: every resolvable REPORTS/PATTERNS citation resolves to a file on disk.
+
+[WP-18b] FAIL: 6 unresolved RB: citation(s).
+
+  docs/DECISIONS.md:2997
+    ref    : RB:IV/targeting-conflicts
+    reason : not in docs/RULE_INDEX.md (same division: RB:IV, RB:IV/status-tracker-card, RB:IV/character-cards)
+    context: the B5 CCG rulings corpus. `RB:IV/targeting-conflicts` and
+
+  docs/DECISIONS.md:3003
+    ref    : RB:III/conflict-participation
+    reason : not in docs/RULE_INDEX.md (same division: RB:III, RB:III/overview, RB:III/narrating-the-story)
+    context: player-facing summary only.** `RB:III/conflict-participation` defines the
+
+  docs/DECISIONS.md:3061
+    ref    : RB:IV/targeting-conflicts
+    reason : not in docs/RULE_INDEX.md (same division: RB:IV, RB:IV/status-tracker-card, RB:IV/character-cards)
+    context: printed mechanic. `RB:IV/targeting-conflicts` and
+
+  docs/DECISIONS.md:3076
+    ref    : RB:III/conflict-participation
+    reason : not in docs/RULE_INDEX.md (same division: RB:III, RB:III/overview, RB:III/narrating-the-story)
+    context: machine-checked source.** `RB:III/conflict-participation` makes the
+
+  docs/DECISIONS.md:3151
+    ref    : RB:IV/targeting-conflicts
+    reason : not in docs/RULE_INDEX.md (same division: RB:IV, RB:IV/status-tracker-card, RB:IV/character-cards)
+    context: Influence."` ž4). `RB:IV/targeting-conflicts` and `RB:III/conflict-round` scope each conflict
+
+  docs/DECISIONS.md:3166
+    ref    : RB:III/conflict-participation
+    reason : not in docs/RULE_INDEX.md (same division: RB:III, RB:III/overview, RB:III/narrating-the-story)
+    context: textengine-effect divergences are now *explicit* and escalated.** `RB:III/conflict-participation`
+

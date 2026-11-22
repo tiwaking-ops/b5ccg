@@ -1,0 +1,13 @@
+TITLE: Retribution
+TYPE LINE: Won Aftermath
+PRINTED NUMBERS: 1 attached to damage in rules text
+PRINTED TRAITS: NONE
+RULES TEXT: Target participant character takes 1 damage
+for each Inner Circle character you control
+who is not neutralized.
+(Discard this aftermath after play.)
+FLAVOUR TEXT: "It is Shon'Kar, the blood oath...
+Now our vengeance is at hand."
+—Na'Toth
+QUALIFIERS: NONE
+ILLEGIBLE REGIONS: NONE

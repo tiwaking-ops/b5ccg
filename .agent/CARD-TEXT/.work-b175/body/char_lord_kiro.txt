@@ -1,0 +1,20 @@
+TITLE: Lord Kiro
+TYPE_LINE: Centauri Character
+BADGES: top-left-ramp-upper,two-glyph,05 ; top-left-ramp-middle,two-glyph,03 ; top-left-ramp-lower,two-glyph,04 ; bottom-right,orange,10
+IDENTITY-UNRESOLVED: three ramps/orb not labelled; digits recorded as printed.
+TRAITS: none printed
+RULES_TEXT:
+Rotate and discard Lord Kiro
+to go through your deck, find The Eye,
+and play it on your ambassador for no cost,
+then shuffle your deck.
+
+FLAVOUR_TEXT:
+Lord Kiro dreams of one day being Emperor.
+He hopes to obtain the Eye, the oldest symbol
+of Centauri nobility, to make his claim to the throne.
+His aunt, Lady Ladira, has prophesied
+he will one day be killed by shadows.
+
+ILLEGIBLE: NONE
+METHOD: native session image input, single read of full scan, no crop; all legible. Note: red sigil icon left of flavour block, noted.

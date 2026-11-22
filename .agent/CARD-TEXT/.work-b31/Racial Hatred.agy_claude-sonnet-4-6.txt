@@ -1,0 +1,16 @@
+TITLE: Racial Hatred
+TYPE LINE: Lost Aftermath
+PRINTED NUMBERS: 4 (unrest threshold); 130 (years, in flavour text)
+PRINTED TRAITS: NONE
+RULES TEXT: Target player must have
+an unrest of 4 or more.
+Player must discard all characters he has in
+play who are not loyal to his ambassador's
+race, and may not sponsor any more.
+FLAVOUR TEXT: The blood feud between the Narns and
+the Centauri goes back over 130 years,
+to when the Centauri invaded and colonized the Narn homeworld.
+Both sides swear that affairs can only be
+settled with the extermination of the other
+QUALIFIERS: NONE
+ILLEGIBLE REGIONS: Flavour text — the final line(s) are cut off at the bottom of the card and not fully visible

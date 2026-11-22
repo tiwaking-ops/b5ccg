@@ -1,0 +1,21 @@
+# CITATION_BASELINE - unresolved RB: citations tolerated by the ratchet.
+#
+# Baseline rule, AGENTS.md section 4: the gate carries failures that predate
+# the change. This file listed the citations that lived in DECISIONS entries
+# written before RULE_INDEX.md existed.
+#
+# .agent/tools/test-citation-ratchet.ps1 fails if the count rises above the
+# count line, or if any file|ref pair below appears that is not already listed
+# (so swapping one broken citation for another cannot keep the total level).
+#
+# This list may only shrink. When a citation is fixed, delete its line and
+# lower the count. Never add a line to silence a new violation.
+#
+# Captured 2026-11-06 (B5-0233) at count|18.
+# Emptied 2026-11-06 (B5-0234): all 18 were repaired in place, not excused --
+# 12 retargeted to the index row for the same concept, 3 folded into
+# RB:IV/type-of-conflict, 1 reworded so it no longer quotes the invalid token,
+# and 2 retired as unresolvable. check-citations.ps1 now reports 0 unresolved
+# across 112 refs scanned, so the ratchet baseline is 0: any new unresolvable
+# citation is a breach from here, which is what the ratchet was for.
+count|0
