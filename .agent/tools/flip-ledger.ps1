@@ -39,6 +39,16 @@
      agent_id equals -AgentId is exempt, and any other agent's claim blocks.
      This is a deliberate widening of a guard that, before defect 1, could
      never fire at all.
+
+  6. NOTHING CREATED THE R2 REPORT-DISCIPLINE ARTIFACT. B5-0309.
+     `test-report-required.ps1` (B5-0186) fails R2 when
+     `.agent/RESCUE/ledger-backup-<yyyy-MM-dd>.json` is absent for the
+     ledger's mtime date, and before this change a repository-wide search
+     found that checker as the ONLY reference to the file: nothing wrote it.
+     Every ledger write therefore needed the artifact made by hand, and a
+     session that forgot turned the NEXT gate red on R2 - measured
+     2026-11-28 on B5-0308, where it cost a full gate cycle to find. The
+     write section now creates it, once per day, from the pre-flip ledger.
 #>
 [CmdletBinding()]
 param(
@@ -297,4 +307,35 @@ Copy-Item $LedgerPath "$BackupDir\TASK_LEDGER.$ts.bak"
 $lines[$lineIdx] = $newLine
 $newContent = $lines -join "`r`n"
 [System.IO.File]::WriteAllText($LedgerPath, $newContent, (New-Object System.Text.UTF8Encoding($false)))
+
+# --- B5-0309: create the R2 report-discipline artifact --------------------
+# test-report-required.ps1 (B5-0186) fails R2 when
+# .agent/RESCUE/ledger-backup-<yyyy-MM-dd>.json is absent for the ledger's
+# mtime date. Before this block NOTHING in the repository created that file -
+# the checker was its only reference - so every ledger write needed the
+# artifact made by hand, and a session that forgot turned the NEXT gate red on
+# R2 (measured 2026-11-28 on B5-0308).
+#
+# Three properties, each one a B5-0309 acceptance clause:
+#   * the date comes from the LEDGER's own LastWriteTimeUtc, not from the wall
+#     clock, so the name is exactly the one R2 computes and the two cannot
+#     drift apart;
+#   * the content is the PRE-flip ledger, taken from the .bak written above,
+#     so the artifact is a backup of the state the flip changed rather than of
+#     the state it produced;
+#   * it is written ONCE per day and never overwritten, so a second flip the
+#     same day leaves a single byte-identical file: it cannot be duplicated
+#     and cannot be corrupted by a later flip.
+#
+# The directory is derived from the LEDGER's location, not from -BackupDir:
+# the artifact belongs to the ledger it backs up, and this keeps a fixture
+# ledger's artifact inside the fixture instead of the real .agent/RESCUE.
+$rescueDir = Join-Path (Split-Path -Parent $LedgerPath) 'RESCUE'
+$rescueDate = (Get-Item -LiteralPath $LedgerPath).LastWriteTimeUtc.Date.ToString('yyyy-MM-dd')
+$rescuePath = Join-Path $rescueDir "ledger-backup-$rescueDate.json"
+if (-not (Test-Path -LiteralPath $rescuePath)) {
+    if (-not (Test-Path -LiteralPath $rescueDir)) { New-Item -ItemType Directory -Path $rescueDir | Out-Null }
+    Copy-Item -LiteralPath (Join-Path $BackupDir "TASK_LEDGER.$ts.bak") -Destination $rescuePath
+    Write-Output "  + rescue backup $rescuePath (pre-flip ledger, $rescueDate)"
+}
 Write-Output "flipped $Id -> $NewStatus (backup $BackupDir)"

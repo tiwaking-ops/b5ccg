@@ -59,7 +59,7 @@ Checked and not a difference:
   "cost": null,
   "text": "Target one character. If you win the conflict, that character suffers damage equal to the amount by which you won the conflict. If you fail, your ambassador gains a Doom Mark.",
   "conflictType": "INTRIGUE",
-  "influenceReward": 2,
+  "influenceReward": 0,
   "traits": []
 }
 ```

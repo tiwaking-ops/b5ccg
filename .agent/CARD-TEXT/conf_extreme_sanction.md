@@ -59,7 +59,7 @@ Checked and not a difference:
   "cost": null,
   "text": "Your ambassador gains a Doom Mark. Target a supporting character of another faction. If successful, apply influence equal to the target character's cost. Remove the character from play. (If limited, no copy of that character can reenter play).",
   "conflictType": "DIPLOMACY",
-  "influenceReward": 2,
+  "influenceReward": 0,
   "traits": []
 }
 ```

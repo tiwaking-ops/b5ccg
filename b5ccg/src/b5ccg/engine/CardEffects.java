@@ -79,6 +79,12 @@ public final class CardEffects {
             "you gain +1 influence if you win by 5-9, or +2 influence if you win by 10 or more.");
         clause("conf_gunboat_diplomacy", ClauseKind.TARGET_RACE_INFLUENCE_LOSS, 1,
             "If successful, players of that race lose 1 influence");
+        // B5-0281: the two surfaces landed by that row, printed text from the
+        // designated SoT (authoritative-premiere-card-data.json).
+        clause("conf_gunboat_diplomacy", ClauseKind.SWAP_ON_FAIL, 1,
+            "If unsuccessful, exchange recipients of these effects");
+        clause("conf_gunboat_diplomacy", ClauseKind.FLEET_ATTACK_CONSEQUENCE, 1,
+            "If one or more fleet attacks occur, Babylon 5 loses 1 influence and all players' tensions grow by 1 toward the race of the fleet that first attacked");
 
         // B5-0301: AGENDA_WIN batch, printed text from the designated SoT.
         clause("agenda_a_rising_power", ClauseKind.STAT_MODIFIER, 5,
@@ -965,6 +971,20 @@ public final class CardEffects {
      * Applies loser penalties / winner steal for a resolved conflict card.
      * Called after the winner's influence reward. winner != loser.
      */
+    /** B5-0281: the race of the fleet that first attacked in this conflict, or
+     *  null when no committed fleet carries a named race. Commitment order is
+     *  iteration order over the participant's committed cards. */
+    private static Race firstFleetAttackerRace(Conflict conflict) {
+        for (Player q : conflict.getParticipants()) {
+            for (Card c : conflict.getCommittedCards(q)) {
+                if (c instanceof FleetCard) {
+                    Race r = c.getLoyalty() == null ? null : c.getLoyalty().toRace();
+                    if (r != null) return r;
+                }
+            }
+        }
+        return null;
+    }
     public static void applyConflictOutcome(GameState state, Conflict conflict,
                                             Player winner, Player loser) {
         // B5-0366/0376: war conflicts have card == null (no ConflictCard);
@@ -1004,6 +1024,38 @@ public final class CardEffects {
                 winner.gainInfluence(amount);
                 state.log(winner.getName() + " steals " + amount + " influence from "
                         + loser.getName() + " (" + conflict.getCard().getTitle() + ").");
+            }
+        }
+        // B5-0281 (surface 2): SWAP_ON_FAIL - on an unsuccessful conflict the
+        // recipients of these effects are exchanged. Registered on
+        // conf_gunboat_diplomacy: the influence reward the loser would have
+        // received is paid to the winner instead.
+        if (printsClause(id, ClauseKind.SWAP_ON_FAIL)) {
+            int swapReward = conflict.getInfluenceReward();
+            if (swapReward > 0) {
+                state.applyRaceJointInfluenceLoss(loser, swapReward);
+                winner.gainInfluence(swapReward);
+                state.log(winner.getName() + " gains " + swapReward
+                        + " influence (SWAP_ON_FAIL, "
+                        + conflict.getCard().getTitle() + ").");
+            }
+        }
+
+        // B5-0281 (surface 3): FLEET_ATTACK_CONSEQUENCE - one or more fleet
+        // attacks occurred: Babylon 5 loses 1 influence and all players' tensions
+        // grow by 1 toward the race of the fleet that first attacked.
+        if (printsClause(id, ClauseKind.FLEET_ATTACK_CONSEQUENCE)) {
+            Race firstAttacker = firstFleetAttackerRace(conflict);
+            if (firstAttacker != null) {
+                state.getStation().loseInfluence(1);
+                for (Player q : conflict.getParticipants()) {
+                    if (q.getRace() != null && q.getRace() != firstAttacker) {
+                        state.raiseTension(q.getRace(), firstAttacker, 1);
+                    }
+                }
+                state.log("FLEET_ATTACK_CONSEQUENCE: Babylon 5 loses 1 influence"
+                        + " and tensions grow toward " + firstAttacker + " ("
+                        + conflict.getCard().getTitle() + ").");
             }
         }
 

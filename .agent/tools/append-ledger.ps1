@@ -55,6 +55,16 @@
     2  ledger missing or unreadable
     3  -VerifyOnly found the row already present
 
+  B5-0309: a VERIFIED landing also creates the R2 report-discipline artifact
+  (`.agent/RESCUE/ledger-backup-<yyyy-MM-dd>.json`, once per day, an exact
+  pre-append copy) next to the ledger. `test-report-required.ps1` (B5-0186)
+  fails R2 when that file is absent for the ledger's mtime date, and before this
+  change nothing in the repository created it - the checker was its only
+  reference - so every ledger write needed it made by hand and a session that
+  forgot turned the NEXT gate red on R2 (measured 2026-11-28 on B5-0308). A
+  clobbered attempt creates nothing: the artifact is written only after the
+  re-read proves the row landed.
+
 .PARAMETER Row          The full row text, pipes included. One row.
 .PARAMETER LedgerPath   Ledger to append to. Default <repo>/.agent/TASK_LEDGER.md
 .PARAMETER VerifyOnly   Report whether the row's id is already present. Writes nothing.
@@ -213,6 +223,39 @@ function Get-IdCount {
     return ([regex]::Matches($Text, ('(?m)^\|+\s*' + [regex]::Escape($Id) + '\s*\|'))).Count
 }
 
+function Write-RescueBackup {
+    <#
+      B5-0309. Create the R2 report-discipline artifact next to the ledger.
+
+      `test-report-required.ps1` (B5-0186) fails R2 when
+      `.agent/RESCUE/ledger-backup-<yyyy-MM-dd>.json` is absent for the ledger's
+      mtime date. Before B5-0309 a repository-wide search found that checker as
+      the ONLY reference to the file - nothing wrote it - so every ledger write
+      needed the artifact made by hand, and a session that forgot turned the
+      NEXT gate red on R2 (measured 2026-11-28 on B5-0308).
+
+      Three properties, each one a B5-0309 acceptance clause:
+        * the date comes from the LEDGER's own LastWriteTimeUtc, not the wall
+          clock, so the name is exactly the one R2 computes;
+        * the content is the PRE-append ledger, passed in as bytes by the caller
+          (Get-LedgerState's Text has the BOM stripped, so the bytes are used
+          instead and the copy is exact);
+        * it is written ONCE per day and never overwritten, so a second append
+          the same day leaves one byte-identical file.
+
+      The directory is derived from the LEDGER's location, not from a fixed
+      `.agent/RESCUE`, so a fixture ledger's artifact stays inside the fixture.
+    #>
+    param([string]$LedgerPath, [byte[]]$PreBytes)
+    $rescueDir = Join-Path (Split-Path -Parent $LedgerPath) 'RESCUE'
+    $rescueDate = (Get-Item -LiteralPath $LedgerPath).LastWriteTimeUtc.Date.ToString('yyyy-MM-dd')
+    $rescuePath = Join-Path $rescueDir "ledger-backup-$rescueDate.json"
+    if (Test-Path -LiteralPath $rescuePath) { return }
+    if (-not (Test-Path -LiteralPath $rescueDir)) { New-Item -ItemType Directory -Path $rescueDir | Out-Null }
+    [System.IO.File]::WriteAllBytes($rescuePath, $PreBytes)
+    Write-Output ("            + rescue backup {0} (pre-append ledger, {1})" -f $rescuePath, $rescueDate)
+}
+
 # =================================================================================
 if ($SelfTest) {
     $fail = 0
@@ -301,8 +344,41 @@ if ($SelfTest) {
         ($e6 -ne 0 -and -not (Get-IdCount ([System.IO.File]::ReadAllText($realPath)) 'B5-9001')) `
         ("exit=" + $e6 + " and B5-9001 absent from the real ledger=" + (-not (Get-IdCount ([System.IO.File]::ReadAllText($realPath)) 'B5-9001')) + " -- a test hook that could destroy the canonical file is not a test hook")
 
+    # T7 B5-0309 -- the R2 report-discipline artifact is created by the tool.
+    # test-report-required.ps1 fails R2 when ledger-backup-<date>.json is absent
+    # for the ledger's mtime date; before B5-0309 nothing wrote it.
+    $good2 = '| B5-9002 | OPEN | a second seeded row | scope-x | - | - |'
+    $L7 = New-FixtureLedger 'rescue.json.md'
+    $pre7 = [System.IO.File]::ReadAllBytes($L7)
+    $e7 = Run-Append $L7 $good
+    $rescueDir7 = Join-Path (Split-Path -Parent $L7) 'RESCUE'
+    $rescue7 = @(Get-ChildItem -LiteralPath $rescueDir7 -Filter 'ledger-backup-*.json' -EA SilentlyContinue)
+    $date7 = (Get-Item -LiteralPath $L7).LastWriteTimeUtc.Date.ToString('yyyy-MM-dd')
+    $p7 = Join-Path $rescueDir7 "ledger-backup-$date7.json"
+    $bytes7 = @()
+    if (Test-Path -LiteralPath $p7) { $bytes7 = [System.IO.File]::ReadAllBytes($p7) }
+    $same7 = ($bytes7.Length -eq $pre7.Length)
+    if ($same7) { for ($i = 0; $i -lt $pre7.Length; $i++) { if ($bytes7[$i] -ne $pre7[$i]) { $same7 = $false; break } } }
+    Check 'T7 a verified append creates ledger-backup-<date>.json as an exact pre-append copy' `
+        ($e7 -eq 0 -and $rescue7.Count -eq 1 -and $same7) `
+        ("exit=" + $e7 + " artifacts=" + $rescue7.Count + " exactCopy=" + $same7 + " expected 0, 1, True")
+
+    # T8 B5-0309 -- a SECOND append the same day must not duplicate or corrupt it.
+    # The artifact is written once per day and never overwritten, so after a
+    # second verified append there is still exactly one file and it still holds
+    # the state from BEFORE the first append.
+    $e8 = Run-Append $L7 $good2
+    $rescue8 = @(Get-ChildItem -LiteralPath $rescueDir7 -Filter 'ledger-backup-*.json' -EA SilentlyContinue)
+    $bytes8 = @()
+    if (Test-Path -LiteralPath $p7) { $bytes8 = [System.IO.File]::ReadAllBytes($p7) }
+    $same8 = ($bytes8.Length -eq $pre7.Length)
+    if ($same8) { for ($i = 0; $i -lt $pre7.Length; $i++) { if ($bytes8[$i] -ne $pre7[$i]) { $same8 = $false; break } } }
+    Check 'T8 a second same-day append leaves ONE byte-identical artifact' `
+        ($e8 -eq 0 -and $rescue8.Count -eq 1 -and $same8) `
+        ("exit=" + $e8 + " artifacts=" + $rescue8.Count + " unchanged=" + $same8 + " expected 0, 1, True")
+
     Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue
-    if ($fail -eq 0) { Write-Output '=== append-ledger SELF-TEST GREEN: 6/6 ==='; exit 0 }
+    if ($fail -eq 0) { Write-Output '=== append-ledger SELF-TEST GREEN: 8/8 ==='; exit 0 }
     Write-Output ("=== append-ledger SELF-TEST RED: " + $fail + " case(s) failed ==="); exit 1
 }
 
@@ -375,6 +451,9 @@ for ($attempt = 1; $attempt -le $MaxAttempts; $attempt++) {
     # shipped lint disagreed about what a legal row is, and every row needed a
     # hand-move afterwards. Insertion keeps ID order, which the lint also
     # requires. All B5-2400 verification below is unchanged.
+    # B5-0309: keep the exact pre-write bytes so the R2 artifact is a byte-exact
+    # copy of the state this append changed.
+    $preBytes = [System.IO.File]::ReadAllBytes($LedgerPath)
     Insert-LedgerRow -Path $LedgerPath -Row $payload
 
     if ($attempt -le $SimulateClobberCount) {
@@ -402,6 +481,9 @@ for ($attempt = 1; $attempt -le $MaxAttempts; $attempt++) {
     $deltaNote = if ($grew -eq $rowLines) { "line delta as expected" }
                  else { ("line delta {0}, expected +{1} -- a concurrent append is also in flight, which is advisory only" -f $grew, $rowLines) }
     if ($postCount -eq 1) {
+        # B5-0309: only a VERIFIED landing creates the artifact. A clobbered
+        # attempt must not leave a backup of a state that never held the row.
+        Write-RescueBackup -LedgerPath $LedgerPath -PreBytes $preBytes
         Write-Output ("[B5-2400] APPENDED and VERIFIED on re-read: {0}  (attempt {1}/{2}, {3} -> {4} lines, {5})" -f `
             $id, $attempt, $MaxAttempts, $pre.Lines, $post.Lines, $deltaNote)
         Write-Output ("            id present exactly once; tail hash {0} -> {1}" -f $pre.TailHash.Substring(0, 12), $post.TailHash.Substring(0, 12))

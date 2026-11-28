@@ -59,7 +59,7 @@ Checked and not a difference:
   "cost": null,
   "text": "If this conflict is successful, discard every Soul Hunter in play. If you win by 5 or more, your ambassador gains a Destiny Mark and this card becomes an aftermath. While it is in play, no player may sponsor a Soul Hunter.",
   "conflictType": "INTRIGUE",
-  "influenceReward": 3,
+  "influenceReward": 0,
   "traits": []
 }
 ```

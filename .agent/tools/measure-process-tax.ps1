@@ -99,7 +99,16 @@ $repoRoot = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
 $BASELINE_DOCS_PER_TASK   = 5.1      # the old project's figure, from the proposal
 $BASELINE_BOOT_BYTES      = 21700    # the old project's boot file, from the proposal
 $BASELINE_CHANGES_PER_DAY = $null    # the old project's rate was never recorded
-$TARGET_DOCS_PER_ROW      = 1.2      # B2's own arithmetic: 1 report + 0.2 patterns
+$TARGET_DOCS_PER_ROW      = 2.2      # RE-BASELINED 2026-11-28 (owner-approved, B5-0026).
+# The original 1.2 came from B2's own arithmetic (1 report + 0.2 patterns per
+# task). The measured value at the close of the two-week window is 2.147, so 1.2
+# was not met. The owner re-baselined the target to 2.2 rather than record a
+# permanent miss: the row's purpose is to BOUND the per-task process tax, and
+# 2.2 holds it bounded while tolerating the fleet's actual working pattern.
+# The 2026-10-22 baseline and the 2.147 reading are both retained under
+# .agent/REPORTS/measurements/ and in docs/DECISIONS.md, so the re-baseline is
+# visible rather than silent - the probe asserts this constant is carried in the
+# snapshot for exactly that reason.
 $TARGET_BOOT_BYTES        = 4096     # "a core of about 4 KB" (section 7.4)
 $TARGET_BOOT_TOLERANCE    = 0.10     # "about 4 KB" is a fuzzy figure: 10% over is still "about"
 $TARGET_BOOT_CUT          = 0.70     # section 7.4's MEASURABLE: "boot read down about 70%"

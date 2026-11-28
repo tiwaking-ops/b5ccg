@@ -59,7 +59,7 @@ Checked and not a difference:
   "cost": null,
   "text": "Target another race. If successful, players of that race lose 1 influence, and you gain +1 influence if you win by 5-9, or +2 influence if you win by 10 or more. If unsuccessful, exchange recipients of these effects. If one or more fleet attacks occur, Babylon 5 loses 1 influence and all players' tensions grow by 1 toward the race of the fleet that first attacked.",
   "conflictType": "MILITARY",
-  "influenceReward": 2,
+  "influenceReward": 0,
   "participation": {
     "players": "INITIATOR_TARGET",
     "requiresTarget": true,

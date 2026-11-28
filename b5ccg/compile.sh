@@ -179,6 +179,7 @@ b5ccg.engine.HeadlessHumanSeatProbe
 b5ccg.engine.HeadlessSponsorRotationProbe
 b5ccg.engine.HeadlessMarginRewardProbe
 b5ccg.engine.HeadlessTargetRaceInfluenceLossProbe
+b5ccg.engine.B50281GunboatSurfacesProbe
 b5ccg.engine.HeadlessAIDifficultyContractTest
 b5ccg.ai.HeadlessAIScoreFloorTest
 b5ccg.ai.HeadlessAIDiscardAgendaProbe

@@ -1,6 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <!--
-  B5CCG AutoSnapshot — Task Scheduler definition (B5-0009, B0 snapshot job).
+  B5CCG AutoSnapshot - Task Scheduler definition (B5-0009, B0 snapshot job).
 
   STATUS: NOT REGISTERED, NOT ENABLED. This file is a definition for owner
   review only. Nothing on this machine runs new-snapshot.ps1 on a timer until
@@ -33,7 +32,7 @@
     <Date>2026-10-16T05:52:00</Date>
     <Author>repo owner</Author>
     <Description>B0 non-agent snapshot: commit the b5ccg working tree to the auto-snapshot branch hourly. Agents keep no-commit/no-push; this timer job is the approved non-agent exception. Definition only until the owner registers it.</Description>
-    <URI>\B5CCG\AutoSnapshot</URI>
+    
   </RegistrationInfo>
   <Triggers>
     <TimeTrigger>

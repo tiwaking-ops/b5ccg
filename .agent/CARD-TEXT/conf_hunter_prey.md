@@ -59,7 +59,7 @@ Checked and not a difference:
   "cost": null,
   "text": "If successful, this card becomes a faction enhancement which you can rotate to apply 2 Intrigue support or opposition to any Intrigue conflict.",
   "conflictType": "INTRIGUE",
-  "influenceReward": 1,
+  "influenceReward": 0,
   "traits": []
 }
 ```

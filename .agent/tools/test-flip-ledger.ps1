@@ -43,6 +43,13 @@
        cell (B5-0292)
     19 a claim naming EXACTLY the row's full scope set still succeeds
     20 a single-scope row claimed with that one scope still succeeds
+    21 a flip on a day with no artifact creates
+       ledger-backup-<date>.json as an exact PRE-flip copy, and
+       test-report-required.ps1 then exits 0 (B5-0309)
+    22 a second flip the same day leaves ONE byte-identical artifact
+       (no duplication, no corruption) (B5-0309)
+    23 a REFUSED flip creates no artifact (B5-0309; the artifact is written
+       after the refusal checks, not before them)
 
   Exits 0 when every case holds, 1 otherwise, listing the failures.
 #>
@@ -119,6 +126,22 @@ function Invoke-Flip {
 
 $failures = @()
 $results = @()
+
+function Test-BytesEqual {
+    # Byte-exact comparison, so "the artifact is an exact copy" is measured and
+    # not inferred from a length or a hash of a re-encoding.
+    param([byte[]]$A, [byte[]]$B)
+    if ($null -eq $A -or $null -eq $B) { return $false }
+    if ($A.Length -ne $B.Length) { return $false }
+    for ($i = 0; $i -lt $A.Length; $i++) { if ($A[$i] -ne $B[$i]) { return $false } }
+    return $true
+}
+
+function Get-RescueArtifacts {
+    param([string]$Dir)
+    if (-not (Test-Path -LiteralPath $Dir)) { return @() }
+    return @(Get-ChildItem -LiteralPath $Dir -Filter 'ledger-backup-*.json' -EA SilentlyContinue)
+}
 
 # --- case 1: a live claim by ANOTHER agent blocks the flip ---------------
 Reset-Sandbox $true
@@ -420,6 +443,67 @@ $w20 = Test-Path -LiteralPath (Join-Path $sb '.agent/CLAIMS/B5-0202.json')
 $ok = ($c20 -eq 0) -and $w20
 if (-not $ok) { $failures += ("case 20: new-claim refused a single-scope row claimed with its one scope (exit={0}, claimWritten={1})" -f $c20, $w20) }
 $results += [pscustomobject]@{ N=20; Verdict=$(if($ok){'PASS'}else{'FAIL'}) }
+
+# --- case 21: a flip CREATES the R2 artifact, and the checker then passes ---
+# B5-0309. test-report-required.ps1 fails R2 when
+# .agent/RESCUE/ledger-backup-<date>.json is absent for the ledger's mtime
+# date, and before this change NOTHING created it - the checker was its only
+# reference - so every ledger write needed the artifact by hand. This case
+# asserts the whole chain: flip -> artifact -> checker exits 0.
+Reset-Sandbox $true
+$pre21 = [System.IO.File]::ReadAllBytes($sbLedger)
+$r21 = Invoke-Flip @('-Id','B5-0300','-NewStatus','DONE')
+$date21 = (Get-Item -LiteralPath $sbLedger).LastWriteTimeUtc.Date.ToString('yyyy-MM-dd')
+$p21 = Join-Path $sb (".agent/RESCUE/ledger-backup-$date21.json")
+$bytes21 = @()
+if (Test-Path -LiteralPath $p21) { $bytes21 = [System.IO.File]::ReadAllBytes($p21) }
+$same21 = Test-BytesEqual $pre21 $bytes21
+# The real checker, copied into the sandbox layout so its $PSScriptRoot-derived
+# paths resolve inside the sandbox and never against the repository.
+Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'test-report-required.ps1') -Destination (Join-Path $sb '.agent/tools/test-report-required.ps1') -Force
+$sbCheck = Join-Path $sb '.agent/tools/test-report-required.ps1'
+$old = $ErrorActionPreference
+$ErrorActionPreference = 'Continue'
+try {
+  $out21 = & powershell -NoProfile -ExecutionPolicy Bypass -File $sbCheck 2>&1
+  $c21 = $LASTEXITCODE
+} finally { $ErrorActionPreference = $old }
+$flat21 = (($out21 | ForEach-Object { [string]$_ }) -join ' ') -replace '\s+', ' '
+$ok = ($r21.Code -eq 0) -and $same21 -and ($c21 -eq 0) -and ($flat21 -match 'PASS R2') -and ((Get-Status 'B5-0300') -eq 'DONE')
+if (-not $ok) { $failures += ("case 21: flip did not create an exact R2 artifact the checker accepts (exit={0}, exactCopy={1}, checkerExit={2}, r2pass={3})" -f $r21.Code, $same21, $c21, ($flat21 -match 'PASS R2')) }
+$results += [pscustomobject]@{ N=21; Verdict=$(if($ok){'PASS'}else{'FAIL'}) }
+
+# --- case 22: a SECOND flip the same day leaves ONE byte-identical artifact -
+# The artifact is written once per day and never overwritten: no duplicate, and
+# no corruption by the later flip.
+Reset-Sandbox $true
+$pre22 = [System.IO.File]::ReadAllBytes($sbLedger)
+$r22a = Invoke-Flip @('-Id','B5-0300','-NewStatus','DONE')
+$p22 = Join-Path $sb (".agent/RESCUE/ledger-backup-" + (Get-Item -LiteralPath $sbLedger).LastWriteTimeUtc.Date.ToString('yyyy-MM-dd') + ".json")
+$bytesA = @()
+if (Test-Path -LiteralPath $p22) { $bytesA = [System.IO.File]::ReadAllBytes($p22) }
+$r22b = Invoke-Flip @('-Id','B5-0202','-NewStatus','BLOCKED')
+$art22 = @(Get-RescueArtifacts (Join-Path $sb '.agent/RESCUE'))
+$bytesB = @()
+if (Test-Path -LiteralPath $p22) { $bytesB = [System.IO.File]::ReadAllBytes($p22) }
+$ok = ($r22a.Code -eq 0) -and ($r22b.Code -eq 0) -and ($art22.Count -eq 1) -and `
+      (Test-BytesEqual $pre22 $bytesA) -and (Test-BytesEqual $bytesA $bytesB) -and `
+      ((Get-Status 'B5-0300') -eq 'DONE') -and ((Get-Status 'B5-0202') -eq 'BLOCKED')
+if (-not $ok) { $failures += ("case 22: a second same-day flip duplicated or corrupted the artifact (artifacts={0}, exactPreCopy={1}, unchangedBySecondFlip={2})" -f $art22.Count, (Test-BytesEqual $pre22 $bytesA), (Test-BytesEqual $bytesA $bytesB)) }
+$results += [pscustomobject]@{ N=22; Verdict=$(if($ok){'PASS'}else{'FAIL'}) }
+
+# --- case 23: a REFUSED flip creates NO artifact --------------------------
+# The artifact is written after the refusal checks. Writing it before them is
+# defect 2 in this tool's own header (a refused flip still left a backup), and
+# it would leave a backup of a state the flip never changed.
+Reset-Sandbox $false
+$before23 = [System.IO.File]::ReadAllText($sbLedger)
+$r23 = Invoke-Flip @('-Id','B5-0300','-NewStatus','DONE')
+$after23 = [System.IO.File]::ReadAllText($sbLedger)
+$art23 = @(Get-RescueArtifacts (Join-Path $sb '.agent/RESCUE'))
+$ok = ($r23.Code -ne 0) -and ($before23 -eq $after23) -and ($art23.Count -eq 0) -and ((Get-Status 'B5-0300') -eq 'OPEN')
+if (-not $ok) { $failures += ("case 23: a refused flip created an R2 artifact (exit={0}, artifacts={1}, changed={2})" -f $r23.Code, $art23.Count, ($before23 -ne $after23)) }
+$results += [pscustomobject]@{ N=23; Verdict=$(if($ok){'PASS'}else{'FAIL'}) }
 
 Write-Output '=== flip-ledger acceptance (sandboxed) ==='
 foreach ($x in $results) { Write-Output ("  [{0}] case {1}" -f $x.Verdict, $x.N) }

@@ -59,7 +59,7 @@ Checked and not a difference:
   "cost": null,
   "text": "Target one card. If successful, this conflict becomes an enhancement on the target card. While enhanced by this card, treat the card as if its effect text were blank.",
   "conflictType": "INTRIGUE",
-  "influenceReward": 2,
+  "influenceReward": 0,
   "traits": []
 }
 ```

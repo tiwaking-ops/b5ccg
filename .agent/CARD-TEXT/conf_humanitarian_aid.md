@@ -59,7 +59,7 @@ Checked and not a difference:
   "cost": null,
   "text": "Target a race that was the target of a won war conflict last turn. If successful, Babylon 5 gains +2 influence, and each faction of the target race gains +1 influence.",
   "conflictType": "DIPLOMACY",
-  "influenceReward": 1,
+  "influenceReward": 0,
   "traits": []
 }
 ```

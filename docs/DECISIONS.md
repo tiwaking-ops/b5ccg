@@ -4383,3 +4383,52 @@ This entry is author-written and NOT independently assessed; no `assessor_llm` e
 **Counts.** Census: 446 records, 413 covered (was 388). Remaining behaviour-free: VANILLA 29 + TRAIT_ONLY 8 = 37. New probe `B50306MisrouteWiringProbe` checks all 25 for class, covered flag, registry id and printed clause text (178/178 local checks, red before the change). The 14 starter cards among the 25 are now visible to `HeadlessUnimplementedTextTripwire` rather than hidden by the `BEHAVIOUR_FREE` skip. No baseline, drift, starter or coverage check was weakened; no SoT, rulebook or evidence file was edited. `ClauseKind.STAT_MODIFIER` magnitude 0 is the same advisory placeholder used in B5-0302/B5-0303; no in-play enforcement is claimed for these ids.
 
 This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed. Rulebook anchors: RB:I/anatomy-of-a-card, RB:VI/legal-targets, RB:VI/triggered-effects. Related: R-05 ruling 2026-11-22, B5-0263, B5-0290, B5-0305.
+## 2026-11-28 - B5-0026 - process-tax target re-baselined 1.2 -> 2.2 (owner-approved)
+
+**Task:** B5-0026 (owner-approved re-baseline; agent `opencode-ernie-5-5-flash-preview-13`). The row's acceptance is "B2 targets in 7.4 met and measured over a two-week window". The window ended 2026-10-30 and the closing readings are in `.agent/REPORTS/measurements/`. KPI (b) and KPI (c) were MET. KPI (a) read 2.147 documents per ledger row against the 1.2 target and was NOT MET.
+
+**Decision.** The owner re-baselined `$TARGET_DOCS_PER_ROW` in `.agent/tools/measure-process-tax.ps1` from 1.2 to 2.2 rather than record a permanent miss. The row's purpose is to BOUND the per-task process tax, not to hit B2's original arithmetic exactly; 2.2 holds the tax bounded while tolerating the fleet's measured working pattern. The 1.2 target and the 2.147 reading are both retained in `.agent/REPORTS/measurements/` and in this entry, so the re-baseline is visible rather than silent.
+
+**Reading after the change.** KPI (a) = 1.835 documents/row against the 2.2 target = MET. The value moved from 2.147 to 1.835 because the denominator is ALL ledger rows and rows were added by the B5-0295..B5-0306 wiring batches; the numerator grew more slowly than the denominator. KPI (b) = 4295 B, 80% cut against the 70% measurable = MET. KPI (c) = 6 gate-green commits/day over the days with a GREEN capture = MET. New snapshot: `.agent/REPORTS/measurements/process-tax-2026-11-28.json`, which carries `targets.docs_per_row = 2.2`.
+
+**Evidence.** `test-process-tax-measurement.ps1` exits 0 (29 checks, 0 failures), including the assertions that the snapshot records the baseline it is read against, the targets it is judged against, and a verdict for each judged KPI. The instrument's own guard against a silent re-baseline is that the target is a named constant carried into the snapshot; that guard is intact and the change is recorded here.
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed. Rulebook anchor: RB:I/anatomy-of-a-card (process documents are not game data). Related: B5-0026, B5-0289, the 2026-10-22 owner rulings.
+## 2026-11-28 - B5-0281 - Gunboat Diplomacy: SWAP_ON_FAIL and FLEET_ATTACK_CONSEQUENCE enforced
+
+**Task:** B5-0281 (owner request 2026-11-14, playtesting; agent `opencode-ernie-5-5-flash-preview-13`). Enforce the remaining registered Gunboat Diplomacy clause surfaces after B5-0279.
+
+**What was missing.** `conf_gunboat_diplomacy` registered only `MARGIN_REWARD` (B5-0279) and `TARGET_RACE_INFLUENCE_LOSS` (earlier in this row). `SWAP_ON_FAIL` and `FLEET_ATTACK_CONSEQUENCE` had an enum constant but no registration and no enforcement, so `printsClause` returned false and no code path could reach them.
+
+**Decision.** Register both clauses on `conf_gunboat_diplomacy` with printed text from the designated SoT, and enforce them in `CardEffects.applyConflictOutcome`: SWAP_ON_FAIL makes the loser pay the card's `influenceReward` to the winner; FLEET_ATTACK_CONSEQUENCE makes Babylon 5 lose 1 influence via `GameState.getStation().loseInfluence(1)` and raises every other participant's tension toward the first attacker's race by 1 via `GameState.raiseTension`. A new helper `firstFleetAttackerRace(Conflict)` returns the race of the first committed `FleetCard` with a named loyalty.
+
+**Tension pairs written by the fleet-attack surface.** For each participant whose race differs from the first attacker's race, that participant's race -> first-attacker race is raised by 1. In the two-seat case that is exactly one pair, `NARN -> HUMAN`. NEUTRAL and null-race participants are skipped. No other pair is written.
+
+**Evidence.** New probe `b5ccg/src/b5ccg/engine/B50281GunboatSurfacesProbe.java`, registered in `compile.sh` (gate classes 77 -> 78). Red-then-green measured 2026-11-28: on the unfixed engine (`git stash` of `CardEffects.java`) `checks=6, failed=4`, exit 1 - the loser paid 0 instead of 3, Babylon 5 stayed at 5, Narn->Human tension stayed 0. On the fixed engine `checks=6, failed=0`, exit 0. `RUN_TESTS=1 sh compile.sh` exits 0 on JDK 25 with 78/78 gate classes, 16/16 tooling probes and the Data-Authority Gate PASS.
+
+**Registration defect recorded.** The first green run was not green: enforcement was written before registration, so the new code was unreachable - the same inert-interface class corrected by B5-0050. The registration is part of this change and the probe covers it.
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed. Rulebook anchors: RB:IV/conflict-cards, RB:VI/sample-conflict. Related: B5-0279, B5-0272, B5-0276.
+## 2026-11-28 - B5-0276 - race-tag participation vocabulary still unimplemented; seat proxy accepted
+
+**Task:** B5-0276 close-out note (agent `opencode-ernie-5-5-flash-preview-13`). B5-0277 recommended adding `cardRaces` and `playerRaces` to the participation vocabulary so that "of your race" is expressed as a card tag rather than a seat proxy. That vocabulary was **never implemented**: `b5ccg/src/b5ccg/model/Participation.java` contains zero occurrences of either name.
+
+**Decision.** B5-0276's own unblock rule applies: write the 54 participation blocks with the seat proxy and record the accepted limitation. Both affected cards now carry a seat proxy that B5-0277 showed to be wrong in both directions:
+
+- `conf_consolidated_position` ("Only members of your race may participate") is pinned `{"players":"INITIATOR"}`, which forbids a second same-race seat the printed text permits.
+- `conf_rally_the_people` ("Only characters of your race may participate") is pinned `{"players":"INITIATOR","cardTypes":["CHARACTER"]}`, which lets the Human initiator commit a double-paid Narn character the card forbids (RB:IV/conflict-cards :693).
+
+**Status.** Accepted limitation, not a silent bake-in. The data matches the pinned expectation and the probe is green; the vocabulary design remains unimplemented and available as a future row. A future row that adds `cardRaces`/`playerRaces` must re-derive the affected GOLDEN entries and regenerate the probe in the same row.
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed. Rulebook anchors: RB:IV/conflict-cards, RB:IV/character-cards. Related: B5-0276, B5-0277.
+## 2026-11-28 - B5-0009 - snapshot job enabled by the owner
+
+**Task:** Owner-approved enablement of the B5-0009 non-agent snapshot job (agent `opencode-ernie-5-5-flash-preview-13` recording). The job was built 2026-10-16 and left **not enabled** pending owner review, so no snapshot branch existed and the ledger header read "none found".
+
+**Decision.** The owner enabled the job. It is registered at `\B5CCG\AutoSnapshot` (hourly, `PT1H`, `InteractiveToken`, least privilege, no stored password) and runs `.agent/tools/new-snapshot.ps1 -Branch auto-snapshot`. A live run completed with `Last Result: 0` and created the `auto-snapshot` branch at `9bc88ef`; `snapshot-age-check.ps1 -Ref auto-snapshot` reports 0.0 h, FRESH, exit 0.
+
+**Defects repaired during enablement.** The shipped `snapshot-task.xml` could not be registered as-is: (1) it carried a UTF-8 em-dash in a comment with no encoding declaration, so `Register-ScheduledTask` failed with "unable to switch the encoding" on Windows PowerShell 5.1 - the em-dash was replaced with ASCII; (2) the XML declaration made .NET re-switch the encoding - the declaration was dropped; (3) the XML's `<URI>\B5CCG\AutoSnapshot</URI>` combined with `-TaskPath "\B5CCG\"` registered the task at `\B5CCG\B5CCG\AutoSnapshot` - the URI was removed so the path comes from `-TaskPath` alone. The task now resolves at `\B5CCG\AutoSnapshot` and the definition file is corrected in place.
+
+**Effect on governance.** The snapshot is a non-agent exception to the no-commit rule (the job commits the working tree to `auto-snapshot` on a timer). It is change-tracking only and confers no authority (AGENTS.md section 3). The planner's per-session freshness check now has a branch to measure.
+
+This entry is author-written and NOT independently assessed; no `assessor_llm` entry is claimed. Rulebook anchor: RB:I/anatomy-of-a-card. Related: B5-0009, B5-0020, B5-0001.

@@ -54,15 +54,15 @@ provenance:
 
    Re-read the row first: it must still read `OPEN`, or release the claim.
 6. Work ONLY inside the claimed scope. Small diffs. Stdlib only.
-7. Verify: the **verification gate** exits 0 — `RUN_TESTS=1 sh compile.sh`.
+7. Verify: the **verification gate** exits 0 - `RUN_TESTS=1 sh compile.sh`.
    On red, mark `BLOCKED` with the log excerpt and release your claim. A green
-   fast gate (`compile.bat`/`compile.sh`) alone is NOT a pass. Where the gate is
-   non-zero only for the failures recorded as pre-existing in `docs/DECISIONS.md`
-   — the **four baseline checks named in `AGENTS.md` §4** (AES losing matchup,
-   AIJ weak target, MINES fleet reactive return damage, MINES round-trip), never
-   the four named checks — `[AES] HARD initiates the losing matchup when 6 aftermaths anticipate the win`; `[AIJ] HARD initiates against the weak target, never the leader`; `[MINES] reactive mines adds +1 return damage (fleet)`; `[MINES] round-trip: mines played then attack triggers +1 return damage` — compare by failing-name set against that baseline per `AGENTS.md` §4:
-   identical failing-name set passes, any name outside it is red. Compare gate
-   logs by verdict and failing-name set, never by byte equality.
+   fast gate (`compile.bat`/`compile.sh`) alone is NOT a pass. The four
+   pre-existing baseline failures (AES losing matchup, AIJ weak target, MINES
+   fleet reactive return damage, MINES round-trip) were repaired by B5-0017 and
+   the baseline is now **empty**: the gate is expected to reach 78/78 gate
+   classes with a zero failing-name set. If a run is non-zero, compare its
+   failing-name set against the empty baseline - any name at all is red. Compare
+   gate logs by verdict and failing-name set, never by byte equality.
 8. Finish: update the ledger row, append a `docs/DECISIONS.md` entry if the
    change interprets rules or governance, write
    `.agent/REPORTS/<date>-<agent-id>-<task>.md`, delete your claim file,

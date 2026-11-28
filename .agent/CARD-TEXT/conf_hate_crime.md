@@ -59,7 +59,7 @@ Checked and not a difference:
   "cost": null,
   "text": "Target another player's supporting character. For each 5 strength by which this conflict succeeds, Babylon 5 loses 1 influence. If you succeed by 10 or more, discard target supporting character.",
   "conflictType": "INTRIGUE",
-  "influenceReward": 2,
+  "influenceReward": 0,
   "traits": []
 }
 ```
